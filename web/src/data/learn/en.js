@@ -226,8 +226,8 @@ export default [
         id: 'high-stars', group: 'basics', icon: 'DA_StarOfTheShow', title: '3 and 4 stars: winning the game',
         intro: 'Some champions decide the game on their own at 3 or 4 stars. Getting one is a way to win in itself.',
         blocks: [
-            { p: 'Not all 3-star champions are equal: **the more expensive the champion, the more of a monster it is**. This is what happens in the Diamond+ Solo Q games this site analyses:' },
-            { table: { head: ['If you end with…', 'You finish 1st', 'You finish top 4', 'How often you see it'], rows: [
+            { p: 'Not all 3-star champions are equal: **the more expensive the champion, the more of a monster it is**.', stat: 'This is what happens in the Diamond+ Solo Q games this site analyses:' },
+            { stat: true, table: { head: ['If you end with…', 'You finish 1st', 'You finish top 4', 'How often you see it'], rows: [
                 ['3-star 1 or 2-cost', '16-19%', '53%', 'Very often'],
                 ['3-star 3-cost', '17%', '59%', 'Often'],
                 ['3-star 4-cost', '90%', '99%', 'Fewer than 1 in 100 boards'],
@@ -249,8 +249,8 @@ export default [
                 { id: 'DA_Cloning', note: 'A copy of a **random** champion on your board after each player combat.' }
             ] },
             { p: '**The other way is K/DA**: if you reach its prismatic tier, **all your K/DA champions go up to 4 stars**, including the 4 and 5-costs.' },
-            { tip: 'With "Worth the Wait", **never sell copies** and also buy the ones that show up in the shop. Give that champion items and build the team around it: the few Solo Q players who end with a 4-star 1 or 2-cost win almost half the time.' },
-            { tip: 'It is easier in **Double Up**: your partner can send you copies with the cannon. A 3-star 4-cost shows up on about 5 in 100 boards, and that pair wins 73% of the time.' },
+            { tip: 'With "Worth the Wait", **never sell copies** and also buy the ones that show up in the shop. Give that champion items and build the team around it.', stat: 'The few Solo Q players who end with a 4-star 1 or 2-cost win almost half the time.' },
+            { tip: 'It is easier in **Double Up**: your partner can send you copies with the cannon.', stat: 'A 3-star 4-cost shows up on about 5 in 100 boards, and that pair wins 73% of the time.' },
             { warn: 'Don\'t chase it blindly. If you spend all your gold looking for the last copy and it never comes, you are left with a weak team. Secure a strong 2-star board first.' }
         ]
     },
@@ -281,7 +281,7 @@ export default [
                 'It is cheap: a 1-star champion sells for what you paid. You only lose the bench slot and maybe some interest.'
             ] },
             { warn: 'When you **sell** a champion its copies go back to the pool, and so do those of an eliminated player. Don\'t let go of the ones you are holding until that enemy is out or stops looking for them.' },
-            { tip: 'In the last rounds, take a few seconds to look at the benches. Stopping an enemy 3-star 4-cost can win you the game: whoever gets one wins 90% of the time.' }
+            { tip: 'In the last rounds, take a few seconds to look at the benches. Stopping an enemy 3-star 4-cost can win you the game.', stat: 'Whoever gets one wins 90% of the time.' }
         ]
     },
     {
@@ -350,9 +350,9 @@ export default [
                 'Economy and levelling guides from Mobalytics and esports.gg.',
                 'Double Up rules from Riot\'s patch notes and support page, collected by SenseOS and TFTSense.',
                 'Set 19 shop odds and copies, from SeeMeta.',
-                'Win rates with 3 and 4 stars: EUW games collected by this site (December 2026).',
                 'To keep learning, streams by creators like **Frodan** are highly recommended for beginners.'
             ] },
+            { stat: true, p: 'Win rates with 3 and 4 stars come from EUW games collected by this site (December 2026).' },
             { warn: 'Riot changes numbers every patch. If anything in this guide doesn\'t match the game, the game wins.' }
         ]
     }

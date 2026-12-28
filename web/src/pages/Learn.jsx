@@ -4,6 +4,7 @@ import { routeHref } from '../data/useHashRoute.js'
 import { useStatic } from '../data/StaticContext.js'
 import lessonsEs from '../data/learn/es.js'
 import lessonsEn from '../data/learn/en.js'
+import { DEMO } from '../data/demo.js'
 import LearnWidget from '../components/LearnWidgets.jsx'
 
 const LESSONS = { es: lessonsEs, en: lessonsEn }
@@ -52,18 +53,22 @@ function readDone()
     }
 }
 
+/** Lessons quote results of real games as `stat`: a whole block (true) or an extra sentence. The demo hides them. */
+const visibleBlocks = (lesson) => lesson.blocks.filter((block) => !DEMO || block.stat !== true)
+const withStat = (text, block) => !DEMO && typeof block.stat === 'string' ? `${text} ${block.stat}` : text
+
 /** One content block of a lesson. */
 function Block({ block, modeData })
 {
     const { t } = useI18n()
     if(block.p)
-        return <p>{rich(block.p)}</p>
+        return <p>{rich(withStat(block.p, block))}</p>
     if(block.list)
         return <ul className="learn-list">{block.list.map((item, i) => <li key={i}>{rich(item)}</li>)}</ul>
     if(block.steps)
         return <ol className="learn-steps">{block.steps.map((item, i) => <li key={i}>{rich(item)}</li>)}</ol>
     if(block.tip)
-        return <aside className="learn-note learn-tip"><strong>{t('learn_tip')}</strong> {rich(block.tip)}</aside>
+        return <aside className="learn-note learn-tip"><strong>{t('learn_tip')}</strong> {rich(withStat(block.tip, block))}</aside>
     if(block.warn)
         return <aside className="learn-note learn-warn"><strong>{t('learn_warn')}</strong> {rich(block.warn)}</aside>
     if(block.glossary)
@@ -152,7 +157,7 @@ export default function Learn({ modeData, id })
                     <p className="learn-kicker">{t(`learn_group_${lesson.group}`)} · {index + 1}/{lessons.length}</p>
                     <h2 className="learn-lesson-title"><LessonIcon id={lesson.icon} size="lg" /> {lesson.title}</h2>
                     <p className="learn-intro">{lesson.intro}</p>
-                    {lesson.blocks.map((block, i) => <Block key={`${lesson.id}-${i}`} block={block} modeData={modeData} />)}
+                    {visibleBlocks(lesson).map((block, i) => <Block key={`${lesson.id}-${i}`} block={block} modeData={modeData} />)}
 
                     <button type="button" className={done.includes(lesson.id) ? 'learn-btn learn-done active' : 'learn-btn learn-done'} onClick={toggleDone}>
                         {done.includes(lesson.id) ? `✓ ${t('learn_done')}` : t('learn_markDone')}

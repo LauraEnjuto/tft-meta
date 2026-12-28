@@ -25,9 +25,9 @@ function localApi()
     }
 }
 
-export default {
+export default ({ mode }) => ({
     root: path.resolve(import.meta.dirname, 'src'),  // index.html lives in src/
-    publicDir: '../public/',                          // data + icons served as-is
+    publicDir: mode === 'demo' ? '../demo-public/' : '../public/',  // data + icons served as-is
     base: './',
     server:
     {
@@ -36,13 +36,13 @@ export default {
     },
     build:
     {
-        outDir: '../dist',
+        outDir: mode === 'demo' ? '../dist-demo' : '../dist',
         emptyOutDir: true,
-        sourcemap: true
+        sourcemap: mode !== 'demo'
     },
     plugins:
     [
         react(),
-        localApi()
+        mode !== 'demo' && localApi()
     ]
-}
+})

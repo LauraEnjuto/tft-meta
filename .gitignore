@@ -6,5 +6,7 @@ web/public/assets/
 web/public/icons/abilities/
 web/public/data/
 web/dist/
+web/demo-public/
+web/dist-demo/
 data/update.log
 data/update.lock

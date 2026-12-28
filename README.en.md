@@ -18,6 +18,11 @@
 A local Teamfight Tactics website with a tier list of comps, items, augments and emblems. It is built from real games by **Diamond II and above** players on EUW, downloaded with Riot's official API, and runs entirely on your computer.
 
 <p align="center">
+  <b><a href="https://lauraenjuto.github.io/tft-meta/">▶ See the demo</a></b><br />
+  <sub>With made-up statistics, without the player search or the board editor.</sub>
+</p>
+
+<p align="center">
   <img src="docs/img/en/tier-list.webp" alt="Solo Q comp tier list" width="900" />
 </p>
 
@@ -115,6 +120,7 @@ From then on, just double-click `start-web.cmd`.
 | `npm run analyze` | Recalculates the comps from the games already stored |
 | `npm run patch -- 19.2` | Names the current patch |
 | `npm run schedule -- --install` | Updates the data every 3 hours in the background |
+| `npm run demo` | Builds the public demo with made-up statistics |
 | `npm run test:analysis` | Tests the analysis |
 | `npm run test:collector` | Tests the collector |
 
@@ -144,6 +150,6 @@ All the details are in **[docs/guia.md](docs/guia.md)** (in Spanish): how tiers 
 
 ## ℹ️ About
 
-A personal, free and non-profit portfolio project. The games come from Riot's official API. The stage plans are examples based on public guides from [Mobalytics](https://mobalytics.gg/tft/team-comps) and [TFTactics](https://tftactics.gg/tierlist/team-comps/). Game images, names and texts belong to Riot Games; apart from the icon and the screenshots, the images are not in this repository: they are downloaded when the data is generated.
+A personal, free and non-profit portfolio project. The games come from Riot's official API. The stage plans are examples based on public guides from [Mobalytics](https://mobalytics.gg/tft/team-comps) and [TFTactics](https://tftactics.gg/tierlist/team-comps/). Game images, names and texts belong to Riot Games; apart from the icon and the screenshots, the images are not in the code: they are downloaded when the data is generated, and the published demo includes them.
 
 <sub>TFT Meta was created under Riot Games' "Legal Jibber Jabber" policy using assets owned by Riot Games. Riot Games does not endorse or sponsor this project. TFT Meta isn't endorsed by Riot Games and doesn't reflect the views or opinions of Riot Games or anyone officially involved in producing or managing Riot Games properties. Riot Games, and all associated properties are trademarks or registered trademarks of Riot Games, Inc.</sub>

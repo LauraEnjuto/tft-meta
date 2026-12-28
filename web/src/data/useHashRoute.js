@@ -1,9 +1,11 @@
 import { useEffect, useState } from 'react'
+import { DEMO } from './demo.js'
 
 export const MODES = ['solo', 'double_up']
 
 /** Pages that take a path after the mode. "tierlist" is the default page. */
 const PAGES = ['comp', 'champions', 'champion', 'items', 'augments', 'traits', 'builder', 'player', 'opener', 'learn']
+    .filter((page) => !DEMO || page !== 'player')  // The player search needs the local server
 
 /**
  * Tiny hash router:

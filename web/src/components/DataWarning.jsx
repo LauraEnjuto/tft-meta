@@ -1,10 +1,11 @@
 import { useI18n } from '../data/i18n.js'
 import { timeAgo } from '../data/format.js'
+import { DEMO } from '../data/demo.js'
 
 /** Hours without new games before the data counts as old. */
 const STALE_HOURS = 12
 
-/** Banner when the data is old, the last update failed or a new patch has no name yet. */
+/** Banner in the demo, or when the data is old, the last update failed or a new patch has no name yet. */
 export default function DataWarning({ meta, status })
 {
     const i18n = useI18n()
@@ -12,7 +13,9 @@ export default function DataWarning({ meta, status })
 
     let message = null
     let level = 'warning'
-    if(status?.error === 'key_expired')
+    if(DEMO)
+        message = t('demoNotice')
+    else if(status?.error === 'key_expired')
     {
         message = t('warnKeyExpired')
         level = 'error'

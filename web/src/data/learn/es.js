@@ -235,8 +235,8 @@ export default [
         id: 'high-stars', group: 'basics', icon: 'DA_StarOfTheShow', title: '3 y 4 estrellas: ganar la partida',
         intro: 'Hay campeones que, a 3 o 4 estrellas, deciden la partida ellos solos. Es una forma de ganar por sí misma.',
         blocks: [
-            { p: 'No todos los campeones de 3 estrellas valen lo mismo: **cuanto más caro es el campeón, más bestia es**. Esto es lo que pasa en las partidas de Solo Q de Diamante o más que analiza esta web:' },
-            { table: { head: ['Si acabas con…', 'Quedas 1.º', 'Quedas top 4', 'Cada cuánto se ve'], rows: [
+            { p: 'No todos los campeones de 3 estrellas valen lo mismo: **cuanto más caro es el campeón, más bestia es**.', stat: 'Esto es lo que pasa en las partidas de Solo Q de Diamante o más que analiza esta web:' },
+            { stat: true, table: { head: ['Si acabas con…', 'Quedas 1.º', 'Quedas top 4', 'Cada cuánto se ve'], rows: [
                 ['Coste 1 o 2 a 3 estrellas', '16-19%', '53%', 'Muy a menudo'],
                 ['Coste 3 a 3 estrellas', '17%', '59%', 'A menudo'],
                 ['Coste 4 a 3 estrellas', '90%', '99%', 'Menos de 1 de cada 100 tableros'],
@@ -258,8 +258,8 @@ export default [
                 { id: 'DA_Cloning', note: 'Una copia de un campeón **al azar** de tu tablero tras cada combate contra un jugador.' }
             ] },
             { p: '**El otro camino es K/DA**: si llegas a su nivel prismático, **todos tus campeones de K/DA suben a 4 estrellas**, también los de coste 4 y 5.' },
-            { tip: 'Con «La espera merece la pena», **no vendas copias** y compra también las que salgan en la tienda. Dale objetos a ese campeón y monta el equipo a su alrededor: los pocos jugadores de Solo Q que acaban con un 4 estrellas de coste 1 o 2 ganan casi la mitad de las veces.' },
-            { tip: 'En **Double Up** es más fácil: tu compañero puede enviarte copias con el cañón. Un coste 4 a 3 estrellas aparece en unos 5 de cada 100 tableros, y esa pareja gana el 73% de las veces.' },
+            { tip: 'Con «La espera merece la pena», **no vendas copias** y compra también las que salgan en la tienda. Dale objetos a ese campeón y monta el equipo a su alrededor.', stat: 'Los pocos jugadores de Solo Q que acaban con un 4 estrellas de coste 1 o 2 ganan casi la mitad de las veces.' },
+            { tip: 'En **Double Up** es más fácil: tu compañero puede enviarte copias con el cañón.', stat: 'Un coste 4 a 3 estrellas aparece en unos 5 de cada 100 tableros, y esa pareja gana el 73% de las veces.' },
             { warn: 'No lo persigas a ciegas. Si gastas todo el oro buscando la última copia y no sale, te quedas con un equipo flojo. Primero asegura un tablero fuerte a 2 estrellas.' }
         ]
     },
@@ -290,7 +290,7 @@ export default [
                 'Es barato: un campeón de 1 estrella se vende por lo mismo que te costó. Solo pierdes el hueco y, quizá, algo de interés.'
             ] },
             { warn: 'Al **vender** un campeón, sus copias vuelven a la pool, y las de un jugador eliminado también. No sueltes las que estás guardando hasta que ese rival caiga o deje de buscarlas.' },
-            { tip: 'En las últimas rondas, dedica unos segundos a mirar los banquillos. Evitar un coste 4 a 3 estrellas rival puede darte la partida: quien lo consigue gana el 90% de las veces.' }
+            { tip: 'En las últimas rondas, dedica unos segundos a mirar los banquillos. Evitar un coste 4 a 3 estrellas rival puede darte la partida.', stat: 'Quien lo consigue gana el 90% de las veces.' }
         ]
     },
     {
@@ -359,9 +359,9 @@ export default [
                 'Guías de economía y subida de nivel de Mobalytics y esports.gg.',
                 'Reglas de Double Up de las notas de parche y la página de soporte de Riot, recopiladas por SenseOS y TFTSense.',
                 'Probabilidades de la tienda y copias del Set 19, de SeeMeta.',
-                'Porcentajes de victoria con 3 y 4 estrellas: partidas de EUW recogidas por esta web (diciembre de 2026).',
                 'Para seguir aprendiendo, los directos de creadores como **Frodan** están muy recomendados para principiantes.'
             ] },
+            { stat: true, p: 'Los porcentajes de victoria con 3 y 4 estrellas salen de partidas de EUW recogidas por esta web (diciembre de 2026).' },
             { warn: 'Riot cambia los números en cada parche. Si algo de esta guía no coincide con el juego, manda el juego.' }
         ]
     }

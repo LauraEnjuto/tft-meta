@@ -18,6 +18,11 @@
 Web local de Teamfight Tactics con tier list de composiciones, objetos, aumentos y emblemas. Se calcula con partidas reales de jugadores de **Diamante II o más** en EUW, descargadas con la API oficial de Riot, y funciona entera en tu ordenador.
 
 <p align="center">
+  <b><a href="https://lauraenjuto.github.io/tft-meta/">▶ Ver la demo</a></b><br />
+  <sub>Con estadísticas inventadas, sin buscador de jugadores ni modo editor.</sub>
+</p>
+
+<p align="center">
   <img src="docs/img/tier-list.webp" alt="Tier list de composiciones de Solo Q" width="900" />
 </p>
 
@@ -115,6 +120,7 @@ A partir de entonces basta con hacer doble clic en `start-web.cmd`.
 | `npm run analyze` | Recalcula las compos con las partidas que ya hay |
 | `npm run patch -- 19.2` | Pone nombre al parche actual |
 | `npm run schedule -- --install` | Actualiza los datos cada 3 horas en segundo plano |
+| `npm run demo` | Genera la demo pública con estadísticas inventadas |
 | `npm run test:analysis` | Prueba el análisis |
 | `npm run test:collector` | Prueba el recolector |
 
@@ -144,6 +150,6 @@ Todo el detalle está en **[docs/guia.md](docs/guia.md)**: cómo se calculan los
 
 ## ℹ️ Sobre el proyecto
 
-Proyecto personal de portafolio, gratuito y sin ánimo de lucro. Las partidas salen de la API oficial de Riot. Los planes por fases son ejemplos basados en guías públicas de [Mobalytics](https://mobalytics.gg/tft/team-comps) y [TFTactics](https://tftactics.gg/tierlist/team-comps/). Las imágenes, los nombres y los textos del juego son de Riot Games. Salvo el icono y las capturas, las imágenes no están en el repositorio: se descargan al generar los datos.
+Proyecto personal de portafolio, gratuito y sin ánimo de lucro. Las partidas salen de la API oficial de Riot. Los planes por fases son ejemplos basados en guías públicas de [Mobalytics](https://mobalytics.gg/tft/team-comps) y [TFTactics](https://tftactics.gg/tierlist/team-comps/). Las imágenes, los nombres y los textos del juego son de Riot Games. Salvo el icono y las capturas, las imágenes no están en el código: se descargan al generar los datos, y la demo publicada las incluye.
 
 <sub>TFT Meta was created under Riot Games' "Legal Jibber Jabber" policy using assets owned by Riot Games. Riot Games does not endorse or sponsor this project. TFT Meta isn't endorsed by Riot Games and doesn't reflect the views or opinions of Riot Games or anyone officially involved in producing or managing Riot Games properties. Riot Games, and all associated properties are trademarks or registered trademarks of Riot Games, Inc.</sub>

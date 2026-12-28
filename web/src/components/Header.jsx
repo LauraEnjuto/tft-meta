@@ -1,6 +1,7 @@
 import { MODES, routeHref, tierListHref } from '../data/useHashRoute.js'
 import { LANGUAGES, useI18n } from '../data/i18n.js'
 import { useBoards } from '../data/boards.js'
+import { DEMO } from '../data/demo.js'
 import { number, shortDate, timeAgo } from '../data/format.js'
 
 /** Menu entries: [page, label key]. Detail pages highlight their list. */
@@ -14,7 +15,7 @@ const NAV = [
     ['builder', 'navBuilder'],
     ['player', 'navPlayer'],
     ['learn', 'navLearn']
-]
+].filter(([page]) => !DEMO || page !== 'player')
 const PARENT_PAGE = { comp: 'tierlist', champion: 'champions' }
 
 /** Same page in the other mode. Comp ids differ per mode, so a comp goes back to the tier list. */
@@ -50,7 +51,7 @@ export default function Header({ meta, route })
                     </span>
                     <span>{t('set')} {meta.setNumber}</span>
                     <span>{t('matches', { count: number(meta.matches[mode] ?? 0, i18n.locale) })}</span>
-                    <span title={meta.lastGameAt}>{t('lastGame', { when: timeAgo(meta.lastGameAt, i18n) })}</span>
+                    <span title={meta.lastGameAt ?? undefined}>{t('lastGame', { when: timeAgo(meta.lastGameAt, i18n) })}</span>
                 </div>
                 <nav className="switch mode-switch">
                     {MODES.map((m) =>

@@ -1,10 +1,12 @@
 import { createContext, useContext } from 'react'
 import es from './strings/es.js'
 import en from './strings/en.js'
+import demo from './strings/demo.js'
+import { DEMO } from './demo.js'
 
 export const LANGUAGES = ['es', 'en']
 
-const STRINGS = { es, en }
+const STRINGS = DEMO ? { es: { ...es, ...demo.es }, en: { ...en, ...demo.en } } : { es, en }
 
 /** Builds the helpers a component needs for one language. */
 export function createI18n(lang, setLang)

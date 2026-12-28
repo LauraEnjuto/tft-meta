@@ -166,7 +166,7 @@ function Cannon()
     return (
         <div className="learn-widget cannon">
             <div className="cannon-card">
-                <span className="cannon-visual" aria-hidden="true"><ChampionIcon id={champion.id} size="sm" /><span className="cannon-arrow">→</span><img className="cannon-partner" src="/assets/tft-augment/DA_DuoQueue.png" alt="" /></span>
+                <span className="cannon-visual" aria-hidden="true"><ChampionIcon id={champion.id} size="sm" /><span className="cannon-arrow">→</span><img className="cannon-partner" src="assets/tft-augment/DA_DuoQueue.png" alt="" /></span>
                 <strong>{t('learn_cannonUnits')}</strong>
                 <span>{t('learn_cannonUnitsRule')}</span>
                 <span className="cannon-cd">{t('learn_cannonCooldown')}</span>

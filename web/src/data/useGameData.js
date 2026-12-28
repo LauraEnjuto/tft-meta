@@ -1,5 +1,12 @@
 import { useEffect, useState } from 'react'
 
+/**
+ * static.json stores icons as "/assets/...". They become full URLs, so they also load when the web
+ * lives in a subfolder (GitHub Pages) and inside CSS url().
+ */
+const BASE_URL = new URL('.', document.baseURI).href
+const withBaseUrl = (json) => json.replaceAll('"/assets/', `"${BASE_URL}assets/`)
+
 const FILES = ['static', 'meta', 'solo', 'double_up']
 
 /** status.json only exists after npm run update, so it is optional. */
@@ -25,7 +32,7 @@ export default function useGameData()
                 if(!response.ok)
                     throw new Error(name)
                 // The dev server answers missing files with index.html, so a parse error also means "missing"
-                return response.json().catch(() => { throw new Error(name) })
+                return response.text().then((text) => JSON.parse(withBaseUrl(text))).catch(() => { throw new Error(name) })
             })
         ), loadStatus()])
             .then(([staticData, meta, solo, doubleUp, status]) =>

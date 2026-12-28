@@ -1,6 +1,7 @@
 import { createContext, useCallback, useContext, useEffect, useMemo, useState } from 'react'
 import { suggestedPositions } from './compGuide.js'
 import { compBoardUnits } from './teamCode.js'
+import { DEMO } from './demo.js'
 
 /** Share of units a comp must keep to reuse the board saved under another id. */
 const SAME_COMP_OVERLAP = 0.8
@@ -24,7 +25,11 @@ export function useBoardsState()
             .then(({ canEdit, boards }) => setState({ canEdit, boards }))
             .catch(() => {}),  // Static build: no server, so nothing to edit
         [])
-    useEffect(() => { load() }, [load])
+    useEffect(() =>
+    {
+        if(!DEMO)
+            load()
+    }, [load])
 
     /** Saves one stage of one comp; null positions go back to the suggested ones. */
     const save = useCallback(async (edit) =>
