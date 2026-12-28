@@ -144,6 +144,6 @@ All the details are in **[docs/guia.md](docs/guia.md)** (in Spanish): how tiers 
 
 ## ℹ️ About
 
-A personal, free and non-profit portfolio project. The games come from Riot's official API. The stage plans are examples based on public guides from [Mobalytics](https://mobalytics.gg/tft/team-comps) and [TFTactics](https://tftactics.gg/tierlist/team-comps/). Game images and names belong to Riot Games; apart from the screenshots, the images are not in this repository: they are downloaded when the data is generated.
+A personal, free and non-profit portfolio project. The games come from Riot's official API. The stage plans are examples based on public guides from [Mobalytics](https://mobalytics.gg/tft/team-comps) and [TFTactics](https://tftactics.gg/tierlist/team-comps/). Game images, names and texts belong to Riot Games; apart from the icon and the screenshots, the images are not in this repository: they are downloaded when the data is generated.
 
-<sub>TFT Meta isn't endorsed by Riot Games and doesn't reflect the views or opinions of Riot Games or anyone officially involved in producing or managing Riot Games properties. Riot Games, and all associated properties are trademarks or registered trademarks of Riot Games, Inc.</sub>
+<sub>TFT Meta was created under Riot Games' "Legal Jibber Jabber" policy using assets owned by Riot Games. Riot Games does not endorse or sponsor this project. TFT Meta isn't endorsed by Riot Games and doesn't reflect the views or opinions of Riot Games or anyone officially involved in producing or managing Riot Games properties. Riot Games, and all associated properties are trademarks or registered trademarks of Riot Games, Inc.</sub>

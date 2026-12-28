@@ -75,7 +75,7 @@ export default [
                 '**Winning the combat**: 1 extra gold.'
             ] },
             { widget: 'interest' },
-            { table: { head: ['Streak (winning or losing)', 'Extra gold'], rows: [['2 in a row', '0'], ['3-4 in a row', '+1'], ['5 in a row', '+2'], ['6 or more', '+3']] } },
+            { table: { head: ['Streak (winning or losing)', 'Extra gold'], rows: [['2 to 4 in a row', '+1'], ['5 in a row', '+2'], ['6 or more', '+3']] } },
             { p: 'That\'s why good players try to **reach 50 gold** and only spend what is above it. With 50 saved you earn 5 interest every round: like getting a free champion every round.' },
             { list: [
                 '**Refreshing the shop (roll)** costs 2 gold and shows 5 new champions.',

@@ -84,7 +84,7 @@ export default [
                 '**Ganar el combate**: 1 de oro extra.'
             ] },
             { widget: 'interest' },
-            { table: { head: ['Racha (ganando o perdiendo)', 'Oro extra'], rows: [['2 seguidas', '0'], ['3-4 seguidas', '+1'], ['5 seguidas', '+2'], ['6 o más', '+3']] } },
+            { table: { head: ['Racha (ganando o perdiendo)', 'Oro extra'], rows: [['De 2 a 4 seguidas', '+1'], ['5 seguidas', '+2'], ['6 o más', '+3']] } },
             { p: 'Por eso los buenos jugadores intentan **llegar a 50 de oro** y gastar solo lo que sobra por encima. Con 50 guardados ganas 5 de interés cada ronda: es como tener un campeón gratis cada ronda.' },
             { list: [
                 '**Refrescar la tienda (roll)** cuesta 2 de oro y te enseña 5 campeones nuevos.',

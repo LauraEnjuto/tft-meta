@@ -144,6 +144,6 @@ Todo el detalle está en **[docs/guia.md](docs/guia.md)**: cómo se calculan los
 
 ## ℹ️ Sobre el proyecto
 
-Proyecto personal de portafolio, gratuito y sin ánimo de lucro. Las partidas salen de la API oficial de Riot. Los planes por fases son ejemplos basados en guías públicas de [Mobalytics](https://mobalytics.gg/tft/team-comps) y [TFTactics](https://tftactics.gg/tierlist/team-comps/). Las imágenes y los nombres del juego son de Riot Games y no están en el repositorio, salvo en las capturas: se descargan al generar los datos.
+Proyecto personal de portafolio, gratuito y sin ánimo de lucro. Las partidas salen de la API oficial de Riot. Los planes por fases son ejemplos basados en guías públicas de [Mobalytics](https://mobalytics.gg/tft/team-comps) y [TFTactics](https://tftactics.gg/tierlist/team-comps/). Las imágenes, los nombres y los textos del juego son de Riot Games. Salvo el icono y las capturas, las imágenes no están en el repositorio: se descargan al generar los datos.
 
-<sub>TFT Meta isn't endorsed by Riot Games and doesn't reflect the views or opinions of Riot Games or anyone officially involved in producing or managing Riot Games properties. Riot Games, and all associated properties are trademarks or registered trademarks of Riot Games, Inc.</sub>
+<sub>TFT Meta was created under Riot Games' "Legal Jibber Jabber" policy using assets owned by Riot Games. Riot Games does not endorse or sponsor this project. TFT Meta isn't endorsed by Riot Games and doesn't reflect the views or opinions of Riot Games or anyone officially involved in producing or managing Riot Games properties. Riot Games, and all associated properties are trademarks or registered trademarks of Riot Games, Inc.</sub>
