@@ -1,0 +1,194 @@
+/**
+ * Comp guide: tags, description, guide cards, hex board and roles
+ */
+.guide-tags
+{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.4rem;
+    margin: 0.2rem 0 0.5rem;
+}
+
+.guide-tag
+{
+    padding: 0.15rem 0.55rem;
+    border-radius: 6px;
+    font-size: 0.75rem;
+    font-weight: 800;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+    color: var(--bg);
+}
+
+.tag-reroll { background: #7ee0a8; }
+.tag-stars { background: var(--cost-5); }
+.tag-level { background: #8fb6ff; }
+
+.guide-description
+{
+    margin: 0 0 0.6rem;
+    max-width: 760px;
+    color: var(--muted);
+    line-height: 1.45;
+}
+
+.guide-cards
+{
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 1.25rem;
+    margin-bottom: 1.25rem;
+}
+
+.guide-card { margin-bottom: 0; display: flex; flex-direction: column; gap: 0.6rem; }
+.guide-card h2 { margin: 0; }
+.guide-card .muted { margin: auto 0 0; font-size: 0.78rem; }
+
+.guide-row
+{
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.priority-step { display: inline-flex; align-items: center; gap: 0.4rem; }
+.priority-arrow { color: var(--muted); font-size: 1.5rem; font-weight: 700; }
+.item-lg { width: 46px; height: 46px; border-radius: 8px; }
+
+.guide-augment
+{
+    width: 52px;
+    height: 52px;
+    border-radius: 10px;
+    border: 1px solid var(--border);
+    background: rgba(255, 255, 255, 0.03);
+    padding: 4px;
+}
+
+/**
+ * Hex board: 4 rows of 7, odd rows shifted half a hex
+ */
+.board-traits { margin: 0.6rem 0 0.8rem; justify-content: center; }
+
+.hex-board
+{
+    --hex: clamp(46px, 8vw, 76px);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 0.6rem 0 1.2rem;
+    overflow-x: auto;
+    overflow-y: hidden;
+}
+
+.hex-row
+{
+    display: flex;
+    gap: 6px;
+    margin-bottom: 12px;  /* Room for the items of this row and the stars of the next one */
+    padding-right: calc(var(--hex) / 2 + 3px);
+}
+
+.hex-row-offset { padding-right: 0; padding-left: calc(var(--hex) / 2 + 3px); }
+
+.hex-cell
+{
+    position: relative;
+    width: var(--hex);
+    height: calc(var(--hex) * 1.15);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.hex
+{
+    width: 100%;
+    height: 100%;
+    clip-path: polygon(50% 0, 100% 25%, 100% 75%, 50% 100%, 0 75%, 0 25%);
+    background: rgba(255, 255, 255, 0.05);
+}
+
+.hex-filled { padding: 3px; }
+.cost-bg-1 { background: var(--cost-1); }
+.cost-bg-2 { background: var(--cost-2); }
+.cost-bg-3 { background: var(--cost-3); }
+.cost-bg-4 { background: var(--cost-4); }
+.cost-bg-5 { background: var(--cost-5); }
+.cost-bg-6 { background: var(--cost-7); }
+
+.hex-inner
+{
+    width: 100%;
+    height: 100%;
+    clip-path: inherit;
+    background: #222;
+}
+
+.hex-inner img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.hex-cell:hover .hex-filled { filter: brightness(1.25); }
+
+.hex-stars
+{
+    position: absolute;
+    top: -5px;
+    z-index: 1;
+    font-size: 0.7rem;
+    line-height: 1;
+    letter-spacing: -1px;
+    text-shadow: 0 0 3px #000, 0 0 3px #000;
+}
+
+.stars-2 { color: #c9d4e3; }
+.stars-3 { color: var(--cost-5); }
+
+.hex-name
+{
+    position: absolute;
+    bottom: max(14%, 11px);  /* Always above the items */
+    z-index: 1;
+    max-width: 100%;
+    padding: 0 4px;
+    border-radius: 4px;
+    background: rgba(0, 0, 0, 0.7);
+    font-size: 0.62rem;
+    font-weight: 700;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.hex-items
+{
+    position: absolute;
+    bottom: -6px;
+    z-index: 1;
+    display: flex;
+    gap: 1px;
+}
+
+/* Three items never get wider than their hex plus its gap, so neighbours don't touch */
+.hex-items .item-xs { --item: min(16px, calc(var(--hex) / 3 + 1px)); width: var(--item); height: var(--item); }
+
+/**
+ * Role tags on carry and tank cards
+ */
+.carry-header { flex-wrap: wrap; }
+
+.role-tag
+{
+    margin-left: auto;
+    padding: 0.1rem 0.5rem;
+    border-radius: 6px;
+    font-size: 0.72rem;
+    font-weight: 800;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    border: 1px solid currentColor;
+}
+
+.role-carry { color: var(--tier-S); }
+.role-tank { color: var(--cost-3); }
+.role-fighter { color: var(--tier-A); }
+.role-flex { color: var(--muted); }

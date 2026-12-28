@@ -1,0 +1,271 @@
+/* "Learn to play" page: lesson menu on the left, one lesson at a time on the right */
+
+/* Link to the course from the tier list, for newcomers */
+.learn-hint
+{
+    display: inline-block;
+    margin-top: 0.6rem;
+    padding: 0.35rem 0.75rem;
+    border-radius: 99px;
+    border: 1px solid var(--accent);
+    background: rgba(228, 180, 76, 0.08);
+    color: var(--accent);
+    font-size: 0.85rem;
+    font-weight: 600;
+    text-decoration: none;
+}
+.learn-hint:hover { background: rgba(228, 180, 76, 0.18); }
+
+.learn-head { margin-bottom: 1.2rem; }
+.learn-head h1 { margin-bottom: 0.3rem; }
+.learn-head .muted { max-width: 46rem; font-size: 0.95rem; line-height: 1.5; }
+
+.learn-progress
+{
+    height: 8px;
+    max-width: 24rem;
+    margin-top: 0.9rem;
+    border-radius: 99px;
+    background: var(--border);
+    overflow: hidden;
+}
+.learn-progress span { display: block; height: 100%; background: var(--accent); transition: width 0.3s; }
+.learn-progress-text { font-size: 0.8rem; color: var(--muted); margin-top: 0.3rem; }
+
+.learn-layout
+{
+    display: grid;
+    grid-template-columns: 15rem minmax(0, 1fr);
+    gap: 1.2rem;
+    align-items: start;
+}
+
+/* Lesson menu */
+.learn-menu { position: sticky; top: 1rem; display: flex; flex-direction: column; gap: 0.6rem; }
+.learn-menu h4 { margin: 0.2rem 0 0.35rem 0.4rem; }
+.learn-menu a
+{
+    display: flex;
+    align-items: center;
+    gap: 0.55rem;
+    padding: 0.5rem 0.65rem;
+    border-radius: 8px;
+    color: var(--text);
+    text-decoration: none;
+    font-size: 0.9rem;
+    border: 1px solid transparent;
+}
+.learn-menu a:hover { background: rgba(255, 255, 255, 0.04); }
+.learn-menu a.active { border-color: var(--accent); background: rgba(228, 180, 76, 0.08); color: var(--accent); }
+.learn-menu-title { flex: 1; }
+.learn-check { color: #3fcf8e; font-weight: 700; }
+
+/* Lesson body */
+.learn-lesson { padding: 1.4rem 1.6rem; line-height: 1.6; }
+.learn-lesson h2 { font-size: 1.6rem; margin: 0.1rem 0 0.4rem; }
+.learn-lesson p { margin: 0.7rem 0; }
+.learn-kicker { font-size: 0.75rem; text-transform: uppercase; letter-spacing: 0.06em; color: var(--muted); margin: 0 !important; }
+.learn-intro { font-size: 1.05rem; color: var(--muted); }
+.learn-lesson strong { color: #fff; }
+
+.learn-list, .learn-steps { padding-left: 1.3rem; margin: 0.7rem 0; }
+.learn-list li, .learn-steps li { margin: 0.35rem 0; }
+.learn-steps li::marker { color: var(--accent); font-weight: 700; }
+
+.learn-note
+{
+    margin: 1rem 0;
+    padding: 0.75rem 0.95rem;
+    border-radius: 10px;
+    border-left: 4px solid;
+}
+.learn-tip { border-color: #3fcf8e; background: rgba(63, 207, 142, 0.08); }
+.learn-warn { border-color: var(--accent); background: rgba(228, 180, 76, 0.08); }
+
+.learn-table-wrap { overflow-x: auto; margin: 1rem 0; }
+.learn-table { border-collapse: collapse; min-width: 100%; font-size: 0.9rem; }
+.learn-table th, .learn-table td { padding: 0.45rem 0.7rem; border-bottom: 1px solid var(--border); text-align: left; }
+.learn-table th { color: var(--muted); font-weight: 600; font-size: 0.8rem; }
+
+/* Buttons */
+.learn-btn
+{
+    padding: 0.45rem 0.9rem;
+    border-radius: 8px;
+    border: 1px solid var(--border);
+    background: rgba(255, 255, 255, 0.04);
+    color: var(--text);
+    font: inherit;
+    font-size: 0.88rem;
+    cursor: pointer;
+}
+.learn-btn:hover { border-color: var(--accent); }
+.learn-btn.active { background: var(--accent); border-color: var(--accent); color: var(--bg); font-weight: 600; }
+.learn-btn:disabled { opacity: 0.45; cursor: default; }
+.learn-buttons { display: flex; flex-wrap: wrap; gap: 0.4rem; }
+.learn-done { margin-top: 1.2rem; }
+.learn-done.active { background: #3fcf8e; border-color: #3fcf8e; }
+
+.learn-pager
+{
+    display: flex;
+    justify-content: space-between;
+    gap: 1rem;
+    margin-top: 1.4rem;
+    padding-top: 1rem;
+    border-top: 1px solid var(--border);
+}
+.learn-pager-link { color: var(--accent); text-decoration: none; font-weight: 600; }
+.learn-pager-next { margin-left: auto; text-align: right; }
+
+/* Interactive examples */
+.learn-widget
+{
+    margin: 1.1rem 0;
+    padding: 1rem;
+    border-radius: 12px;
+    border: 1px dashed var(--border);
+    background: rgba(255, 255, 255, 0.02);
+}
+.learn-caption { font-size: 0.85rem; color: var(--muted); margin: 0.6rem 0 0 !important; }
+
+.stage-strip { display: grid; grid-template-columns: repeat(7, minmax(0, 1fr)); gap: 0.35rem; }
+.stage-round
+{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 0.15rem;
+    padding: 0.5rem 0.2rem;
+    border-radius: 8px;
+    font-size: 0.75rem;
+    text-align: center;
+    background: rgba(255, 255, 255, 0.04);
+    border-top: 3px solid var(--muted);
+}
+.stage-round strong { font-size: 0.95rem; }
+.round-augment { border-color: var(--cost-4); }
+.round-pvp { border-color: #ff5470; }
+.round-carousel { border-color: var(--cost-5); }
+.round-monsters { border-color: var(--cost-2); }
+
+.starup-row { display: flex; flex-wrap: wrap; align-items: flex-end; gap: 0.8rem; min-height: 72px; }
+.star-unit { display: flex; flex-direction: column; align-items: center; gap: 0.1rem; animation: learn-pop 0.25s ease-out; }
+.star-mark { color: var(--accent); font-size: 0.8rem; letter-spacing: -0.05em; }
+.star-unit-3 .star-mark { font-size: 1rem; }
+.starup .learn-buttons { margin-top: 0.7rem; }
+@keyframes learn-pop { from { transform: scale(0.6); opacity: 0; } to { transform: scale(1); opacity: 1; } }
+
+.interest-label { display: flex; flex-wrap: wrap; align-items: center; gap: 0.6rem; }
+.interest-label input { flex: 1; min-width: 10rem; accent-color: var(--accent); }
+.interest-label .gold { color: var(--accent); font-size: 1.2rem; min-width: 2ch; }
+.interest-coins { display: flex; gap: 0.35rem; margin-top: 0.7rem; }
+.coin
+{
+    width: 2.1rem;
+    height: 2.1rem;
+    display: grid;
+    place-items: center;
+    border-radius: 50%;
+    font-size: 0.75rem;
+    font-weight: 700;
+    border: 2px dashed var(--border);
+    color: var(--muted);
+}
+.coin.on { border: 2px solid var(--accent); background: rgba(228, 180, 76, 0.2); color: var(--accent); }
+
+.level-picker .learn-btn { padding: 0.35rem 0.6rem; font-size: 0.8rem; }
+.odds-bar { display: flex; height: 2rem; margin-top: 0.9rem; border-radius: 8px; overflow: hidden; }
+.odds-part { display: grid; place-items: center; font-size: 0.75rem; font-weight: 700; color: #0c0f16; transition: flex-grow 0.3s; }
+.odds-legend { display: flex; flex-wrap: wrap; gap: 0.4rem 1rem; list-style: none; padding: 0; margin: 0.6rem 0 0; font-size: 0.82rem; }
+.odds-dot { display: inline-block; width: 0.7rem; height: 0.7rem; border-radius: 3px; margin-right: 0.35rem; vertical-align: -1px; }
+.cost-bg-1 { background: var(--cost-1); }
+.cost-bg-2 { background: var(--cost-2); }
+.cost-bg-3 { background: var(--cost-3); }
+.cost-bg-4 { background: var(--cost-4); }
+.cost-bg-5 { background: var(--cost-5); }
+
+.learn-example-units { display: flex; flex-wrap: wrap; gap: 0.6rem; }
+.learn-example-traits { display: flex; flex-wrap: wrap; gap: 0.5rem; margin-top: 0.8rem; }
+.learn-caption a { color: var(--accent); }
+
+.cannon { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0.7rem; }
+.cannon-card
+{
+    display: flex;
+    flex-direction: column;
+    gap: 0.25rem;
+    padding: 0.8rem;
+    border-radius: 10px;
+    background: rgba(255, 255, 255, 0.04);
+    font-size: 0.88rem;
+}
+.cannon-visual { display: flex; align-items: center; gap: 0.5rem; margin-bottom: 0.3rem; }
+.cannon-arrow { color: var(--accent); font-size: 1.3rem; font-weight: 700; }
+.cannon-partner { width: 40px; height: 40px; border-radius: 8px; }
+.cannon-cd { color: var(--accent); font-size: 0.8rem; }
+
+/* Mobile: the menu becomes a horizontal strip of lessons */
+@media (max-width: 800px)
+{
+    .learn-layout { grid-template-columns: minmax(0, 1fr); }
+    .learn-menu { position: static; flex-direction: row; overflow-x: auto; gap: 0.3rem; padding-bottom: 0.3rem; }
+    .learn-menu-group { display: contents; }
+    .learn-menu h4 { display: none; }
+    .learn-menu a { flex: none; white-space: nowrap; border-color: var(--border); }
+    .learn-lesson { padding: 1rem; }
+    .learn-lesson h2 { font-size: 1.3rem; }
+    .stage-strip { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+    .cannon { grid-template-columns: minmax(0, 1fr); }
+}
+
+/* Lesson icons: in-game augment artwork */
+.lesson-icon { flex: none; border-radius: 6px; background: #12151d; }
+.lesson-icon-sm { width: 26px; height: 26px; }
+.lesson-icon-md { width: 40px; height: 40px; border-radius: 8px; }
+.lesson-icon-lg { width: 48px; height: 48px; border-radius: 10px; box-shadow: 0 0 0 1px var(--border); }
+.learn-lesson-title { display: flex; align-items: center; gap: 0.7rem; }
+.learn-tip strong { color: #3fcf8e; }
+.learn-warn strong { color: var(--accent); }
+
+/* Augments that matter for a lesson */
+.learn-augments { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 1fr)); gap: 0.6rem; margin: 1rem 0; padding: 0; list-style: none; }
+.learn-augments li { display: flex; align-items: flex-start; gap: 0.7rem; padding: 0.7rem; border: 1px solid var(--border); border-radius: 10px; font-size: 0.9rem; }
+.learn-augments li > span > strong:first-child { display: block; margin-bottom: 0.15rem; color: var(--accent); }
+
+/* Positioning example and first game */
+.board-side { margin: 0.8rem 0 0.3rem; text-align: center; font-size: 0.8rem; color: var(--muted); }
+.hex-role { display: grid; place-items: center; font-size: 0.62rem; font-weight: 700; color: #10131a; }
+.hex-role-tank { background: #6fa8ff; }
+.hex-role-fighter { background: #ff9f5a; }
+.hex-role-flex { background: #b9c2d0; }
+.hex-role-carry { background: var(--accent); }
+.first-title { display: flex; align-items: center; gap: 0.6rem; margin: 1.1rem 0 0.2rem; }
+.first-game .hex-compact { margin: 0.8rem 0; }
+.first-steps { display: grid; gap: 0.7rem; margin: 1rem 0; padding: 0; list-style: none; }
+.first-steps li { padding: 0.7rem 0.9rem; border-left: 3px solid var(--accent); border-radius: 0 10px 10px 0; background: rgba(255, 255, 255, 0.03); }
+.first-steps h4 { margin: 0; }
+.first-steps p { margin: 0.3rem 0 0; }
+.first-row { display: flex; flex-wrap: wrap; gap: 0.6rem 1rem; margin-top: 0.6rem; }
+.first-item { display: flex; align-items: center; gap: 0.5rem; font-size: 0.85rem; }
+.first-recipe { display: flex; align-items: center; gap: 3px; color: var(--muted); }
+
+/* Dictionary */
+.learn-glossary { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 270px), 1fr)); gap: 0.6rem; margin: 1rem 0; }
+.learn-glossary > div { padding: 0.6rem 0.8rem; border: 1px solid var(--border); border-radius: 10px; }
+.learn-glossary dt { font-weight: 700; color: var(--accent); }
+.learn-glossary dd { margin: 0.15rem 0 0; font-size: 0.9rem; }
+
+/* Phones: the whole board fits, with a legend because role names don't fit in the hexes */
+.board-legend { display: none; }
+
+@media (max-width: 640px)
+{
+    .learn-widget .hex-compact { padding: 0.2rem; }
+    .learn-widget .hex-board { --hex: calc((100vw - 11rem) / 7.6); }
+    .learn-widget .hex-row { gap: 3px; }
+    .learn-widget .hex-name { font-size: 0.5rem; padding: 0 2px; }
+    .hex-role { font-size: 0; }
+    .board-legend { display: flex; flex-wrap: wrap; justify-content: center; gap: 0.3rem 0.9rem; margin: 0.6rem 0 0; padding: 0; list-style: none; font-size: 0.8rem; }
+    .board-legend li { display: flex; align-items: center; gap: 0.35rem; }
+}

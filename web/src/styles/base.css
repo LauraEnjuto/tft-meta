@@ -1,0 +1,242 @@
+/**
+ * Theme, layout and shared text styles
+ */
+:root
+{
+    --bg: #0c0f16;
+    --panel: #141925;
+    --panel-hover: #1a2131;
+    --border: #252d3f;
+    --text: #e7eaf1;
+    --muted: #8b94a8;
+    --accent: #e4b44c;
+
+    --cost-1: #8f99a6;
+    --cost-2: #1eb07a;
+    --cost-3: #2d8ee0;
+    --cost-4: #c346e0;
+    --cost-5: #f0b43c;
+    --cost-7: #ff5470;
+
+    --tier-S: #ff6b6b;
+    --tier-A: #ff9f5a;
+    --tier-B: #ffd25a;
+    --tier-C: #9fdc6b;
+    --tier-D: #6bb6ff;
+
+    --place-great: #4ade80;
+    --place-good: #a3e48a;
+    --place-even: #e7eaf1;
+    --place-bad: #ff8a7a;
+
+    color-scheme: dark;
+    font-family: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+    background: var(--bg);
+    color: var(--text);
+}
+
+*
+{
+    box-sizing: border-box;
+}
+
+body
+{
+    margin: 0;
+    min-height: 100vh;
+    background: radial-gradient(ellipse at top, #182037 0%, var(--bg) 55%) fixed;
+}
+
+a
+{
+    color: inherit;
+    text-decoration: none;
+}
+
+h1, h2, h3, h4
+{
+    margin: 0;
+    font-weight: 650;
+}
+
+h1 { font-size: 1.6rem; }
+h2 { font-size: 1.15rem; margin-bottom: 0.4rem; }
+h3 { font-size: 1.05rem; }
+h4 { font-size: 0.8rem; text-transform: uppercase; letter-spacing: 0.05em; color: var(--muted); margin: 1rem 0 0.5rem; }
+
+.page
+{
+    max-width: 1280px;
+    margin: 0 auto;
+    padding: 1.5rem 1.25rem 3rem;
+}
+
+.muted { color: var(--muted); font-size: 0.85rem; }
+
+.place-great { color: var(--place-great); }
+.place-good { color: var(--place-good); }
+.place-even { color: var(--place-even); }
+.place-bad { color: var(--place-bad); }
+
+.message
+{
+    max-width: 640px;
+    margin: 4rem auto;
+    padding: 1.25rem 1.5rem;
+    background: var(--panel);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    text-align: center;
+}
+
+.message a { color: var(--accent); }
+.message-error { border-color: var(--tier-S); }
+
+.footer
+{
+    padding: 2rem 1rem;
+    text-align: center;
+    color: var(--muted);
+    font-size: 0.8rem;
+}
+
+/**
+ * Header
+ */
+.header
+{
+    position: sticky;
+    top: 0;
+    z-index: 10;
+    background: rgba(12, 15, 22, 0.88);
+    backdrop-filter: blur(10px);
+    border-bottom: 1px solid var(--border);
+}
+
+.header-inner
+{
+    max-width: 1280px;
+    margin: 0 auto;
+    padding: 0.75rem 1.25rem;
+    display: flex;
+    align-items: center;
+    gap: 1.5rem;
+    flex-wrap: wrap;
+}
+
+.logo
+{
+    font-size: 1.25rem;
+    font-weight: 700;
+}
+
+.logo-mark
+{
+    color: var(--bg);
+    background: var(--accent);
+    padding: 0.1rem 0.4rem;
+    border-radius: 6px;
+}
+
+.patch-info
+{
+    display: flex;
+    gap: 1rem;
+    align-items: center;
+    color: var(--muted);
+    font-size: 0.85rem;
+    flex-wrap: wrap;
+}
+
+.patch-pill
+{
+    color: var(--accent);
+    border: 1px solid var(--accent);
+    border-radius: 999px;
+    padding: 0.1rem 0.6rem;
+    font-weight: 600;
+}
+
+.mode-switch
+{
+    margin-left: auto;
+    display: flex;
+    background: var(--panel);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 3px;
+}
+
+.mode-switch a
+{
+    padding: 0.4rem 0.9rem;
+    border-radius: 8px;
+    font-weight: 600;
+    font-size: 0.9rem;
+    color: var(--muted);
+}
+
+.mode-switch a.active
+{
+    background: var(--accent);
+    color: var(--bg);
+}
+
+.lang-switch
+{
+    display: flex;
+    background: var(--panel);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 3px;
+}
+
+.lang-switch button
+{
+    border: 0;
+    background: transparent;
+    color: var(--muted);
+    font: inherit;
+    font-size: 0.8rem;
+    font-weight: 700;
+    padding: 0.35rem 0.6rem;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+.lang-switch button.active
+{
+    background: var(--text);
+    color: var(--bg);
+}
+
+/**
+ * Data freshness banner
+ */
+.data-warning
+{
+    max-width: 1280px;
+    margin: 1rem auto 0;
+    padding: 0.7rem 1rem;
+    border-radius: 10px;
+    border: 1px solid;
+    font-size: 0.9rem;
+}
+
+.data-warning-error { color: #ffb4a8; border-color: var(--place-bad); background: rgba(255, 138, 122, 0.08); }
+.data-warning-warning { color: var(--accent); border-color: var(--accent); background: rgba(228, 180, 76, 0.08); }
+.data-warning-info { color: #a9c8ff; border-color: #6b9cff; background: rgba(107, 156, 255, 0.08); }
+
+@media (max-width: 1320px) { .data-warning { margin: 1rem 1.25rem 0; } }
+
+.footer p
+{
+    margin: 0.3rem auto;
+    max-width: 60rem;
+}
+
+.footer .legal
+{
+    font-size: 0.72rem;
+    opacity: 0.8;
+}

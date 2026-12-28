@@ -1,0 +1,280 @@
+/**
+ * Champion portrait
+ */
+.champion
+{
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 3px;
+}
+
+.champion-frame
+{
+    width: 48px;
+    height: 48px;
+    border-radius: 8px;
+    border: 2px solid var(--cost-1);
+    overflow: hidden;
+    background: #222;
+}
+
+.champion-frame img
+{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+.champion-lg .champion-frame { width: 64px; height: 64px; border-radius: 10px; }
+
+.cost-1 { border-color: var(--cost-1); }
+.cost-2 { border-color: var(--cost-2); }
+.cost-3 { border-color: var(--cost-3); }
+.cost-4 { border-color: var(--cost-4); }
+.cost-5 { border-color: var(--cost-5); }
+.cost-6, .cost-7 { border-color: var(--cost-7); box-shadow: 0 0 8px rgba(255, 84, 112, 0.5); }
+
+.champion-stars
+{
+    position: absolute;
+    top: -9px;
+    z-index: 1;
+    font-size: 0.6rem;
+    letter-spacing: -1px;
+    color: var(--cost-5);
+    text-shadow: 0 0 3px #000, 0 0 3px #000;
+}
+
+.champion-items
+{
+    display: flex;
+    gap: 1px;
+}
+
+.champion-name
+{
+    font-size: 0.75rem;
+    max-width: 72px;
+    text-align: center;
+    line-height: 1.1;
+}
+
+/**
+ * Item icon
+ */
+.item-icon
+{
+    display: inline-block;
+    border-radius: 4px;
+    border: 1px solid #000;
+    background: #222;
+    object-fit: cover;
+}
+
+.item-xs { width: 16px; height: 16px; border-radius: 3px; }
+.item-sm { width: 26px; height: 26px; }
+.item-md { width: 34px; height: 34px; }
+
+.item-missing
+{
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 0.7rem;
+    color: var(--muted);
+}
+
+/**
+ * Trait badge (hexagon)
+ */
+.trait
+{
+    display: inline-flex;
+    align-items: center;
+    gap: 3px;
+    font-size: 0.8rem;
+    font-weight: 600;
+}
+
+.trait-hex
+{
+    width: 24px;
+    height: 26px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    clip-path: polygon(50% 0, 100% 25%, 100% 75%, 50% 100%, 0 75%, 0 25%);
+    background: #3a4152;
+}
+
+.trait-hex img
+{
+    width: 16px;
+    height: 16px;
+    filter: brightness(0);
+}
+
+.trait-style-0 .trait-hex img { filter: none; opacity: 0.7; }
+.trait-style-1 .trait-hex { background: #b07a52; }
+.trait-style-2 .trait-hex { background: #a9b6c4; }
+.trait-style-3 .trait-hex { background: #e6b844; }
+.trait-style-4 .trait-hex,
+.trait-style-5 .trait-hex { background: linear-gradient(135deg, #7ef0e0, #c48cff 50%, #ffd27a); }
+
+.trait-count { color: var(--muted); }
+.trait-name { margin-right: 0.6rem; }
+
+/**
+ * Tier badge
+ */
+.tier-badge
+{
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 800;
+    color: #111;
+    border-radius: 10px;
+    flex-shrink: 0;
+}
+
+.tier-badge-md { width: 30px; height: 30px; font-size: 1rem; }
+.tier-badge-lg { width: 56px; min-height: 56px; font-size: 1.8rem; align-self: stretch; }
+.tier-badge-xl { width: 72px; height: 72px; font-size: 2.4rem; border-radius: 14px; }
+
+.tier-S { background: var(--tier-S); }
+.tier-A { background: var(--tier-A); }
+.tier-B { background: var(--tier-B); }
+.tier-C { background: var(--tier-C); }
+.tier-D { background: var(--tier-D); }
+
+/**
+ * Comp row (tier list)
+ */
+.comp-row
+{
+    position: relative;
+}
+
+.comp-row-link
+{
+    display: grid;
+    grid-template-columns: 220px 1fr auto;
+    align-items: center;
+    gap: 1rem;
+    padding: 0.75rem 1rem;
+    background: var(--panel);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    transition: background 0.15s, border-color 0.15s, transform 0.15s;
+}
+
+.comp-row-link:hover
+{
+    background: var(--panel-hover);
+    border-color: #3a4560;
+    transform: translateX(2px);
+}
+
+.comp-name
+{
+    display: block;
+    font-weight: 650;
+    margin-bottom: 0.4rem;
+}
+
+.comp-traits
+{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.35rem;
+}
+
+.comp-units
+{
+    display: flex;
+    gap: 0.15rem;
+    align-items: flex-start;
+    min-width: 0;
+    padding-top: 8px;
+}
+
+/* Always one row: champions shrink to fit. The name makes them findable with Ctrl+F */
+.comp-units .champion { flex: 0 1 59px; min-width: 0; }
+.comp-units .champion-frame { width: 100%; max-width: 42px; height: auto; aspect-ratio: 1; }
+.comp-units .champion-items { max-width: 100%; }
+.comp-units .item-icon { flex: 0 1 auto; min-width: 0; height: auto; aspect-ratio: 1; }
+.comp-units .champion-name { max-width: 100%; font-size: 0.65rem; color: var(--muted); }
+
+.comp-stats
+{
+    display: grid;
+    grid-template-columns: repeat(4, auto);
+    gap: 0 1.2rem;
+    margin: 0;
+    text-align: right;
+}
+
+.comp-stats dt
+{
+    font-size: 0.7rem;
+    color: var(--muted);
+    white-space: nowrap;
+}
+
+.comp-stats dd
+{
+    margin: 0;
+    font-size: 1.05rem;
+    font-weight: 650;
+}
+
+@media (max-width: 900px)
+{
+    .comp-row-link { grid-template-columns: 1fr; }
+    .comp-stats { text-align: left; }
+}
+
+.champion-xs .champion-frame { width: 22px; height: 22px; border-width: 1px; border-radius: 4px; }
+.trait-hex-sm { width: 20px; height: 22px; }
+.trait-hex-sm img { width: 13px; height: 13px; }
+
+/**
+ * Copy team code button
+ */
+.copy-code
+{
+    display: inline-flex;
+    align-items: center;
+    gap: 0.4rem;
+    border: 1px solid var(--border);
+    background: var(--panel);
+    color: var(--muted);
+    border-radius: 8px;
+    padding: 0.25rem 0.5rem;
+    font: inherit;
+    font-size: 0.8rem;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.copy-code:hover { color: var(--accent); border-color: var(--accent); }
+.copy-code.copied { color: var(--place-great); border-color: var(--place-great); }
+.copy-code-label { padding: 0.4rem 0.8rem; font-size: 0.9rem; }
+
+.comp-row > .copy-code
+{
+    position: absolute;
+    top: 50%;
+    right: 0.7rem;
+    transform: translateY(-50%);
+}
+
+/* Room for the copy button so it never covers the stats */
+.comp-row:has(> .copy-code) > .comp-row-link
+{
+    padding-right: 3.4rem;
+}

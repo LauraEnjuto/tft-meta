@@ -1,0 +1,75 @@
+/**
+ * Stage plan (early, mid, final, level 9) and board editor
+ */
+.stage-tabs { display: flex; justify-content: center; flex-wrap: wrap; gap: 0.35rem; margin: 0.2rem 0 0.5rem; }
+
+.stage-tabs button,
+.editor-toggle
+{
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    background: transparent;
+    padding: 0.3rem 0.7rem;
+    color: var(--muted);
+    font: inherit;
+    font-size: 0.8rem;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+.stage-tabs button:hover,
+.editor-toggle:hover { color: var(--text); }
+
+.stage-tabs button.active,
+.editor-toggle.active { border-color: var(--accent); background: var(--accent); color: var(--bg); }
+
+.plan-list { display: flex; flex-direction: column; gap: 0.45rem; margin: 0; padding: 0; list-style: none; }
+
+.plan-stage,
+.plan-late
+{
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.45rem;
+    width: 100%;
+    padding: 0.5rem 0.6rem;
+    border: 1px solid var(--border);
+    border-radius: 9px;
+    background: rgba(0, 0, 0, 0.18);
+    color: inherit;
+    font: inherit;
+    text-align: left;
+}
+
+.plan-stage { cursor: pointer; }
+.plan-stage:hover { border-color: var(--muted); }
+.plan-stage.active { border-color: var(--accent); }
+.plan-list .level-badge { font-size: 0.75rem; }
+.plan-units { display: inline-flex; flex-wrap: wrap; gap: 0.35rem; }
+.plan-swap { display: flex; flex-wrap: wrap; align-items: center; gap: 0.45rem; }
+.plan-note { font-size: 0.75rem; }
+
+/* Editor */
+.hex-editing { outline: 2px dashed var(--accent); outline-offset: -2px; }
+.hex-editing .hex-drop .hex:not(.hex-filled) { background: rgba(228, 180, 76, 0.12); }
+.hex-editing .hex-drop:hover .hex:not(.hex-filled) { background: rgba(228, 180, 76, 0.35); }
+.hex-editing .hex-button:hover .hex-filled { filter: brightness(1.2); }
+.hex-selected .hex-filled { background: #fff; }
+.hex-editing .hex-drop { touch-action: none; user-select: none; }
+.hex-dragged { z-index: 5; pointer-events: none; cursor: grabbing; }
+.hex-button:focus-visible { outline: 2px solid var(--text); }
+
+.editor-bar
+{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 0.6rem;
+    min-height: 1.9rem;
+    font-size: 0.8rem;
+    color: var(--accent);
+}
+
+.editor-error { color: #ff8a8a; }

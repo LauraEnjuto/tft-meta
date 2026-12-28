@@ -1,0 +1,204 @@
+/**
+ * Hover cards for champions and traits
+ */
+[data-tip] { cursor: help; }
+
+.hover-card
+{
+    position: fixed;
+    z-index: 100;
+    width: 300px;
+    max-width: calc(100vw - 20px);
+    padding: 0.8rem;
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    background: var(--panel);
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+    font-size: 0.82rem;
+    line-height: 1.4;
+    pointer-events: none;
+}
+
+.hover-head { display: flex; align-items: center; gap: 0.6rem; margin-bottom: 0.5rem; }
+
+/* Champion card: splash art header with name, cost and traits */
+.hover-splash
+{
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 1.2rem;
+    min-height: 130px;
+    margin: -0.8rem -0.8rem 0;
+    padding: 0.75rem 0.8rem;
+    border-radius: 12px 12px 0 0;
+    background:
+        linear-gradient(90deg, rgba(14, 17, 26, 0.92) 0%, rgba(14, 17, 26, 0.55) 55%, rgba(14, 17, 26, 0.1) 100%),
+        var(--splash) center 20% / cover;
+}
+
+.hover-splash-title { display: flex; flex-wrap: wrap; align-items: center; gap: 0.4rem; }
+.hover-splash-title strong { margin-right: auto; }
+.hover-splash-title strong { font-size: 1.15rem; text-shadow: 0 1px 4px #000; }
+
+.hover-cost
+{
+    padding: 0.1rem 0.5rem;
+    border: 1px solid currentColor;
+    border-radius: 8px;
+    background: rgba(0, 0, 0, 0.55);
+    font-size: 0.75rem;
+    font-weight: 800;
+    white-space: nowrap;
+}
+
+.hover-splash-traits { display: flex; flex-direction: column; gap: 0.3rem; text-shadow: 0 1px 3px #000; }
+
+.hover-unlock
+{
+    display: flex;
+    gap: 0.45rem;
+    margin: 0 -0.8rem;
+    padding: 0.55rem 0.8rem;
+    background: rgba(0, 0, 0, 0.35);
+    border-bottom: 1px solid var(--border);
+    font-weight: 600;
+}
+
+.hover-unlock .lock-icon { flex: none; width: 14px; height: 14px; margin-top: 2px; fill: var(--accent); }
+.hover-splash + .hover-section, .hover-unlock + .hover-section { border-top: 0; }
+
+.hover-champion { position: relative; line-height: 0; }
+.hover-champion .lock-icon { position: absolute; right: -3px; bottom: -3px; width: 13px; height: 13px; padding: 1px; border-radius: 4px; background: #111; fill: var(--accent); }
+.hover-head div { display: flex; flex-direction: column; }
+.hover-head strong { font-size: 1rem; }
+.hover-portrait { width: 44px; height: 44px; border: 2px solid; border-radius: 8px; object-fit: cover; }
+.hover-trait-icon { width: 28px; height: 28px; }
+
+.hover-traits { display: flex; flex-wrap: wrap; gap: 0.3rem 0.8rem; margin-bottom: 0.5rem; }
+.hover-trait { display: inline-flex; align-items: center; gap: 0.25rem; font-weight: 600; }
+.hover-trait img { width: 18px; height: 18px; }
+
+.hover-section { padding-top: 0.5rem; border-top: 1px solid var(--border); }
+.hover-section p { margin: 0.25rem 0 0; }
+
+.hover-rows { margin: 0.5rem 0 0; padding: 0; list-style: none; }
+.hover-rows li { margin-top: 0.25rem; color: var(--muted); }
+.hover-rows li.active { color: var(--text); font-weight: 600; }
+
+.hover-breakpoints { display: flex; gap: 0.3rem; margin-top: 0.5rem; }
+.hover-breakpoints span { padding: 0.05rem 0.45rem; border-radius: 6px; background: var(--border); font-weight: 700; opacity: 0.6; }
+.hover-breakpoints span.active { opacity: 1; outline: 1px solid var(--text); }
+
+.hover-champions { display: flex; flex-wrap: wrap; gap: 0.25rem; margin-top: 0.6rem; }
+.hover-champions img { width: 28px; height: 28px; border: 2px solid; border-radius: 6px; }
+
+.hover-stats
+{
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.4rem 0.9rem;
+    margin-top: 0.6rem;
+    padding-top: 0.5rem;
+    border-top: 1px solid var(--border);
+}
+
+.hover-items { display: inline-flex; gap: 0.2rem; }
+
+.hover-breakpoints .trait-style-1 { background: #b07a52; color: #111; }
+.hover-breakpoints .trait-style-2 { background: #a9b6c4; color: #111; }
+.hover-breakpoints .trait-style-3 { background: #e6b844; color: #111; }
+.hover-breakpoints .trait-style-4,
+.hover-breakpoints .trait-style-5,
+.hover-breakpoints .trait-style-6 { background: linear-gradient(135deg, #7ef0e0, #c48cff 50%, #ffd27a); color: #111; }
+
+/* Full texts on the champion and trait pages */
+.ability-card p { margin: 0.4rem 0 0; line-height: 1.5; }
+
+/* Padlock on champion portraits everywhere */
+.champion-frame { position: relative; }
+.champion-frame .lock-icon
+{
+    position: absolute;
+    right: 1px;
+    bottom: 1px;
+    width: 14px;
+    height: 14px;
+    padding: 2px;
+    border-radius: 4px;
+    background: rgba(0, 0, 0, 0.75);
+    fill: var(--accent);
+}
+
+.champion-unlock { display: flex; align-items: center; gap: 0.4rem; margin: 0.3rem 0 0.5rem; font-weight: 600; }
+.champion-unlock .lock-icon { width: 14px; height: 14px; fill: var(--accent); }
+
+/* Role, mana and base stats written by hand */
+.role-pill, .hover-role
+{
+    padding: 0.15rem 0.55rem;
+    border: 1px solid var(--border);
+    border-radius: 999px;
+    background: rgba(255, 255, 255, 0.06);
+    color: var(--muted);
+    font-size: 0.8rem;
+    font-weight: 700;
+}
+.hover-splash-title .hover-role { font-size: 0.7rem; padding: 0.05rem 0.45rem; border-color: rgba(255, 255, 255, 0.35); background: rgba(10, 12, 18, 0.85); color: #f0f2f6; }
+
+.mana-pill
+{
+    display: inline-block;
+    margin-left: 0.4rem;
+    padding: 0.1rem 0.5rem;
+    border-radius: 999px;
+    background: rgba(70, 140, 255, 0.18);
+    color: #8fb8ff;
+    font-size: 0.72rem;
+    font-weight: 800;
+    vertical-align: middle;
+}
+
+.base-stats { display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 0.4rem; margin: 0.9rem 0 0; }
+.base-stats > div { padding: 0.4rem 0.5rem; border: 1px solid var(--border); border-radius: 8px; background: rgba(0, 0, 0, 0.2); text-align: center; }
+.base-stats dt { color: var(--muted); font-size: 0.72rem; }
+.base-stats dd { margin: 0; font-weight: 800; }
+.base-stats.compact { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 0.25rem; margin-top: 0.5rem; }
+.base-stats.compact > div { padding: 0.2rem 0.3rem; }
+.base-stats.compact dt { font-size: 0.62rem; }
+.base-stats.compact dd { font-size: 0.8rem; }
+
+.hero-augment h2 { color: #e9c25a; }
+
+@media (max-width: 700px)
+{
+    .base-stats { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+}
+
+.hero-form { margin-top: 0.9rem; padding-top: 0.9rem; border-top: 1px solid var(--border); }
+.hero-form h3 { margin: 0.6rem 0 0.4rem; font-size: 1rem; }
+.hero-form p { margin: 0 0 0.4rem; }
+
+/* Ability numbers: orange, with icons for what they scale with */
+.scale-value { display: inline-flex; align-items: center; gap: 1px; color: #f5a03c; font-weight: 800; white-space: nowrap; }
+.scale-icon { width: 1.15em; height: 1.15em; flex-shrink: 0; vertical-align: -0.2em; }
+.scale-ap { color: #8e7dff; }
+.scale-ad { color: #f08a2c; }
+.scale-hp { color: #3ccf6e; }
+
+.base-stats dt { display: flex; align-items: center; justify-content: center; gap: 0.25rem; }
+.base-stats dt .scale-icon { width: 1.1em; height: 1.1em; }
+img.scale-icon { object-fit: contain; }
+
+.hero-augment-head { display: flex; align-items: center; gap: 0.8rem; margin-bottom: 0.6rem; }
+.hero-augment-head h2 { margin: 0; }
+.hero-augment-head .muted { font-size: 0.78rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.04em; }
+.hero-augment-icon { width: 52px; height: 52px; border-radius: 10px; border: 1px solid #6b5a2a; background: #12151d; padding: 3px; }
+
+/* Ability icons saved by hand */
+.ability-heading { display: flex; align-items: center; gap: 0.6rem; }
+.ability-icon { flex-shrink: 0; border: 1px solid #6b5a2a; border-radius: 8px; background: #0d1016; }
+.ability-icon-lg { width: 44px; height: 44px; }
+.ability-icon-md { width: 36px; height: 36px; }
+.ability-icon-sm { width: 26px; height: 26px; border-radius: 6px; }

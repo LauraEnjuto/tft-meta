@@ -1,0 +1,45 @@
+/**
+ * Player search
+ */
+.player-search { display: flex; gap: 0.5rem; margin-bottom: 0.75rem; }
+.player-search .button-link { cursor: pointer; }
+
+.player-recent { display: flex; flex-wrap: wrap; gap: 0.75rem; margin: 0 0 1rem; font-size: 0.9rem; }
+
+.player-head { margin-bottom: 1rem; }
+.player-head h2 { margin: 0 0 0.5rem; }
+.player-head p { margin: 0.5rem 0 0; }
+
+.player-ranks { display: flex; flex-wrap: wrap; gap: 0.5rem 1.5rem; }
+
+.player-game
+{
+    display: grid;
+    grid-template-columns: 110px 1fr;
+    gap: 1rem;
+    align-items: center;
+    margin-bottom: 0.75rem;
+}
+
+.player-place
+{
+    display: flex;
+    flex-direction: column;
+    gap: 0.15rem;
+    padding-left: 0.75rem;
+    border-left: 4px solid currentColor;
+    font-size: 0.8rem;
+}
+
+.player-place strong { font-size: 1.6rem; line-height: 1; }
+.player-place span { color: var(--text); }
+.player-place span.muted { color: var(--muted); }
+
+.player-board { display: flex; flex-direction: column; gap: 0.5rem; min-width: 0; }
+.player-meta { display: flex; gap: 1rem; font-weight: 600; }
+.player-traits, .player-units { display: flex; flex-wrap: wrap; gap: 0.35rem; }
+
+@media (max-width: 640px)
+{
+    .player-game { grid-template-columns: 1fr; }
+}

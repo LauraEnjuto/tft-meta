@@ -1,0 +1,29 @@
+{
+  "name": "tft-meta-local",
+  "private": true,
+  "type": "module",
+  "description": "Web local de meta TFT (Solo Q y Double Up) calculada con la API de Riot",
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "dev": "vite --config web/vite.config.js",
+    "build": "vite build --config web/vite.config.js",
+    "collect": "node collector/collect.ts",
+    "stats": "node collector/stats.ts",
+    "test:collector": "node collector/selftest.ts",
+    "static": "node collector/static.ts",
+    "analyze": "node analysis/analyze.ts",
+    "test:analysis": "node analysis/selftest.ts",
+    "planner": "node collector/planner.ts",
+    "update": "node collector/update.ts",
+    "patch": "node collector/patches.ts",
+    "schedule": "node collector/schedule.ts"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^6.3.1",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "vite": "^8.4.2"
+  }
+}

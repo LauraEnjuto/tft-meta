@@ -1,0 +1,13 @@
+[
+ {
+  "version": "16.24",
+  "firstSeen": null,
+  "label": "19.1b"
+ },
+ {
+  "version": "16.24",
+  "firstSeen": "2026-12-16T05:00:00.000Z",
+  "label": "19.2",
+  "manual": true
+ }
+]

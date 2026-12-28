@@ -1,0 +1,3212 @@
+{
+  "_ayuda": "Textos escritos a mano. Tienen prioridad sobre los de Riot. Lo que se deja vacío no se muestra. \"nombre\", \"campeones\", \"coste\" y \"rasgos\" son solo de referencia. En campeones: \"unlock\" es cómo se desbloquea (vacío si está en la tienda desde el principio), \"name\" y \"desc\" son el nombre y el texto de su habilidad. Los campos terminados en \"En\" son la versión en inglés (si faltan se usa el español). Los números que aún no se conocen se escriben como \"?\". En campeones también: \"role\", \"mana\" (\"30/90\"), \"stats\" (hp, armor, mr, ad, as, range) y \"heroAugment\" (name, desc y, si lo transforma, role, abilityName, mana, abilityDesc y stats). \"scales\" (y \"abilityScales\" en heroAugment) dice qué potencia a cada número de la habilidad, en orden: \"ap\", \"ad\", \"hp\", \"amp\", \"as\", \"armor\", \"mr\", \"omnivamp\", \"crit\" o combinados con \"+\" (\"ap+ad\"). Los números sueltos que escalan se escriben entre llaves: {50%}.",
+  "traits": {
+    "DA_Arcanist19": {
+      "nombre": "Arcanólogo",
+      "campeones": "Annie, Karthus, Mel, Swain, Vladimir, Ziggs, Zoe",
+      "desc": "Tu equipo obtiene poder de habilidad; los Arcanólogos obtienen más.",
+      "rows": [
+        "12% de poder de habilidad; 25% de poder de habilidad para los Arcanólogos",
+        "18% de poder de habilidad; 50% de poder de habilidad para los Arcanólogos",
+        "35% de poder de habilidad; 80% de poder de habilidad para los Arcanólogos"
+      ],
+      "descEn": "Your team gains Ability Power, Arcanists gain more.",
+      "rowsEn": [
+        "12% Ability Power; 25% Ability Power for Arcanists",
+        "18% Ability Power; 50% Ability Power for Arcanists",
+        "35% Ability Power; 80% Ability Power for Arcanists"
+      ]
+    },
+    "DA_Encore19": {
+      "nombre": "Bis",
+      "campeones": "Ezreal, Jhin, Lucian, Neeko, Taliyah, Varus, Yuumi",
+      "desc": "Cuando los campeones de Bis disparan proyectiles con sus habilidades, disparan uno más con menos efectividad.",
+      "rows": [
+        "25% de efectividad",
+        "50% de efectividad"
+      ],
+      "descEn": "When Encore champions fire projectiles with their Abilities, they fire an extra one with reduced effectiveness.",
+      "rowsEn": [
+        "25% effectiveness",
+        "50% effectiveness"
+      ]
+    },
+    "DA_Virtuosos19": {
+      "nombre": "Clásica",
+      "campeones": "Jhin, Katarina, Nasus, Renata Glasc, Samira, Thresh, Vladimir",
+      "desc": "Los campeones de Clásica cautivan a los enemigos de formas únicas. Obtienen amplificación de daño, que aumenta un 1% por cada 6 s que un enemigo pase cautivado.",
+      "rows": [
+        "8% de amplificación de daño; los cautivados infligen un 10% menos de daño.",
+        "20% de amplificación de daño; al morir, los cautivados lanzan rosas que curan a un campeón de Clásica un 8% de su vida",
+        "38% de amplificación de daño; al morir, los cautivados tienen un 15% de probabilidad de unirse a tu banquillo."
+      ],
+      "descEn": "Classical champions Captivate enemies in unique ways. They gain Damage Amp, increased by 1% every 6 seconds an enemy is Captivated.",
+      "rowsEn": [
+        "8% Damage Amp; the Captivated deal 10% reduced damage.",
+        "20% Damage Amp; the Captivated throw roses on death, healing a Classical champion for 8% Health",
+        "38% Damage Amp; the Captivated have a 15% chance to join your bench on death."
+      ]
+    },
+    "DA_Collab19": {
+      "nombre": "Colaboración",
+      "campeones": "Sona",
+      "desc": "Los campeones de Colaboración se inspiran tras recibir o infligir daño 8 veces y obtienen daño de ataque y poder de habilidad.\nCada 7 inspiraciones durante combates contra jugadores, obtienes copias de campeones de Colaboración.",
+      "rows": [
+        "12% de daño de ataque y poder de habilidad",
+        "22% de daño de ataque y poder de habilidad"
+      ],
+      "descEn": "Collab champions become inspired after taking or dealing damage 8 times, gaining Attack Damage and Ability Power.\nEvery 7 inspirations during player combat, gain copies of Collab champions.",
+      "rowsEn": [
+        "12% Attack Damage and Ability Power",
+        "22% Attack Damage and Ability Power"
+      ]
+    },
+    "DA_Juggernaut19": {
+      "nombre": "Coloso",
+      "campeones": "Annie, Braum, Ekko, Gragas, Olaf, Taric, Vi, Yorick, Zac",
+      "desc": "Los Colosos obtienen durabilidad, que aumenta según la vida que les falte.",
+      "rows": [
+        "Del 18% al 25% de durabilidad",
+        "Del 28% al 35% de durabilidad",
+        "Del 35% al 48% de durabilidad"
+      ],
+      "descEn": "Juggernauts gain Durability, increasing based on their missing Health.",
+      "rowsEn": [
+        "18% to 25% Durability",
+        "28% to 35% Durability",
+        "35% to 48% Durability"
+      ]
+    },
+    "DA_Choreographer19": {
+      "nombre": "Coreógrafo",
+      "campeones": "Ahri, Garen, Lulu, Nidalee, Rakan, Renata Glasc, Syndra, Viego",
+      "desc": "Los aliados que empiezan en las 2 filas delanteras obtienen escudo. El resto de aliados obtiene amplificación de daño. Los Coreógrafos obtienen el doble.",
+      "rows": [
+        "150 de escudo; 6% de amplificación de daño",
+        "225 de escudo; 9% de amplificación de daño",
+        "375 de escudo; 13% de amplificación de daño",
+        "550 de escudo; 18% de amplificación de daño"
+      ],
+      "descEn": "Allies who start in the front 2 rows gain Shield. All other allies gain Damage Amp. Choreographers gain double.",
+      "rowsEn": [
+        "150 Shield; 6% Damage Amp",
+        "225 Shield; 9% Damage Amp",
+        "375 Shield; 13% Damage Amp",
+        "550 Shield; 18% Damage Amp"
+      ]
+    },
+    "DA_EDM19": {
+      "nombre": "EDM",
+      "campeones": "Jax, Vi",
+      "desc": "",
+      "rows": [
+        "Las habilidades de EDM se vuelven más duras, mejores, más rápidas y más fuertes."
+      ],
+      "descEn": "",
+      "rowsEn": [
+        "EDM Abilities become harder, better, faster, and stronger."
+      ]
+    },
+    "DA_Seraphine19_RisingStarTrait": {
+      "nombre": "Estrella emergente",
+      "campeones": "",
+      "desc": "Tras cada combate, Seraphine atrae a nuevos seguidores y te da un campeón al azar.\nCuando subes un campeón a 3 estrellas, se convierte en Estrella emergente: mejora su habilidad y te da una recompensa especial de suscriptor.\nTras subir 4 campeones a 3 estrellas, ¡se convierte en Superestrella!",
+      "rows": [
+        "(1) "
+      ],
+      "descEn": "After combat, Seraphine attracts new followers, granting you a random champion.\nWhen you 3-star a champion, she becomes a Rising Star, upgrading her Ability and granting you a special subscriber reward.\nAfter 3-starring 4 champions, she becomes a Superstar!"
+    },
+    "DA_Swiftstriker19": {
+      "nombre": "Golpeveloz",
+      "campeones": "Ashe, Bardo, Jax, Kayle, Locke, Yunara, Zeri, Ziggs",
+      "desc": "Tu equipo obtiene un 10% de velocidad de ataque.\nLos Golpeveloz obtienen más cada 2 s, hasta 5 veces.",
+      "rows": [
+        "5% de velocidad de ataque por acumulación",
+        "8% de velocidad de ataque por acumulación",
+        "15% de velocidad de ataque por acumulación",
+        "22% de velocidad de ataque por acumulación"
+      ],
+      "descEn": "Your team gains 10% Attack Speed.\nSwiftstrikers gain more every 2 seconds, up to 5 times.",
+      "rowsEn": [
+        "5% Attack Speed per stack",
+        "8% Attack Speed per stack",
+        "15% Attack Speed per stack",
+        "22% Attack Speed per stack"
+      ]
+    },
+    "DA_Heavenscale19": {
+      "nombre": "Gu Feng",
+      "campeones": "Janna, Lee Sin, Wukong, Xayah",
+      "desc": "Los campeones de Gu Feng obtienen estadísticas según tu nivel de jugador.",
+      "rows": [
+        "2% de daño de ataque y poder de habilidad y 2 de armadura y resistencia mágica por nivel.",
+        "Y un 2% de vida por nivel.",
+        "Elige entre dos pergaminos que pueden equipar los campeones de Gu Feng. Uno de ellos abre un peligroso camino hacia el nivel 11."
+      ],
+      "descEn": "Gu Feng champions gain stats, scaling with your player level.",
+      "rowsEn": [
+        "2% Attack Damage and Ability Power and 2 Armor and Magic Resist per level.",
+        "AND 2% Health per level.",
+        "Choose between two Scrolls that can be equipped by Gu Feng champions. One of the Scrolls opens a dangerous path to Level 11."
+      ]
+    },
+    "DA_Bodyguard19": {
+      "nombre": "Guardaespaldas",
+      "campeones": "Jax, Kennen, K'Sante, Leona, Lillia, Nasus, Tibbers",
+      "desc": "Mientras quede al menos un Guardaespaldas vivo, tu equipo obtiene 15 de armadura y resistencia mágica. Los Guardaespaldas obtienen más.",
+      "rows": [
+        "22 de armadura y resistencia mágica",
+        "55 de armadura y resistencia mágica",
+        "105 de armadura y resistencia mágica"
+      ],
+      "descEn": "While at least one Bodyguard is alive, your team gains 15 Armor and Magic Resist. Bodyguards gain more.",
+      "rowsEn": [
+        "22 Armor and Magic Resist",
+        "55 Armor and Magic Resist",
+        "105 Armor and Magic Resist"
+      ]
+    },
+    "DA_Heartsteel19": {
+      "nombre": "HEARTSTEEL",
+      "campeones": "Alune, Aphelios, Ezreal, Kayn, K'Sante, Sett, Yone",
+      "desc": "Los miembros de HEARTSTEEL dan bonificaciones a tu equipo:\nSett: 75 de vida · Kayn: 7% de daño de ataque · Ezreal: 10% de probabilidad de golpe crítico · K'Sante: 8 de armadura y resistencia mágica · Alune: 7% de poder de habilidad · Yone: 5% de omnisucción · Aphelios: 6% de velocidad de ataque · Emblema: 3% de durabilidad · Sona: 5% más de curación y escudos",
+      "rows": [
+        "Los miembros de HEARTSTEEL dan bonificaciones a tu equipo.",
+        "Elige a tu favorito: su habilidad se potencia.",
+        "Elige un 2.º favorito.",
+        "Los campeones de HEARTSTEEL obtienen un 140% adicional de las bonificaciones de HEARTSTEEL activas. Prismático: ¡abróchate el cinturón, HEARTSTEEL HA VUELTO!"
+      ],
+      "descEn": "HEARTSTEEL members grant your team bonuses:\nSett: 75 Health · Kayn: 7% Attack Damage · Ezreal: 10% Critical Strike Chance · K'Sante: 8 Armor and Magic Resist · Alune: 7% Ability Power · Yone: 5% Omnivamp · Aphelios: 6% Attack Speed · Emblem: 3% Durability · Sona: 5% increased Healing and Shielding",
+      "rowsEn": [
+        "HEARTSTEEL members grant your team bonuses.",
+        "Choose a Bias, empowering their Ability.",
+        "Choose a 2nd Bias.",
+        "HEARTSTEEL champions gain an additional 140% of active HEARTSTEEL bonuses. Prismatic: Buckle up, HEARTSTEEL IS BACK!"
+      ]
+    },
+    "DA_GlitterBomb19": {
+      "nombre": "Hyperpop",
+      "campeones": "Kobuko, Lulu, Teemo, Tristana, Ziggs",
+      "desc": "Los campeones de Hyperpop obtienen vida y velocidad de ataque. Tras cada combate contra jugadores, generan 3/6/12/40 de Hype según su nivel de estrellas, más 1 de Hype por eliminación.\n¡Cada vez que alcanzas un nuevo nivel de Hype, obtienes recompensas especiales! En los niveles más altos del rasgo, ganas más Hype.",
+      "rows": [
+        "100 de vida, 10% de velocidad de ataque",
+        "150 de vida, 15% de velocidad de ataque, Hype x1.5",
+        "200 de vida, 20% de velocidad de ataque, Hype x2.5",
+        "350 de vida, 33% de velocidad de ataque, Hype x3"
+      ],
+      "descEn": "Hyperpop champions gain Health and Attack Speed. After player combat, they generate 3/6/12/40 Hype based on their star level + 1 Hype per takedown.\nEach time you hit a new Hype Level, gain special rewards! At higher trait tiers, gain more Hype!",
+      "rowsEn": [
+        "100 Health, 10% Attack Speed",
+        "150 Health, 15% Attack Speed, 1.5x Hype",
+        "200 Health, 20% Attack Speed, 2.5x Hype",
+        "350 Health, 33% Attack Speed, 3x Hype"
+      ]
+    },
+    "DA_Illbeats19": {
+      "nombre": "Illbeats",
+      "campeones": "Braum, Draven, Illaoi, Yuumi",
+      "desc": "Abre la mesa de mezclas de Illbeats para repartir decibelios. Los campeones de Illbeats reciben distintas estadísticas según tu mezcla. Tu equipo obtiene el 50% de la mezcla.",
+      "rows": [
+        "10 decibelios",
+        "16 decibelios",
+        "18 decibelios. La mezcla es un 50% más fuerte."
+      ],
+      "descEn": "Open the Illbeats Mixer to allocate Decibels. Illbeats champions receive different stats based on your mix. Your team gains 50% of the mix.",
+      "rowsEn": [
+        "10 Decibels",
+        "16 Decibels",
+        "18 Decibels. The mix is 50% stronger."
+      ]
+    },
+    "DA_Seraphine19_IndieTrait": {
+      "nombre": "Indie",
+      "campeones": "",
+      "desc": "Tras cada combate, Seraphine atrae a nuevos seguidores y te da un campeón al azar.\nCuando subes un campeón a 3 estrellas, se convierte en Estrella emergente: mejora su habilidad y te da una recompensa especial de suscriptor.\nTras subir 4 campeones a 3 estrellas, ¡se convierte en Superestrella!",
+      "rows": [
+        "(1) "
+      ],
+      "descEn": "After combat, Seraphine attracts new followers, granting you a random champion.\nWhen you 3-star a champion, she becomes a Rising Star, upgrading her Ability and granting you a special subscriber reward.\nAfter 3-starring 4 champions, she becomes a Superstar!"
+    },
+    "DA_MysticInstrument19": {
+      "nombre": "Instrumento místico",
+      "campeones": "",
+      "desc": "Reúne los cinco instrumentos místicos para que Malzahar escriba su obra maestra y desbloquea al Barón Nashor.\nNo se puede colocar en combate.",
+      "rows": [],
+      "descEn": "Collect all five Mystical Instruments to write Malzahar's masterpiece and unlock Baron Nashor!\nCannot be fielded in combat."
+    },
+    "DA_IonicSpark19": {
+      "nombre": "Ionic Spark",
+      "campeones": "Annie, Aurora, Briar, Elise, Gwen, Jinx, Lux, Shyvana, Tibbers, Yunara",
+      "desc": "Los fans animan a los miembros de Ionic Spark con regalos cada 4 s. Los miembros de Ionic Spark obtienen vida.",
+      "rows": [
+        "100 de vida; cartas que restauran un 2% de vida y dan un 7% de velocidad de ataque",
+        "225 de vida; regalos personalizados que dan un 25% de daño de ataque o un 25% de poder de habilidad",
+        "400 de vida; ¡cada 2 combates contra jugadores, ganas oro y un consumible!",
+        "¡Los fans invaden el escenario!"
+      ],
+      "descEn": "Fans cheer on Ionic Spark members with gifts every 4 seconds. Ionic Spark members gain Health.",
+      "rowsEn": [
+        "100 Health; Letters that restore 2% Health and grant 7% Attack Speed",
+        "225 Health; Personalized gifts that grant 25% Attack Damage or 25% Ability Power",
+        "400 Health; Every 2 player combats, gain gold and a consumable!",
+        "Fans rush the stage!"
+      ]
+    },
+    "DA_Jazz19": {
+      "nombre": "Jazz",
+      "campeones": "Bardo, Galio, Lucian, Smeech",
+      "desc": "Por cada rasgo activo (salvo los únicos), tu equipo obtiene vida adicional y amplificación de daño.",
+      "rows": [
+        "1% de vida, 1% de amplificación de daño",
+        "1.5% de vida, 1.5% de amplificación de daño",
+        "Más vida y amplificación de daño que con 3; los campeones de Jazz obtienen un 50% más."
+      ],
+      "descEn": "For each active trait (except uniques), your team gains bonus Health and Damage Amp.",
+      "rowsEn": [
+        "1% Health, 1% Damage Amp",
+        "1.5% Health, 1.5% Damage Amp",
+        "More Health and Damage Amp than with 3; Jazz champions gain 50% more."
+      ]
+    },
+    "DA_KDA19": {
+      "nombre": "K/DA",
+      "campeones": "Ahri, Akali, Evelynn, Gragas, Kai'Sa, Leona, Lillia, Neeko",
+      "desc": "Los campeones de K/DA lanzan nuevas canciones según la suma de sus niveles de estrellas. Al empezar el combate y a los 8 s, obtienen poder por cada una de sus canciones.",
+      "rows": [
+        "POP/STARS: las habilidades cuestan un 8% menos de maná.",
+        "DRUM GO DUM: escudo del 12% de su vida durante 8 s.",
+        "VILLAIN: 45% de velocidad de ataque que decae a lo largo de 8 s.",
+        "I'LL SHOW YOU: todos los efectos anteriores aumentan x1.25.",
+        "WATCH ME: aturde a todos los enemigos durante 0.8 s.",
+        "FIRESTARTER: los enemigos reciben un 8% de su vida máxima como daño mágico a lo largo de 8 s.",
+        "GIRLS: los miembros de K/DA ascienden a 4 estrellas."
+      ],
+      "descEn": "K/DA champions release new songs based on their total star level. At combat start and after 8 seconds, they gain power for each of their songs.",
+      "rowsEn": [
+        "POP/STARS: Abilities cost 8% less Mana.",
+        "DRUM GO DUM: 12% Health Shield for 8 seconds.",
+        "VILLAIN: 45% Attack Speed that decays over 8 seconds.",
+        "I'LL SHOW YOU: Boost all previous effects by 1.25.",
+        "WATCH ME: Stun all enemies for 0.8 seconds.",
+        "FIRESTARTER: Enemies take 8% max Health magic damage over 8 seconds.",
+        "GIRLS: K/DA members ascend to 4-star."
+      ]
+    },
+    "DA_Frontman19": {
+      "nombre": "Líder",
+      "campeones": "Elise, Galio, Illaoi, Kobuko, Nunu y Willump, Renekton, Sett, Shyvana, Swain, Thresh",
+      "desc": "Tu equipo obtiene 100 de vida. Los Líderes obtienen más, y aumenta tras su primer lanzamiento.",
+      "rows": [
+        "15% de vida, que sube a un 25%",
+        "22% de vida, que sube a un 40%",
+        "35% de vida, que sube a un 60%"
+      ],
+      "descEn": "Your team gains 100 Health. Frontmen gain more, which increases after the first time they cast.",
+      "rowsEn": [
+        "15% Health, increased to 25% Health",
+        "22% Health, increased to 40% Health",
+        "35% Health, increased to 60% Health"
+      ]
+    },
+    "DA_Pentakill19": {
+      "nombre": "Pentakill",
+      "campeones": "Gnar, Karthus, Kayle, Mordekaiser, Olaf, Viego, Yorick",
+      "desc": "Los miembros de Pentakill obtienen daño de ataque y poder de habilidad.\nLos primeros enemigos que bajan del 10% de vida son ejecutados e invocan un necrófago aliado en su lugar.",
+      "rows": [
+        "15% de daño de ataque y poder de habilidad, 2 enemigos",
+        "35% de daño de ataque y poder de habilidad, 3 enemigos",
+        "40% de daño de ataque y poder de habilidad, 4 enemigos. El primer enemigo en morir invoca a la Doncella de Hierro. Prismático: ¡¡¡POGO!!!"
+      ],
+      "descEn": "Pentakill members gain Attack Damage and Ability Power.\nThe first few enemies to drop below 10% Health are executed and summon an allied ghoul in their place.",
+      "rowsEn": [
+        "15% Attack Damage and Ability Power, 2 enemies",
+        "35% Attack Damage and Ability Power, 3 enemies",
+        "40% Attack Damage and Ability Power, 4 enemies. The first enemy to die summons the Iron Maiden instead. Prismatic: MOSH PIT!!!"
+      ]
+    },
+    "DA_OceanSong19": {
+      "nombre": "Pop playero",
+      "campeones": "Ashe, Graves, Renekton, Syndra, Taliyah, Taric, Zac, Zoe",
+      "desc": "Obtienes instrumentos colocables que potencian a los aliados adyacentes. Los aliados potenciados regeneran un 2% de vida cada 3 s.\nLos campeones de Pop playero potenciados obtienen velocidad de ataque y además regeneran maná cada 3 s.",
+      "rows": [
+        "1 instrumento; 25% de velocidad de ataque, 5 de maná",
+        "2 instrumentos; 45% de velocidad de ataque, 9 de maná",
+        "Y cada 10 s, una brisa marina cura a los campeones de Pop playero un 20% de su vida y les da 30 de maná"
+      ],
+      "descEn": "Gain placeable instruments that empower adjacent allies. Empowered allies regenerate 2% Health every 3 seconds.\nEmpowered Beach Pop champions gain Attack Speed and also regenerate Mana every 3 seconds.",
+      "rowsEn": [
+        "1 Instrument; 25% Attack Speed, 5 Mana",
+        "2 Instruments; 45% Attack Speed, 9 Mana",
+        "AND every 10 seconds, an ocean breeze heals Beach Pop champions for 20% Health and grants them 30 Mana"
+      ]
+    },
+    "DA_Prodigy19": {
+      "nombre": "Prodigio",
+      "campeones": "Alune, Ekko, Janna, Lux, Malzahar, Neeko",
+      "desc": "Tu equipo obtiene 1 de regeneración de maná. Los Prodigios obtienen más.",
+      "rows": [
+        "2 de regeneración de maná",
+        "3 de regeneración de maná",
+        "5 de regeneración de maná",
+        "6 de regeneración de maná; el aliado con menos vida se cura un 10% del daño que infligen las habilidades de los Prodigios."
+      ],
+      "descEn": "Your team gains 1 Mana Regen. Prodigies gain more.",
+      "rowsEn": [
+        "2 Mana Regen",
+        "3 Mana Regen",
+        "5 Mana Regen",
+        "6 Mana Regen; the lowest Health ally heals for 10% of damage dealt by Prodigies' Abilities."
+      ]
+    },
+    "DA_Hitmaker19": {
+      "nombre": "Productor de éxitos",
+      "campeones": "Jinx, Lucian, Miss Fortune, Senna, Tristana, Xayah",
+      "desc": "Los Productores de éxitos obtienen un 12% de daño de ataque. Los que tienen más objetos se convierten en Peces gordos y obtienen aún más daño de ataque.",
+      "rows": [
+        "1 Pez gordo, 20% de daño de ataque",
+        "2 Peces gordos, 45% de daño de ataque"
+      ],
+      "descEn": "Hitmakers gain 12% Attack Damage. The Hitmakers with the most items become Big Shots, gaining even more Attack Damage.",
+      "rowsEn": [
+        "1 Big Shot, 20% Attack Damage",
+        "2 Big Shots, 45% Attack Damage"
+      ]
+    },
+    "DA_RnB19": {
+      "nombre": "R&B",
+      "campeones": "Mel, Rell",
+      "desc": "",
+      "rows": [
+        "Tu equipo recibe un 6% menos de daño de habilidades.",
+        "Tu Mel y tu Rell más fuertes quedan unidas por el alma: el 70% del daño que recibe Mel pasa a Rell, y Rell se cura un 25% del daño que inflige Mel."
+      ],
+      "descEn": "",
+      "rowsEn": [
+        "Your team takes 6% less damage from Abilities.",
+        "Your strongest Mel and Rell are soul-linked. 70% of damage Mel takes is redirected to Rell. Rell heals for 25% of damage dealt by Mel."
+      ]
+    },
+    "DA_Renegade19": {
+      "nombre": "Renegado",
+      "campeones": "Aurora, Evelynn, Graves, Pyke, Qiyana, Samira",
+      "desc": "Los Renegados obtienen precisión, probabilidad de golpe crítico y daño crítico.",
+      "rows": [
+        "15% de probabilidad de golpe crítico, 12%",
+        "20% de probabilidad de golpe crítico, 16%",
+        "25% de probabilidad de golpe crítico, 20%",
+        "35% de probabilidad de golpe crítico, 22%. Además, los Renegados obtienen un 10% de durabilidad."
+      ],
+      "descEn": "Renegades gain Precision, Critical Strike Chance, and Critical Strike Damage.",
+      "rowsEn": [
+        "15% Critical Strike Chance, 12%",
+        "20% Critical Strike Chance, 16%",
+        "25% Critical Strike Chance, 20%",
+        "35% Critical Strike Chance, 22%. Additionally, Renegades gain 10% Durability."
+      ]
+    },
+    "DA_Manager19": {
+      "nombre": "Representante",
+      "campeones": "Alune, Dr. Mundo, Leona",
+      "desc": "Obtienes un hexágono con foco. El aliado que esté en él obtiene bonificaciones al empezar el combate y cada 5 s.",
+      "rows": [
+        "6% de daño de ataque y poder de habilidad",
+        "Y 8 de maná",
+        "¡Y suelta 1 de oro!"
+      ],
+      "descEn": "Gain a spotlight hex. The ally standing in it gains bonuses at combat start and every 5 seconds.",
+      "rowsEn": [
+        "6% Attack Damage and Ability Power",
+        "AND 8 Mana",
+        "AND they drop 1 Gold!"
+      ]
+    },
+    "DA_DemonVision19": {
+      "nombre": "Rock",
+      "campeones": "Camille, Locke, Olaf, Pyke, Swain, Varus, Vayne",
+      "desc": "El Ídolo Infernal se hace más fuerte según el nivel de estrellas de tus campeones de Rock.",
+      "rows": [
+        "Invoca al Ídolo Infernal.",
+        "Se cura un 10% del daño que infligen los campeones de Rock.",
+        "¡Al lanzar su habilidad, dispara una ráfaga enorme que atraviesa al mayor número de enemigos!",
+        "Cada 3 s que siga vivo, 2 rayos golpean a los enemigos cercanos y repiten un 18% del daño de los campeones de Rock como daño mágico."
+      ],
+      "descEn": "The Infernal Idol grows stronger based on the star level of your Rock champions.",
+      "rowsEn": [
+        "Summon the Infernal Idol.",
+        "He heals for 10% of damage dealt by Rock champions.",
+        "On cast, he fires a massive blast through the most enemies!",
+        "Every 3 seconds he lives, 2 bolts blast nearby enemies, repeating 18% of damage dealt by Rock champions as magic damage."
+      ]
+    },
+    "DA_Seraphine19_SuperstarTrait": {
+      "nombre": "Superestrella",
+      "campeones": "",
+      "desc": "Tras cada combate, Seraphine atrae a nuevos seguidores y te da un campeón al azar.\nCuando subes un campeón a 3 estrellas, se convierte en Estrella emergente: mejora su habilidad y te da una recompensa especial de suscriptor.\nTras subir 4 campeones a 3 estrellas, ¡se convierte en Superestrella!",
+      "rows": [
+        "(1) "
+      ],
+      "descEn": "After combat, Seraphine attracts new followers, granting you a random champion.\nWhen you 3-star a champion, she becomes a Rising Star, upgrading her Ability and granting you a special subscriber reward.\nAfter 3-starring 4 champions, she becomes a Superstar!"
+    },
+    "DA_Trickshot19": {
+      "nombre": "Tirodiestro",
+      "campeones": "Draven, Gnar, Kai'Sa, Samira, Twisted Fate, Vayne",
+      "desc": "Los ataques y habilidades de los Tirodiestros rebotan. Cada rebote inflige un porcentaje del daño del rebote anterior.",
+      "rows": [
+        "1 rebote; 22% del daño anterior",
+        "1 rebote; 30% del daño anterior",
+        "2 rebotes; 30% del daño anterior"
+      ],
+      "descEn": "Trickshots' attacks and Abilities ricochet. Each ricochet deals a percentage of the previous bounce's damage.",
+      "rowsEn": [
+        "1 ricochet; 22% of previous damage",
+        "1 ricochet; 30% of previous damage",
+        "2 ricochets; 30% of previous damage"
+      ]
+    },
+    "DA_TrueDamage19": {
+      "nombre": "True Damage",
+      "campeones": "Akali, Ekko, Kennen, Qiyana, Senna, Yasuo",
+      "desc": "En la cara A, ganas Bling al ganar combates contra jugadores. En la cara B, lo ganas al perder.\nCada 4 rondas, eliges entre convertir el Bling en recompensas o seguir subiendo.",
+      "rows": [
+        "Cara A (ganar): los miembros de True Damage infligen un 18% de daño verdadero adicional. Ganas 2 de Bling por eliminación + 15 si ganas el combate. Cara B (perder): al perder, ganas 22 de Bling + 4 por cada derrota seguida. Si ganas, pierdes el 10% de tu Bling.",
+        "Cara A: 67% de daño verdadero. 10 de Bling por eliminación + 30 si ganas el combate. Cara B: cada ronda, tras el combate, recuperas 2 de vida de jugador y ganas 2 de experiencia.",
+        "Prismático. Cara A: ¡suena KNOW MY NAME en el tocadiscos! Los miembros de True Damage infligen un 99% de daño verdadero adicional y ganan el doble de Bling. Cara B: ¡suena GIANTS en el tocadiscos! Los miembros de True Damage infligen un 99% de daño verdadero adicional y sueltan oro al matar."
+      ],
+      "descEn": "While on the A-Side, earn Bling for winning player combat. On the B-Side, earn Bling for losing.\nEvery 4 rounds, choose to convert Bling into rewards or Keep Rising.",
+      "rowsEn": [
+        "A-Side (win): True Damage members deal 18% bonus true damage. Gain 2 Bling on kill + 15 if you win combat. B-Side (lose): after losing, gain 22 Bling + 4 per consecutive loss. If you win, lose 10% of your Bling.",
+        "A-Side: 67% true damage. 10 Bling on kill + 30 if you win combat. B-Side: each round after combat, heal 2 player Health and gain 2 XP.",
+        "Prismatic. A-Side: KNOW MY NAME blasts from the record player! True Damage members deal 99% bonus true damage and earn double the Bling. B-Side: GIANTS blasts from the record player! True Damage members deal 99% bonus true damage and drop gold on kill."
+      ]
+    },
+    "DA_Mosher19": {
+      "nombre": "Verdugo",
+      "campeones": "Briar, Camille, Katarina, Kayn, Smeech, Viego, Yasuo, Yone",
+      "desc": "Los Verdugos obtienen velocidad de ataque y omnisucción, que aumentan hasta un 100% según la vida que les falte.",
+      "rows": [
+        "20% de velocidad de ataque, 8% de omnisucción",
+        "35% de velocidad de ataque, 10% de omnisucción",
+        "55% de velocidad de ataque, 12% de omnisucción"
+      ],
+      "descEn": "Slayers gain Attack Speed and Omnivamp, which increases up to 100%, based on their missing Health.",
+      "rowsEn": [
+        "20% Attack Speed, 8% Omnivamp",
+        "35% Attack Speed, 10% Omnivamp",
+        "55% Attack Speed, 12% Omnivamp"
+      ]
+    },
+    "DA_MissFortune19_UniqueTrait": {
+      "nombre": "8 bits",
+      "campeones": "Miss Fortune",
+      "desc": "Lleva la cuenta del daño que inflige tu equipo; el de Miss Fortune cuenta el triple. Cada vez que superas una puntuación máxima, obtienes un premio.\nPuntuaciones: 50 000 · 80 000 · 125 000 · 175 000 · 275 000 · 500 000 · 700 000 · 1 000 000",
+      "rows": [
+        "(1) "
+      ],
+      "descEn": "Keep score of your team's damage dealt, with Miss Fortune's damage counting triple. When you beat a high score, get a prize.\nHigh scores: 50,000 · 80,000 · 125,000 · 175,000 · 275,000 · 500,000 · 700,000 · 1,000,000"
+    },
+    "DA_Janna19_UniqueTrait": {
+      "nombre": "Bendición del viento",
+      "campeones": "Janna",
+      "desc": "Al empezar el combate, tu Janna más fuerte lanza un tornado hacia delante que lanza por los aires a los enemigos a su paso durante 1,25/1,75/99 s.",
+      "rows": [
+        "(1) "
+      ],
+      "descEn": "Combat Start: Your strongest Janna releases a tornado that travels forward, knocking up enemies in its path for 1.25/1.75/99 seconds."
+    },
+    "DA_Rakan19_UniqueTrait": {
+      "nombre": "Boy band",
+      "campeones": "Rakan",
+      "desc": "A Rakan lo acompañan 2 clones colocables que tienen el 50% de su vida máxima, infligen el 30% de su daño y copian sus objetos completos, radiantes y emblemas.",
+      "rows": [
+        "(1) "
+      ],
+      "descEn": "Rakan is accompanied by 2 placeable clones that have 50% of his max Health, deal 30% damage, and copy his completed, Radiant, and Emblem items."
+    },
+    "DA_Malzahar19_UniqueTrait": {
+      "nombre": "Compositor",
+      "campeones": "Malzahar",
+      "desc": "Los instrumentos místicos pueden aparecer en tu tienda; hay uno de cada rareza.\nPor cada uno que tengas, tu equipo obtiene un 3% de poder de habilidad. Malzahar obtiene el doble.\nSi Malzahar ha infligido 60 000 de daño y tienes los 5 instrumentos, escribe su obra maestra y desbloquea al Barón Nashor.",
+      "rows": [
+        "(1) "
+      ],
+      "descEn": "Mystical Instruments can appear in your Shop. There is one of each rarity.\nFor each one you have, your team gains 3% Ability Power. Malzahar gains double.\nIf he has dealt 60,000 damage and you have all 5 instruments, Malzahar writes his masterpiece, unlocking Baron Nashor."
+    },
+    "DA_Gwen19_UniqueTrait": {
+      "nombre": "Corazón melódico",
+      "campeones": "Gwen",
+      "desc": "Durante los primeros 12 s del combate, tu Gwen más fuerte está rodeada de niebla y no puede ser objetivo de ataques. Los aliados dentro de la niebla obtienen un 10% de durabilidad.",
+      "rows": [
+        "(1) "
+      ],
+      "descEn": "For the first 12 seconds of combat, your strongest Gwen is surrounded by Mist and cannot be targeted by attacks. Allies gain 10% Durability while within the Mist."
+    },
+    "DA_Alistar19_UniqueTrait": {
+      "nombre": "Country",
+      "campeones": "Alistar",
+      "desc": "Al empezar el combate: si tu Alistar más fuerte tiene más de 450 de vida adicional, obtiene un 15% de durabilidad.",
+      "rows": [
+        "(1) "
+      ],
+      "descEn": "Combat start: If your strongest Alistar has over 450 bonus Health, he gains 15% Durability."
+    },
+    "DA_Nunu19_UniqueTrait": {
+      "nombre": "Disco",
+      "campeones": "Nunu y Willump",
+      "desc": "Tu equipo se cura un 0,8% de su vida máxima por segundo.\nTras lanzar su habilidad 6 veces, Nunu entra en Fiebre disco y da a tu equipo un 125% de velocidad de ataque.",
+      "rows": [
+        "(1) "
+      ],
+      "descEn": "Your team heals for 0.8% max Health per second.\nEnter Disco Fever after casting 6 times, granting your team 125% Attack Speed."
+    },
+    "DA_Rell19_UniqueTrait": {
+      "nombre": "Dominio de los ritmos",
+      "campeones": "Rell",
+      "desc": "Al bajar al 50% de vida, Rell se sube a su montura y se cura por completo en 1,5 s.",
+      "rows": [
+        "(1) "
+      ],
+      "descEn": "At 50% Health, Rell mounts up and fully heals over 1.5 seconds."
+    },
+    "DA_Amumu19_UniqueTrait": {
+      "nombre": "Emo",
+      "campeones": "Amumu",
+      "desc": "Amumu obtiene 25/40/55 de armadura y resistencia mágica si empieza el combate sin aliados adyacentes.",
+      "rows": [
+        "(1) "
+      ],
+      "descEn": "Amumu gains 25/40/55 Armor and Magic Resist if he starts combat with no adjacent allies."
+    },
+    "DA_Akali_TrueDamage19_UniqueTrait": {
+      "nombre": "Estilo libre",
+      "campeones": "Akali",
+      "desc": "Akali obtiene una pasiva distinta en cada cara del disco de True Damage. La cara A genera oro. La cara B recupera vida del jugador.",
+      "rows": [
+        "(1) "
+      ],
+      "descEn": "Akali gains a different passive on each side of the True Damage record. A-Side prints gold. B-Side restores player health."
+    },
+    "DA_Zeri19_UniqueTrait": {
+      "nombre": "Gótica",
+      "campeones": "Zeri",
+      "desc": "La primera vez en cada combate que tu Zeri más fuerte daña a un enemigo, unos murciélagos vampíricos le roban un 8% de daño de ataque y se lo dan a ella.",
+      "rows": [
+        "(1) "
+      ],
+      "descEn": "The first time your strongest Zeri damages an enemy each combat, vampiric bats steal 8% Attack Damage from them, bringing it back to her."
+    },
+    "DA_DrMundo19_UniqueTrait": {
+      "nombre": "Magnate discográfico",
+      "campeones": "Dr. Mundo",
+      "desc": "Obtienes un Contrato discográfico ahora y cada 4 rondas. Los campeones con contrato obtienen un 5% de amplificación de daño y sus asesinatos dan a Dr. Mundo 25 de vida permanente.\nEl contrato vuelve a ti si el artista se vende o pasa al banquillo.",
+      "rows": [
+        "(1) "
+      ],
+      "descEn": "Gain a Record Contract now and every 4 rounds. Contracted champions gain 5% Damage Amp and their kills grant Dr. Mundo 25 permanent Health.\nThe Record Contract is returned when the Recording Artist is sold or benched."
+    },
+    "DA_Nidalee19_UniqueTrait": {
+      "nombre": "Mariachi",
+      "campeones": "Nidalee",
+      "desc": "Si Nidalee lanza su habilidad con más del 75% de vida, se transforma en puma y lanza Fiesta de saltos. Si no, lanza Danza de la vida.\nCada vez que baja del 50% de vida, salta hacia atrás y vuelve a su forma humana.",
+      "rows": [
+        "(1) "
+      ],
+      "descEn": "When Nidalee casts her Ability while above 75% Health, she transforms into Cougar Form and casts Pounce Party. Otherwise, she casts Dance of Life.\nWhenever she drops below 50% Health, she leaps away and transforms back to Human form."
+    },
+    "DA_BaronNashor19_UniqueTrait": {
+      "nombre": "Monstruo orquesta",
+      "campeones": "Barón Nashor",
+      "desc": "El Barón Nashor ocupa 2 huecos del equipo y es imparable.\nTras su primer lanzamiento, envuelve el tablero con su canción y roba un 5% de daño de ataque, poder de habilidad, velocidad de ataque y probabilidad de golpe crítico a todos los enemigos.",
+      "rows": [
+        "(1) "
+      ],
+      "descEn": "Baron Nashor takes up 2 team slots and is unstoppable.\nAfter the first time Baron Nashor casts, he envelops the board in song, stealing 5% Attack Damage, Ability Power, Attack Speed, and Critical Strike Chance from all enemies."
+    },
+    "DA_Sona19_UniqueTrait": {
+      "nombre": "Productora",
+      "campeones": "Sona",
+      "desc": "Cuando Sona está en el tablero, eliges una banda para destacar y obtienes su rasgo.\nSona convierte todo su daño de ataque y velocidad de ataque adicionales en poder de habilidad.",
+      "rows": [
+        "(1) "
+      ],
+      "descEn": "When Sona is fielded, choose a band to feature, gaining their trait.\nSona converts all bonus Attack Damage and Attack Speed into Ability Power."
+    },
+    "DA_Teemo19_UniqueTrait": {
+      "nombre": "Rey de la expectación",
+      "campeones": "Teemo",
+      "desc": "Cada vez que un campeón de Hyperpop inflige o recibe 2500 de daño, guardas 1 de Hype de Hyperpop extra.",
+      "rows": [
+        "(1) "
+      ],
+      "descEn": "Whenever a Hyperpop champion deals 2500 damage or takes 2500 damage, store an extra Hyperpop Hype."
+    },
+    "DA_Garen19_UniqueTrait": {
+      "nombre": "Synthwave",
+      "campeones": "Garen",
+      "desc": "Al bajar al 35% de vida, obtiene durante 4 s un escudo igual al 40% de la curación y los escudos recibidos en el combate.",
+      "rows": [
+        "(1) "
+      ],
+      "descEn": "At 35% Health, gain Shield for 4 seconds equal to 40% of Healing and Shielding received this combat."
+    },
+    "DA_TwistedFate19_UniqueTrait": {
+      "nombre": "Tango",
+      "campeones": "Twisted Fate",
+      "desc": "Twisted Fate marca al aliado más cercano como su pareja de tango. Se enciende de pasión y obtiene un 15% de velocidad de ataque; su daño aplica un 1% de quemadura y un 33% de heridas a los enemigos durante 3 s.",
+      "rows": [
+        "(1) "
+      ],
+      "descEn": "Twisted Fate marks the nearest ally as his Tango Partner. They ignite with passion, gaining 15% Attack Speed. Their damage 1% Burns and 33% Wounds enemies for 3 seconds."
+    }
+  },
+  "champions": {
+    "DA_Elise19": {
+      "nombre": "Elise",
+      "coste": 1,
+      "rasgos": "Líder, Ionic Spark",
+      "unlock": "",
+      "name": "Maraña",
+      "desc": "Al transformarse en araña, obtiene 280/330/400 de vida máxima. A continuación, lanza una telaraña de fuego al enemigo que haya infligido más daño esta ronda, lo que aturde al primer enemigo golpeado durante 1.5 s e inflige 90/135/200 de daño mágico.\nLos siguientes lanzamientos curan 230/300/350 y luego disparan telarañas.",
+      "nameEn": "Cocoon",
+      "descEn": "Transform into Spider Form, gaining 280/330/400 max Health. Fire webbing at the enemy that dealt the most damage this round, stunning the first enemy hit for 1.5 s and dealing 90/135/200 magic damage.\nSubsequent casts heal 230/300/350, then fire webbing.",
+      "role": "Tanque de magia",
+      "stats": {
+        "hp": 700,
+        "armor": 40,
+        "mr": 40,
+        "ad": 50,
+        "as": 0.6,
+        "range": 1
+      },
+      "heroAugment": {
+        "name": "Bite Marks",
+        "desc": "Obtienes 1 Elise. Tu Elise más fuerte se convierte en una asesina mágica con un mordisco que reactiva contra enemigos con poca vida al conseguir un asesinato.",
+        "role": "Asesino de magia",
+        "abilityName": "Bite Marks",
+        "mana": "0/30",
+        "abilityDesc": "Inflige 250/375/600 de daño mágico al objetivo, que aumenta en un 40% contra tanques. Si esto acaba con su objetivo, asciende y se vuelve inalcanzable antes de caer junto al enemigo con menos vida a 4 hexágonos y reactivar la habilidad, lo que inflige un 70% del daño.",
+        "stats": {
+          "hp": 700,
+          "armor": 40,
+          "mr": 40,
+          "ad": 40,
+          "as": 0.7,
+          "range": 1
+        },
+        "descEn": "Gain 1 Elise. Your strongest Elise becomes a Magic Assassin with a bite that recasts on low Health enemies after a takedown.",
+        "abilityDescEn": "Deal 250/375/600 magic damage to the target, increased by 40% against tanks. If this kills the target, ascend and become untargetable, then land next to the lowest Health enemy within 4 hexes and recast the ability for 70% damage.",
+        "roleEn": "Magic Assassin",
+        "abilityScales": [
+          "ap"
+        ],
+        "abilityNameEn": "Bite Marks",
+        "nameEn": "Bite Marks"
+      },
+      "mana": "60/120",
+      "roleEn": "Magic Tank",
+      "scales": [
+        "ap",
+        "ap",
+        "ap"
+      ]
+    },
+    "DA_Gnar19": {
+      "nombre": "Gnar",
+      "coste": 1,
+      "rasgos": "Pentakill, Tirodiestro",
+      "unlock": "",
+      "name": "Hard rock",
+      "desc": "Pasiva: Cada tercer ataque se sustituye por una roca, que inflige 120/180/270 de daño físico y otorga a Gnar un {9%} de velocidad de ataque.",
+      "role": "Especialista híbrido",
+      "mana": "0/3",
+      "stats": {
+        "hp": 500,
+        "armor": 25,
+        "mr": 25,
+        "ad": 40,
+        "as": 0.7,
+        "range": 4
+      },
+      "nameEn": "Hard Rock",
+      "descEn": "Passive: Every third attack is replaced by a boulder that deals 120/180/270 physical damage and grants Gnar {9%} Attack Speed.",
+      "roleEn": "Hybrid Specialist",
+      "scales": [
+        "ad",
+        "ap"
+      ]
+    },
+    "DA_Katarina19": {
+      "nombre": "Katarina",
+      "coste": 1,
+      "rasgos": "Verdugo, Clásica",
+      "unlock": "",
+      "name": "Sonata siniestra",
+      "desc": "Gira y asesta un tajo a los enemigos adyacentes, lo que inflige 120/180/285 de daño mágico. Después, destripa al objetivo actual y le inflige 240/360/610 de daño mágico. Los enemigos golpeados quedan cautivados durante 8 s.\nLos enemigos cautivados otorgan bonificaciones a los campeones de Clásica.",
+      "role": "Luchador de magia",
+      "mana": "0/40",
+      "stats": {
+        "hp": 650,
+        "armor": 35,
+        "mr": 35,
+        "ad": 30,
+        "as": 0.75
+      },
+      "nameEn": "Sinister Sonata",
+      "descEn": "Spin and slash adjacent enemies, dealing 120/180/285 magic damage. Then eviscerate the current target for 240/360/610 magic damage. Enemies hit are Captivated for 8 seconds.\nCaptivated enemies grant bonuses to Classic champions.",
+      "roleEn": "Magic Fighter",
+      "scales": [
+        "ap",
+        "ap"
+      ]
+    },
+    "DA_Kayn19": {
+      "nombre": "Kayn",
+      "coste": 1,
+      "rasgos": "HEARTSTEEL, Verdugo",
+      "unlock": "",
+      "name": "Sombra aquí, sombra allá",
+      "desc": "Se desliza y asesta un tajo que inflige 120/185/285 de daño físico a los enemigos en una línea de 2 hexágonos.\nMejora de HEARTSTEEL: Al tener un 70% de vida, se convierte en el Asesino de las sombras, lo que hace que no se lo pueda seleccionar como objetivo durante un breve periodo de tiempo e inflija un 35% de daño mágico adicional durante el resto del combate.",
+      "role": "Luchador de ataque",
+      "mana": "0/30",
+      "nameEn": "Shadow Here, Shadow There",
+      "descEn": "Dash and slash, dealing 120/185/285 physical damage to enemies in a 2-hex line.\nHEARTSTEEL upgrade: At 70% Health, become the Shadow Assassin: briefly untargetable and dealing 35% bonus magic damage for the rest of combat.",
+      "roleEn": "Attack Fighter",
+      "scales": [
+        "ap+ad"
+      ]
+    },
+    "DA_Kennen19": {
+      "nombre": "Kennen",
+      "coste": 1,
+      "rasgos": "Guardaespaldas, True Damage",
+      "unlock": "",
+      "name": "Como un impulso eléctrico",
+      "desc": "Pasiva: Reduce en 13/16/21 todo el daño recibido. Cada segundo, electrocuta a los enemigos adyacentes y les inflige 12/18/30 de daño mágico.",
+      "role": "Tanque de magia",
+      "mana": "0/0",
+      "stats": {
+        "hp": 700,
+        "armor": 45,
+        "mr": 45,
+        "ad": 45,
+        "as": 0.65,
+        "range": 1
+      },
+      "heroAugment": {
+        "name": "Qué electricidad, vaya conexión",
+        "desc": "Obtienes 1 Kennen. Tu Kennen más fuerte se convierte en un asesino mágico que añade daño verdadero de forma permanente a su habilidad con cada asesinato.",
+        "role": "Asesino de magia",
+        "abilityName": "Qué electricidad, vaya conexión",
+        "mana": "0/30",
+        "abilityDesc": "Invoca una tormenta a su alrededor y se desliza hacia el enemigo más lejano que se encuentre en un radio de 3 hexágonos. Inflige 25/35/60 de daño mágico a los enemigos golpeados. Después, invoca un rayo sobre ellos para infligir 90/135/215 de daño mágico adicional.\nLos impactos de rayo infligen 2 de daño verdadero adicional por cada asesinato en esta partida.",
+        "stats": {
+          "hp": 550,
+          "armor": 40,
+          "mr": 40,
+          "ad": 30,
+          "as": 0.7,
+          "range": 1
+        },
+        "nameEn": "He's Electric",
+        "descEn": "Gain 1 Kennen. Your strongest Kennen becomes a Magic Assassin whose ability permanently gains true damage with each takedown.",
+        "abilityNameEn": "He's Electric",
+        "abilityDescEn": "Summon a storm around himself and dash to the farthest enemy within 3 hexes, dealing 25/35/60 magic damage to enemies hit. Then call down lightning on them for 90/135/215 bonus magic damage.\nLightning strikes deal 2 bonus true damage for each takedown this game.",
+        "roleEn": "Magic Assassin",
+        "abilityScales": [
+          "ap",
+          "ap"
+        ]
+      },
+      "nameEn": "Like an Electric Pulse",
+      "descEn": "Passive: Reduce all damage taken by 13/16/21. Every second, shock adjacent enemies for 12/18/30 magic damage.",
+      "roleEn": "Magic Tank",
+      "scales": [
+        "ap",
+        "ap"
+      ]
+    },
+    "DA_Kobuko19": {
+      "nombre": "Kobuko",
+      "coste": 1,
+      "rasgos": "Líder, Hyperpop",
+      "unlock": "Ziggs de 2 estrellas con 1 objeto",
+      "name": "Creciendo por la vida",
+      "desc": "Pasiva: Tu Kobuko más fuerte obtiene vida adicional equivalente al 75% de tu expectación de Hyperpop.\nActiva: Sube el volumen durante 8 s, lo que otorga 42/52/67 de vida por segundo.",
+      "role": "Tanque de magia",
+      "mana": "40/90",
+      "stats": {
+        "hp": 700,
+        "armor": 40,
+        "mr": 40,
+        "ad": 65,
+        "as": 0.6,
+        "range": 1
+      },
+      "nameEn": "Growing Up",
+      "descEn": "Passive: Your strongest Kobuko gains bonus Health equal to 75% of your Hyperpop hype.\nActive: Turn up the volume for 8 seconds, healing 42/52/67 Health per second.",
+      "unlockEn": "2-star Ziggs with 1 item",
+      "roleEn": "Magic Tank",
+      "scales": [
+        "ap+hp"
+      ]
+    },
+    "DA_Lillia19": {
+      "nombre": "Lillia",
+      "coste": 1,
+      "rasgos": "Guardaespaldas, K/DA",
+      "unlock": "",
+      "name": "Os queremos, K/DA",
+      "desc": "Se cura 330/400/600 de vida y golpea al objetivo, lo que inflige 120/180/270 de daño mágico a los enemigos en un radio de 1 hexágono y los debilita un 10% durante 5 s.\nDebilitar: reduce la amplificación de daño.",
+      "role": "Tanque de magia",
+      "mana": "40/100",
+      "stats": {
+        "hp": 700,
+        "armor": 40,
+        "mr": 40,
+        "ad": 45,
+        "as": 0.6,
+        "range": 1
+      },
+      "heroAugment": {
+        "name": "Bailoteo y cabriolas",
+        "desc": "Obtienes 1 Lillia. Tu Lillia más fuerte se convierte en una luchadora de magia que corretea por el tablero e inflige daño mágico acumulable prolongado.",
+        "role": "Luchador de magia",
+        "abilityName": "Bailoteo y cabriolas",
+        "mana": "0/30",
+        "abilityDesc": "Pasiva: Obtiene un 18% de omnisucción.\nActiva: Realiza una cabriola de hasta 3 hexágonos y prioriza aterrizar cerca de los enemigos con menos acumulaciones de Polvo de los sueños. Entonces, gira, lo que inflige 20/30/45 de daño mágico y aplica una acumulación de Polvo de los sueños a los enemigos adyacentes. Cada acumulación de Polvo de los sueños inflige 215/325/500 de daño mágico a lo largo de 16 s.",
+        "stats": {
+          "hp": 700,
+          "armor": 40,
+          "mr": 40,
+          "ad": 20,
+          "as": 0.7,
+          "range": 1
+        },
+        "nameEn": "Dancin' n' Prancin'",
+        "descEn": "Gain 1 Lillia. Your strongest Lillia becomes a Magic Fighter who scampers around the board dealing stacking magic damage over time.",
+        "abilityNameEn": "Dancin' n' Prancin'",
+        "abilityDescEn": "Passive: Gain 18% Omnivamp.\nActive: Prance up to 3 hexes, preferring to land near enemies with the fewest Dream Dust stacks. Then spin, dealing 20/30/45 magic damage and applying a Dream Dust stack to adjacent enemies. Each Dream Dust stack deals 215/325/500 magic damage over 16 seconds.",
+        "roleEn": "Magic Fighter",
+        "abilityScales": [
+          "ap",
+          "ap"
+        ]
+      },
+      "nameEn": "We Love You, K/DA",
+      "descEn": "Heal 330/400/600 Health and strike the target, dealing 120/180/270 magic damage to enemies within 1 hex and Weakening them by 10% for 5 seconds.\nWeaken: reduces damage amplification.",
+      "roleEn": "Magic Tank",
+      "scales": [
+        "ap",
+        "ap"
+      ]
+    },
+    "DA_Neeko19": {
+      "nombre": "Neeko",
+      "coste": 1,
+      "rasgos": "Bis, K/DA, Prodigio",
+      "unlock": "",
+      "name": "Club de fans de K/DA",
+      "desc": "Convoca al club de fans de K/DA y lanza 3 tiras de confeti al objetivo que infligen 74/110/165 de daño mágico cada una. Si consiguen un asesinato, obtiene un 1% de poder de habilidad de forma permanente.",
+      "role": "Lanzador de magia",
+      "mana": "0/40",
+      "stats": {
+        "hp": 500,
+        "armor": 25,
+        "mr": 25,
+        "ad": 30,
+        "as": 0.7,
+        "range": 4
+      },
+      "nameEn": "K/DA Fan Club",
+      "descEn": "Summon the K/DA fan club and throw 3 confetti streamers at the target, each dealing 74/110/165 magic damage. If they score a takedown, permanently gain 1% Ability Power.",
+      "roleEn": "Magic Caster",
+      "scales": [
+        "ap"
+      ]
+    },
+    "DA_Olaf19": {
+      "nombre": "Olaf",
+      "coste": 1,
+      "rasgos": "Rock, Coloso, Pentakill",
+      "unlock": "",
+      "name": "Ragnarok 'n' roll",
+      "desc": "Pasiva: Al atacar, se cura 18.5/22.5/31.5.\nAl morir, se cura por completo y obtiene un 100% de velocidad de ataque, pero pierde un 22% de vida máxima por segundo de forma continua.",
+      "role": "Tanque de ataque",
+      "mana": "0/0",
+      "stats": {
+        "hp": 650,
+        "armor": 40,
+        "mr": 40,
+        "ad": 60,
+        "as": 0.6,
+        "range": 1
+      },
+      "heroAugment": {
+        "name": "Hacha en crescendo",
+        "desc": "Obtienes 1 Olaf. Tu Olaf más fuerte se convierte en un tirador de ataque a distancia con una habilidad que afecta a un solo objetivo y se potencia con cada lanzamiento.",
+        "role": "Tirador de ataque",
+        "abilityName": "Hacha en crescendo",
+        "mana": "0/50",
+        "abilityDesc": "Durante los siguientes 3 ataques, lanza hachas llameantes que infligen 180/270/430 de daño físico. Cada vez que se lanza esta habilidad, el número de hachas de fuego lanzadas aumenta en 1 durante el resto del combate.",
+        "stats": {
+          "hp": 500,
+          "armor": 25,
+          "mr": 25,
+          "ad": 45,
+          "as": 0.75,
+          "range": 4
+        },
+        "nameEn": "Axe Crescendo",
+        "descEn": "Gain 1 Olaf. Your strongest Olaf becomes a ranged Attack Marksman with a single-target ability that grows stronger with each cast.",
+        "abilityNameEn": "Axe Crescendo",
+        "abilityDescEn": "For the next 3 attacks, throw flaming axes that deal 180/270/430 physical damage. Each cast increases the number of flaming axes thrown by 1 for the rest of combat.",
+        "roleEn": "Attack Marksman",
+        "abilityScales": [
+          "ap+ad"
+        ]
+      },
+      "nameEn": "Ragnarok 'n' Roll",
+      "descEn": "Passive: Attacks heal 18.5/22.5/31.5.\nOn death, heal to full and gain 100% Attack Speed, but lose 22% max Health per second.",
+      "roleEn": "Attack Tank",
+      "scales": [
+        "ap+hp"
+      ]
+    },
+    "DA_Sett19": {
+      "nombre": "Sett",
+      "coste": 1,
+      "rasgos": "Líder, HEARTSTEEL",
+      "unlock": "",
+      "name": "Livin' la vida",
+      "desc": "Pasiva: Obtiene un 30% más de vida máxima de todas las fuentes.\nActiva: Cura 228/238/248. Golpea al objetivo dos veces e inflige {49} de daño físico con cada golpe.\nMejora de HEARTSTEEL: Cada 4 s, cura un 4% de vida máxima, cantidad que aumenta hasta un 100% según la vida que falte.",
+      "role": "Tanque de ataque",
+      "mana": "30/90",
+      "stats": {
+        "hp": 700,
+        "armor": 30,
+        "mr": 30,
+        "ad": 45,
+        "as": 0.6,
+        "range": 1
+      },
+      "heroAugment": {
+        "name": "La fama",
+        "desc": "Obtienes 1 Sett. Tu Sett más fuerte se convierte en un luchador de ataque con un puñetazo que puede ejecutar a los enemigos y hacer que salgan volando.",
+        "role": "Luchador de ataque",
+        "abilityName": "La fama",
+        "mana": "0/35",
+        "abilityDesc": "Golpea al objetivo y le inflige 355/535/850 de daño físico. Ejecuta a los enemigos con menos de un 14% de la vida, los derriba hacia atrás en línea recta e inflige 100/150/240 de daño físico a los enemigos a los que atraviesa. Este efecto puede acumularse.\nMejora de HEARTSTEEL: Obtiene un 45% de daño de ataque al atacar a tanques.",
+        "stats": {
+          "hp": 700,
+          "armor": 40,
+          "mr": 40,
+          "ad": 50,
+          "as": 0.6,
+          "range": 1
+        },
+        "nameEn": "Punch Line",
+        "descEn": "Gain 1 Sett. Your strongest Sett becomes an Attack Fighter with a punch that can execute enemies and send them flying.",
+        "abilityNameEn": "Punch Line",
+        "abilityDescEn": "Strike the target for 355/535/850 physical damage. Execute enemies below 14% Health, knocking them back in a line and dealing 100/150/240 physical damage to enemies they pass through. This effect can chain.\nHEARTSTEEL upgrade: Gain 45% Attack Damage when attacking tanks.",
+        "roleEn": "Attack Fighter",
+        "abilityScales": [
+          "ap+ad",
+          "ad"
+        ]
+      },
+      "nameEn": "Livin' la Vida",
+      "descEn": "Passive: Gain 30% more max Health from all sources.\nActive: Heal 228/238/248. Strike the target twice, dealing {49} physical damage with each hit.\nHEARTSTEEL upgrade: Every 4 seconds, heal 4% max Health, increased by up to 100% based on missing Health.",
+      "roleEn": "Attack Tank",
+      "scales": [
+        "ap",
+        "hp"
+      ]
+    },
+    "DA_Taric19": {
+      "nombre": "Taric",
+      "coste": 1,
+      "rasgos": "Coloso, Pop playero",
+      "unlock": "",
+      "name": "Buena reverberación",
+      "desc": "Otorga 275/350/500 de escudo a Taric y a un aliado cercano que haya recibido daño durante 4 s.",
+      "role": "Tanque de magia",
+      "mana": "30/90",
+      "stats": {
+        "hp": 700,
+        "armor": 40,
+        "mr": 40,
+        "ad": 65,
+        "as": 0.65,
+        "range": 1
+      },
+      "nameEn": "Good Vibrations",
+      "descEn": "Grant 275/350/500 Shield to Taric and a nearby ally that took damage for 4 seconds.",
+      "roleEn": "Magic Tank",
+      "scales": [
+        "ap"
+      ]
+    },
+    "DA_Varus19": {
+      "nombre": "Varus",
+      "coste": 1,
+      "rasgos": "Rock, Bis",
+      "unlock": "",
+      "name": "Flechero, fuerte y formal",
+      "desc": "Lanza una lluvia de flechas que inflige 275/415/660 de daño físico al objetivo y 137.5/207.5/330 de daño a los enemigos adyacentes. Les aplica un 20% de Ralentización durante 4 s.\nRalentización: reduce la velocidad de ataque.",
+      "role": "Lanzador de ataque",
+      "mana": "30/65",
+      "stats": {
+        "hp": 500,
+        "armor": 25,
+        "mr": 25,
+        "ad": 35,
+        "as": 0.7,
+        "range": 4
+      },
+      "nameEn": "Strong and Formal Archer",
+      "descEn": "Fire a rain of arrows that deals 275/415/660 physical damage to the target and 137.5/207.5/330 damage to adjacent enemies, applying 20% Chill for 4 seconds.\nChill: reduces Attack Speed.",
+      "roleEn": "Attack Caster",
+      "scales": [
+        "ap+ad",
+        "ap+ad"
+      ]
+    },
+    "DA_Yunara19": {
+      "nombre": "Yunara",
+      "coste": 1,
+      "rasgos": "Ionic Spark, Golpeveloz",
+      "unlock": "",
+      "name": "Mi espíritu imperecedero",
+      "desc": "Durante el resto del combate, los ataques disparan un orbe que inflige 17/26/40 de daño físico.",
+      "role": "Tirador de ataque",
+      "mana": "50/80",
+      "stats": {
+        "hp": 500,
+        "armor": 25,
+        "mr": 25,
+        "ad": 50,
+        "as": 0.7,
+        "range": 4
+      },
+      "nameEn": "My Undying Spirit",
+      "descEn": "For the rest of combat, attacks fire an orb that deals 17/26/40 physical damage.",
+      "roleEn": "Attack Marksman",
+      "scales": [
+        "ap+ad"
+      ]
+    },
+    "DA_Ziggs19": {
+      "nombre": "Ziggs",
+      "coste": 1,
+      "rasgos": "Arcanólogo, Hyperpop, Golpeveloz",
+      "unlock": "",
+      "name": "Échale purpurina",
+      "desc": "Pasiva: Los ataques infligen 33/50/75 de daño mágico adicional.\nActiva: Lanza una bomba al objetivo que le inflige 155/235/355 de daño mágico y 70/105/160 de daño mágico a los enemigos adyacentes.",
+      "role": "Tirador de magia",
+      "mana": "0/50",
+      "stats": {
+        "hp": 500,
+        "armor": 25,
+        "mr": 25,
+        "ad": 10,
+        "as": 0.7,
+        "range": 4
+      },
+      "nameEn": "Glitter Bomb",
+      "descEn": "Passive: Attacks deal 33/50/75 bonus magic damage.\nActive: Throw a bomb at the target that deals 155/235/355 magic damage to it and 70/105/160 magic damage to adjacent enemies.",
+      "roleEn": "Magic Marksman",
+      "scales": [
+        "ap",
+        "ap",
+        "ap"
+      ]
+    },
+    "DA_Zoe19": {
+      "nombre": "Zoe",
+      "coste": 1,
+      "rasgos": "Arcanólogo, Pop playero",
+      "unlock": "",
+      "name": "Pelota de pádel",
+      "desc": "Lanza una pelota de pádel hacia atrás y la redirige hacia el enemigo más lejano, lo que inflige 470/705/1200 de daño mágico al primer enemigo que golpee. Si muere, la pelota rebota, lo que inflige el daño sobrante al siguiente enemigo alcanzado.",
+      "role": "Lanzador de magia",
+      "mana": "15/90",
+      "stats": {
+        "hp": 500,
+        "armor": 25,
+        "mr": 25,
+        "ad": 30,
+        "as": 0.7,
+        "range": 4
+      },
+      "nameEn": "Padel Ball",
+      "descEn": "Hit a padel ball backwards and redirect it at the farthest enemy, dealing 470/705/1200 magic damage to the first enemy hit. If it dies, the ball bounces, dealing the excess damage to the next enemy hit.",
+      "roleEn": "Magic Caster",
+      "scales": [
+        "ap"
+      ]
+    },
+    "DA_Annie19": {
+      "nombre": "Annie",
+      "coste": 2,
+      "rasgos": "Arcanólogo, Ionic Spark, Coloso",
+      "unlock": "",
+      "name": "Nosotros SÍ empezamos el fuego",
+      "desc": "Obtiene 325/375/525 de escudo durante 4 s. Desata un cono de fuego que inflige 80/120/180 de daño mágico a los enemigos y les aplica un 1% de Quemadura y Herida durante 4 s.",
+      "roleEn": "Magic Tank",
+      "nameEn": "We DID Start the Fire",
+      "mana": "20/80",
+      "descEn": "Gain 325/375/525 Shield for 4 seconds. Unleash a cone of fire, dealing 80/120/180 magic damage to enemies. 1% Burn and Wound them for 4 seconds.",
+      "stats": {
+        "hp": 900,
+        "armor": 45,
+        "mr": 45,
+        "ad": 50,
+        "as": 0.6,
+        "range": 1
+      },
+      "role": "Tanque de magia",
+      "heroAugment": {
+        "name": "¡Tibbers! No veo el escenario",
+        "nameEn": "Tibbers! I Can't See the Stage",
+        "desc": "Obtienes 1 Annie y desbloqueas a Tibbers. Tu Annie más fuerte se convierte en una lanzadora de magia que salta sobre tu Tibbers más fuerte al empezar el combate.",
+        "descEn": "Gain an Annie and unlock Tibbers. Your strongest Annie becomes a Magic Caster that leaps onto your strongest Tibbers at the start of combat.",
+        "roleEn": "Magic Caster",
+        "abilityName": "¡Tibbers! No veo el escenario",
+        "abilityNameEn": "Tibbers! I Can't See the Stage",
+        "mana": "0/30",
+        "abilityDesc": "Pasiva: Al empezar el combate, salta sobre tu Tibbers más fuerte. Mientras lo monta, es inmune al daño y gana un 4% de poder de habilidad cada segundo. Cuando Tibbers muere, salta fuera.\nActiva: Inflige 190/285/475 de daño mágico al objetivo y 60/90/145 de daño mágico a hasta 2 enemigos cercanos más.",
+        "abilityDescEn": "Passive: At the start of combat, leap onto your strongest Tibbers. While riding, become invulnerable to damage and gain 4% Ability Power each second. When Tibbers dies, leap away.\nActive: Deal 190/285/475 magic damage to the target and 60/90/145 magic damage to up to 2 other nearby enemies.",
+        "stats": {
+          "hp": 900,
+          "armor": 45,
+          "mr": 45,
+          "ad": 30,
+          "as": 0.7,
+          "range": 8
+        },
+        "role": "Lanzador de magia",
+        "abilityScales": [
+          "ap",
+          "ap"
+        ]
+      },
+      "scales": [
+        "ap",
+        "ap"
+      ]
+    },
+    "DA_Ashe19": {
+      "nombre": "Ashe",
+      "coste": 2,
+      "rasgos": "Pop playero, Golpeveloz",
+      "unlock": "Un campeón de Pop playero con 2 objetos",
+      "name": "Disparo, disparo, disparo",
+      "desc": "Los siguientes 6 ataques tienen un {50%} de velocidad de ataque y se sustituyen por ráfagas de 3 flechas. Cada flecha inflige 35/53/80 de daño físico.",
+      "roleEn": "Attack Marksman",
+      "nameEn": "Feelin' Shot Shot Shot",
+      "mana": "20/60",
+      "unlockEn": "A Beach Pop champion with 2 items",
+      "descEn": "The next 6 attacks have {50%} Attack Speed and are replaced with flurries of 3 arrows. Each arrow deals 35/53/80 physical damage.",
+      "scales": [
+        "ap",
+        "ad"
+      ],
+      "stats": {
+        "hp": 550,
+        "armor": 30,
+        "mr": 30,
+        "ad": 50,
+        "as": 0.75,
+        "range": 5
+      },
+      "role": "Tirador de ataque"
+    },
+    "DA_Camille19": {
+      "nombre": "Camille",
+      "coste": 2,
+      "rasgos": "Rock, Verdugo",
+      "unlock": "",
+      "name": "Gancho al corazón",
+      "desc": "Pasiva: Cuando el objetivo muere, se engancha al siguiente y le inflige 90/135/210 de daño físico.\nActiva: Da una patada circular que inflige 255/380/610 de daño físico en un cono.",
+      "roleEn": "Attack Fighter",
+      "nameEn": "Hookshot Through the Heart",
+      "mana": "0/40",
+      "descEn": "Passive: When the target dies, hookshot to the next one and deal 90/135/210 physical damage to them.\nActive: Do a sweeping kick, dealing 255/380/610 physical damage in a cone.",
+      "stats": {
+        "hp": 750,
+        "armor": 45,
+        "mr": 45,
+        "ad": 45,
+        "as": 0.8,
+        "range": 1
+      },
+      "role": "Luchador de ataque",
+      "scales": [
+        "ad",
+        "ap+ad"
+      ]
+    },
+    "DA_Ezreal19": {
+      "nombre": "Ezreal",
+      "coste": 2,
+      "rasgos": "Bis, HEARTSTEEL",
+      "unlock": "",
+      "name": "Morder la bala",
+      "desc": "Dispara un misil que marca al objetivo y luego una segunda ráfaga que lo detona. La explosión inflige 230/345/530 de daño físico al objetivo y 75.9/113.85/174.9 de daño físico a los enemigos en un radio de 1 hexágono.\nMejora de HEARTSTEEL: La detonación inflige un 25% más de daño. Cada tercer lanzamiento alcanza a los enemigos en un radio de 2 hexágonos.",
+      "roleEn": "Attack Caster",
+      "nameEn": "Bite the Bullet",
+      "mana": "0/35",
+      "descEn": "Fire a missile that marks the target, then fire a second blast that detonates it. The explosion deals 230/345/530 physical damage to the target and 75.9/113.85/174.9 physical damage to enemies within 1 hex.\nHeartsteel Upgrade: Detonation deals 25% more damage. Every 3rd cast hits enemies in a 2 hex radius instead.",
+      "scales": [
+        "ap+ad",
+        "ap+ad"
+      ],
+      "stats": {
+        "hp": 550,
+        "armor": 30,
+        "mr": 30,
+        "ad": 40,
+        "as": 0.75,
+        "range": 4
+      },
+      "role": "Lanzador de ataque"
+    },
+    "DA_Gragas19": {
+      "nombre": "Gragas",
+      "coste": 2,
+      "rasgos": "Coloso, K/DA",
+      "unlock": "",
+      "name": "Club de fans",
+      "desc": "Se vuelve bullicioso durante 5 s: recupera 74/79/84 de vida por segundo y sus ataques infligen 117/137/157 de daño mágico adicional.\nPor cada aliado de K/DA de 3 estrellas, ambos efectos aumentan un 12%.",
+      "roleEn": "Magic Tank",
+      "nameEn": "Fan Clubbing",
+      "mana": "30/80",
+      "descEn": "Become boisterous for 5 seconds, restoring 74/79/84 Health per second and dealing 117/137/157 bonus magic damage on attack.\nFor every 3-star K/DA ally, increase both effects by 12%.",
+      "stats": {
+        "hp": 950,
+        "armor": 45,
+        "mr": 45,
+        "ad": 50,
+        "as": 0.55,
+        "range": 1
+      },
+      "role": "Tanque de magia",
+      "scales": [
+        "ap+hp",
+        "ap+hp"
+      ]
+    },
+    "DA_Illaoi19": {
+      "nombre": "Illaoi",
+      "coste": 2,
+      "rasgos": "Líder, Illbeats",
+      "unlock": "",
+      "name": "Regalías de un éxito rotundo",
+      "desc": "Activa: Se cura 300/350/550 e inflige 120/180/270 de daño mágico en una línea de 2 hexágonos.\nMisión: Al lanzar la habilidad en un combate contra jugadores, Illaoi gana 3 de fama + 1 más por cada 10 de oro que tengas, hasta 70 de oro. Con 175 de fama, Illaoi se vuelve Platino: gana un 15% de durabilidad y, al lanzar la habilidad, suelta 1 de oro en su lugar.",
+      "roleEn": "Magic Tank",
+      "nameEn": "Smash-Hit Royalties",
+      "mana": "30/90",
+      "descEn": "Active: Heal 300/350/550 and deal 120/180/270 magic damage in a 2 hex line.\nQuest: On cast during player combat, Illaoi gains 3 Fame + 1 more for every 10g you have, up to 70g. At 175 Fame, Illaoi goes Platinum, gaining 15% Durability and dropping 1 gold on cast instead.",
+      "role": "Tanque de magia",
+      "scales": [
+        "ap",
+        "ap"
+      ]
+    },
+    "DA_Jax19": {
+      "nombre": "Jax",
+      "coste": 2,
+      "rasgos": "Guardaespaldas, EDM, Golpeveloz",
+      "unlock": "",
+      "name": "Aplastamiento instantáneo",
+      "desc": "Golpea al objetivo actual, lo que inflige 200/300/480 de daño mágico y le cura un 20% del daño infligido. Gana un 15% de velocidad de ataque durante el resto del combate.\nMejora de EDM: Dispara rayos a los 2 enemigos más cercanos que infligen 42/63/100 de daño mágico, reducido en ? por cada enemigo que atraviesan.",
+      "roleEn": "Magic Fighter",
+      "nameEn": "Instant Crush",
+      "mana": "0/30",
+      "descEn": "Bash the current target, dealing 200/300/480 magic damage and healing for 20% of damage dealt. Gain 15% Attack Speed for the rest of combat.\nEDM Upgrade: Fire beams at the 2 nearest enemies that deal 42/63/100 magic damage, reduced by ? for each enemy they pass through.",
+      "stats": {
+        "hp": 750,
+        "armor": 50,
+        "mr": 50,
+        "ad": 15,
+        "as": 0.75,
+        "range": 1
+      },
+      "role": "Luchador de magia",
+      "scales": [
+        "ap",
+        "ap"
+      ]
+    },
+    "DA_Karthus19": {
+      "nombre": "Karthus",
+      "coste": 2,
+      "rasgos": "Arcanólogo, Pentakill",
+      "unlock": "",
+      "name": "Réquiem",
+      "desc": "Tras un breve retraso, inflige 440/660/1000 de daño mágico al objetivo actual. Si muere, vuelve a lanzar esta habilidad con un 70% de efectividad.",
+      "roleEn": "Magic Caster",
+      "nameEn": "Requiem",
+      "mana": "10/50",
+      "descEn": "After a brief delay, deal 440/660/1000 magic damage to the current target. If they die, recast this ability at 70% effectiveness.",
+      "scales": [
+        "ap"
+      ],
+      "stats": {
+        "hp": 550,
+        "armor": 30,
+        "mr": 30,
+        "ad": 30,
+        "as": 0.75,
+        "range": 4
+      },
+      "role": "Lanzador de magia"
+    },
+    "DA_Lucian19": {
+      "nombre": "Lucian",
+      "coste": 2,
+      "rasgos": "Bis, Productor de éxitos, Jazz",
+      "unlock": "",
+      "name": "Persecución implacable",
+      "desc": "Se desliza a un hexágono cercano y luego dispara 2 veces al objetivo; cada disparo inflige 98/147/223 de daño físico.",
+      "roleEn": "Attack Caster",
+      "nameEn": "Relentless Pursuit",
+      "mana": "0/20",
+      "descEn": "Dash to a nearby hex, then fire 2 shots at target that each deal 98/147/223 physical damage.",
+      "stats": {
+        "hp": 550,
+        "armor": 30,
+        "mr": 30,
+        "ad": 30,
+        "as": 0.75,
+        "range": 4
+      },
+      "role": "Lanzador de ataque",
+      "scales": [
+        "ap+ad"
+      ]
+    },
+    "DA_Lulu19": {
+      "nombre": "Lulu",
+      "coste": 2,
+      "rasgos": "Coreógrafo, Hyperpop",
+      "unlock": "Haz que tus campeones de Hyperpop lancen su habilidad 10 veces con el rasgo activo",
+      "name": "Animadora",
+      "desc": "Alterna entre 2 efectos:\n¡Capricho!: Otorga a un aliado un 80%/90%/100% de velocidad de ataque que se desvanece y 20/30/45 de daño mágico al golpear durante 5 s.\nCrecimiento salvaje: Aumenta la vida de un aliado en 175/260/395 durante 5 s. Mientras está activo, los enemigos adyacentes reciben 20/30/45 de daño mágico cada segundo.",
+      "roleEn": "Magic Caster",
+      "nameEn": "Hype Girl",
+      "mana": "0/40",
+      "descEn": "Rotate between 2 effects:\nWhimsy!: Grant an ally 80%/90%/100% decaying Attack Speed and 20/30/45 magic damage on hit for 5 seconds.\nWild Growth: Increase an ally's Health by 175/260/395 for 5 seconds. While active, adjacent enemies take 20/30/45 magic damage each second.",
+      "stats": {
+        "hp": 550,
+        "armor": 30,
+        "mr": 30,
+        "ad": 35,
+        "as": 0.75,
+        "range": 4
+      },
+      "role": "Lanzador de magia",
+      "unlockEn": "Have your Hyperpop champions cast 10 times with the trait active",
+      "scales": [
+        "ap",
+        "ap",
+        "ap",
+        "ap"
+      ]
+    },
+    "DA_Lux19": {
+      "nombre": "Lux",
+      "coste": 2,
+      "rasgos": "Ionic Spark, Prodigio",
+      "unlock": "",
+      "name": "¡Rayo Lux Lux!",
+      "desc": "Lanza un prisma al aire y le dispara un rayo de luz. El rayo se divide e inflige 300/450/675 de daño mágico al objetivo y 160/240/360 a otro enemigo cercano. Por cada uno que muera, gana 8 de maná.",
+      "roleEn": "Magic Caster",
+      "nameEn": "Lux Lux Beam!",
+      "mana": "0/40",
+      "descEn": "Toss a prism into the air, then blast it with a beam of light. The beam splits, dealing 300/450/675 magic damage to the target, and 160/240/360 to another nearby enemy. For each one that dies, gain 8 Mana.",
+      "scales": [
+        "ap",
+        "ap"
+      ],
+      "stats": {
+        "hp": 550,
+        "armor": 30,
+        "mr": 30,
+        "ad": 30,
+        "as": 0.75,
+        "range": 4
+      },
+      "role": "Lanzador de magia"
+    },
+    "DA_Nasus19": {
+      "nombre": "Nasus",
+      "coste": 2,
+      "rasgos": "Guardaespaldas, Clásica",
+      "unlock": "",
+      "name": "Mecenas de las artes",
+      "desc": "Crea un campo magnífico de 2 hexágonos que dura 5 s. Mientras está activo, se cura 100/130/225 cada segundo y los aliados dentro del campo se curan 20/30/50. Los enemigos reciben 30/45/70 de daño mágico y quedan cautivados si tienen menos vida máxima que Nasus.\nLos enemigos cautivados otorgan bonificaciones a los campeones de Clásica.",
+      "roleEn": "Magic Tank",
+      "nameEn": "Patron of the Arts",
+      "mana": "25/75",
+      "descEn": "Create a magnificent 2 hex field that lasts 5 seconds. While active, heal 100/130/225 each second and allies within the field heal 20/30/50. Enemies take 30/45/70 magic damage and are Captivated if they have less max Health than Nasus.\nCaptivated enemies grant bonuses to Classical champions.",
+      "stats": {
+        "hp": 950,
+        "armor": 45,
+        "mr": 45,
+        "ad": 50,
+        "as": 0.6,
+        "range": 1
+      },
+      "role": "Tanque de magia",
+      "scales": [
+        "ap",
+        "ap",
+        "ap"
+      ]
+    },
+    "DA_Qiyana19": {
+      "nombre": "Qiyana",
+      "coste": 2,
+      "rasgos": "Renegado, True Damage",
+      "unlock": "",
+      "name": "Lista aleatoria",
+      "desc": "Pasiva: El anillo de Qiyana cambia de color cada cierto tiempo y da efectos adicionales a su habilidad.\nActiva: Se desliza para golpear a los enemigos en línea, lo que inflige 240/360/545 de daño físico al objetivo y 120/180/272.5 a los demás enemigos alcanzados.\nRojo: Inflige un 20% de daño adicional.\nVerde: Se cura un 20% del daño infligido.\nAzul: Recupera 10 de maná.\nDorado: Gana 1 de oro y usa otro efecto al azar.",
+      "roleEn": "Attack Fighter",
+      "nameEn": "Shuffled Playlist",
+      "mana": "0/40",
+      "descEn": "Passive: Qiyana's ring changes color periodically, giving her Ability bonus effects.\nActive: Dash to strike enemies in a line, dealing 240/360/545 physical damage to the target and 120/180/272.5 to other enemies hit.\nRed: Deal 20% bonus damage.\nGreen: Heal for 20% of damage dealt.\nBlue: Refund 10 Mana.\nGold: Gain 1 gold and randomly use another effect.",
+      "stats": {
+        "hp": 750,
+        "armor": 40,
+        "mr": 40,
+        "ad": 45,
+        "as": 0.8,
+        "range": 1
+      },
+      "role": "Luchador de ataque",
+      "scales": [
+        "ap+ad",
+        "ap+ad"
+      ]
+    },
+    "DA_RenataGlasc19": {
+      "nombre": "Renata Glasc",
+      "coste": 2,
+      "rasgos": "Coreógrafo, Clásica",
+      "unlock": "",
+      "name": "Medidas hostiles",
+      "desc": "Dispara un compás musical al objetivo y le aplica 2 acumulaciones de Toxina. Las acumulaciones de Toxina infligen 175/260/600 de daño mágico a lo largo de 15 s. Además, aplica 1 acumulación de Toxina a 2 enemigos cercanos, con prioridad para los que no estén envenenados.\nLos enemigos quedan cautivados durante 3 s al recibir Toxina, que aumenta a 6 s si su nivel de estrellas es menor que el de Renata.\nLos enemigos cautivados otorgan bonificaciones a los campeones de Clásica.",
+      "roleEn": "Magic Caster",
+      "nameEn": "Hostile Measures",
+      "mana": "0/45",
+      "descEn": "Fire a musical bar at the target, applying 2 stacks of Toxin. Toxin stacks deal 175/260/600 magic damage over 15 seconds. Additionally, apply 1 stack of Toxin to 2 nearby enemies, prioritizing unpoisoned enemies.\nEnemies are Captivated for 3 seconds upon Toxin application, increased to 6 seconds if their star level is less than Renata's.\nCaptivated enemies grant bonuses to Classical champions.",
+      "scales": [
+        "ap"
+      ],
+      "stats": {
+        "hp": 550,
+        "armor": 30,
+        "mr": 30,
+        "ad": 30,
+        "as": 0.75,
+        "range": 4
+      },
+      "role": "Lanzador de magia"
+    },
+    "DA_Renekton19": {
+      "nombre": "Renekton",
+      "coste": 2,
+      "rasgos": "Líder, Pop playero",
+      "unlock": "",
+      "name": "Crocodile Rock",
+      "desc": "Se hace más grande y gana 180/230/325 de vida máxima durante el resto del combate. Después gira, lo que inflige 176/221/316 de daño físico a los enemigos adyacentes.",
+      "roleEn": "Attack Tank",
+      "nameEn": "Crocodile Rock",
+      "mana": "60/110",
+      "descEn": "Grow larger, gaining 180/230/325 max Health for the rest of combat. Then spin, dealing 176/221/316 physical damage to adjacent enemies.",
+      "stats": {
+        "hp": 950,
+        "armor": 40,
+        "mr": 40,
+        "ad": 50,
+        "as": 0.65,
+        "range": 1
+      },
+      "heroAugment": {
+        "name": "Socorrista de servicio",
+        "nameEn": "Lifeguard on Duty",
+        "desc": "Obtienes 1 Renekton. Tu Renekton más fuerte se convierte en un luchador de ataque que empieza el combate tomando el sol y se lanza a la acción cuando un aliado está en peligro.",
+        "descEn": "Gain a Renekton. Your strongest Renekton becomes an Attack Fighter who starts combat sunbathing, diving into action when an ally is in danger.",
+        "roleEn": "Attack Fighter",
+        "abilityName": "Socorrista de servicio",
+        "abilityNameEn": "Lifeguard on Duty",
+        "mana": "40/40",
+        "abilityDesc": "Pasiva: Empieza el combate tomando el sol y gana un 9% de daño de ataque cada segundo.\nCuando un aliado baja del 60% de vida, le otorga 200/300/600 de escudo durante 6 s y se lanza al agua, lo que inflige 120/180/270 de daño físico a los enemigos en un radio de 3 hexágonos.\nActiva: Golpea al objetivo 6 veces; cada golpe inflige 50/75/130 de daño físico.",
+        "abilityDescEn": "Passive: Start combat sunbathing, gaining 9% Attack Damage each second.\nWhen an ally drops below 60% Health, grant them 200/300/600 Shield for 6 seconds and dive in, dealing 120/180/270 physical damage to enemies in a 3 hex radius.\nActive: Smack the target 6 times, dealing 50/75/130 physical damage each.",
+        "stats": {
+          "hp": 950,
+          "armor": 40,
+          "mr": 40,
+          "ad": 60,
+          "as": 0.75,
+          "range": 1
+        },
+        "role": "Luchador de ataque",
+        "abilityScales": [
+          "ap",
+          "ad",
+          "ad"
+        ]
+      },
+      "role": "Tanque de ataque",
+      "scales": [
+        "ap",
+        "hp+ad"
+      ]
+    },
+    "DA_Samira19": {
+      "nombre": "Samira",
+      "coste": 2,
+      "rasgos": "Renegado, Tirodiestro, Clásica",
+      "unlock": "2 objetos en un campeón de Clásica, Renegado o Tirodiestro",
+      "name": "Balas y rosas",
+      "desc": "Pasiva: Cuando Samira asesta un golpe crítico a un enemigo, este queda cautivado durante 7 s.\nActiva: Dispara 10 balas al objetivo actual; cada una inflige 35/53/79 de daño.\nLos enemigos cautivados otorgan bonificaciones a los campeones de Clásica.",
+      "roleEn": "Attack Caster",
+      "nameEn": "Bullets N' Roses",
+      "mana": "0/55",
+      "unlockEn": "2 items on a Classical, Renegade, or Trickshot champion",
+      "descEn": "Passive: When Samira critically strikes an enemy, they become Captivated for 7 seconds.\nActive: Fire 10 bullets at the current target, each dealing 35/53/79 damage.\nCaptivated enemies grant bonuses to Classical champions.",
+      "scales": [
+        "ap+ad"
+      ],
+      "stats": {
+        "hp": 550,
+        "armor": 30,
+        "mr": 30,
+        "ad": 42,
+        "as": 0.75,
+        "range": 4
+      },
+      "role": "Lanzador de ataque"
+    },
+    "DA_Seraphine19_Indie": {
+      "nombre": "Seraphine",
+      "coste": 2,
+      "rasgos": "",
+      "unlock": "Cambia la tienda 4 veces antes del carrusel de la fase 2",
+      "name": "Diva sin nombre",
+      "desc": "Indie: Lanza un torrente de notas hacia el objetivo mientras posa para sus fans, lo que inflige 520/780/1150 de daño mágico a lo largo de 2,5 s.\nEstrella emergente: Lanza notas adicionales a los enemigos cercanos.\nSuperestrella: Lanza notas altas a todos los enemigos.",
+      "role": "Lanzador de magia",
+      "roleEn": "Magic Caster",
+      "nameEn": "Livestream of Note",
+      "mana": "0/50",
+      "unlockEn": "Reroll 4 times before Stage 2 Carousel",
+      "descEn": "Indie: Release a stream of notes at the target while posing for the fans, dealing 520/780/1150 magic damage over 2.5 seconds.\nRising Star: Release bonus notes at nearby enemies.\nSuperstar: Toss high notes at every enemy.",
+      "stats": {
+        "hp": 700,
+        "armor": 30,
+        "mr": 30,
+        "ad": 30,
+        "as": 0.75,
+        "range": 4
+      },
+      "scales": [
+        "ap"
+      ]
+    },
+    "DA_Tristana19": {
+      "nombre": "Tristana",
+      "coste": 2,
+      "rasgos": "Hyperpop, Productor de éxitos",
+      "unlock": "Consigue 5 asesinatos con Hyperpop activo",
+      "name": "Headbanger",
+      "desc": "Lanza bombas a 3 enemigos cercanos y las detona; cada una inflige 155/230/345 de daño físico. La última explosión inflige 310/460/690 de daño en su lugar.",
+      "roleEn": "Attack Caster",
+      "nameEn": "Head Banger",
+      "mana": "0/55",
+      "unlockEn": "Get 5 kills with Hyperpop active",
+      "descEn": "Throw bombs at 3 nearby enemies and detonate them, each dealing 155/230/345 physical damage. The final blast deals 310/460/690 damage instead.",
+      "stats": {
+        "hp": 550,
+        "armor": 30,
+        "mr": 30,
+        "ad": 45,
+        "as": 0.75,
+        "range": 4
+      },
+      "role": "Lanzador de ataque",
+      "scales": [
+        "ap+ad",
+        "ap+ad"
+      ]
+    },
+    "DA_Amumu19": {
+      "nombre": "Amumu",
+      "coste": 3,
+      "rasgos": "Emo",
+      "unlock": "",
+      "name": "Tan triste y abandonado",
+      "desc": "Se cura 450/575/725. Lanza vendas a los 4 enemigos más cercanos, les inflige 100/150/240 de daño mágico y los aturde durante 1.25 s.",
+      "roleEn": "Magic Tank",
+      "nameEn": "So Sad and Lorn",
+      "mana": "60/120",
+      "descEn": "Heal 450/575/725. Toss bandages at the 4 nearest enemies, dealing 100/150/240 magic damage and Stunning them for 1.25 seconds.",
+      "scales": [
+        "ap",
+        "ap"
+      ],
+      "stats": {
+        "hp": 1200,
+        "armor": 60,
+        "mr": 60,
+        "ad": 50,
+        "as": 0.65,
+        "range": 1
+      },
+      "role": "Tanque de magia"
+    },
+    "DA_Bard19": {
+      "nombre": "Bardo",
+      "coste": 3,
+      "rasgos": "Jazz, Golpeveloz",
+      "unlock": "",
+      "name": "Ven a sonar conmigo",
+      "desc": "Pasiva: Obtiene el Cuerno del Viajero. Mientras lo lleva, sus lanzamientos generan experiencia y sus ataques otorgan maná adicional.\nActiva: Invoca una oleada de meeps que inflige 265/400/690 de daño mágico a los enemigos alcanzados. El daño se reduce un 30% por cada enemigo que atraviesa (mínimo 25%).",
+      "roleEn": "Magic Marksman",
+      "nameEn": "Come Chime With Me",
+      "mana": "20/80",
+      "descEn": "Passive: Gain the Horn of the Traveler. While equipped, casts generate XP and attacks grant bonus Mana.\nActive: Summon a wave of meeps that deal 265/400/690 magic damage to enemies hit, reduced by 30% for each one it passes through (minimum 25%).",
+      "scales": [
+        "ap"
+      ],
+      "stats": {
+        "hp": 650,
+        "armor": 35,
+        "mr": 35,
+        "ad": 30,
+        "as": 0.75,
+        "range": 4
+      },
+      "role": "Tirador de magia"
+    },
+    "DA_Braum19": {
+      "nombre": "Braum",
+      "coste": 3,
+      "rasgos": "Illbeats, Coloso",
+      "unlock": "",
+      "name": "Golpe de percusión",
+      "desc": "Obtiene 385/435/485 de escudo durante 4 s. Después golpea el suelo, inflige 120/180/300 de daño mágico a los enemigos adyacentes y los aturde durante 1.5 s.",
+      "roleEn": "Magic Tank",
+      "nameEn": "Percussive Slam",
+      "mana": "75/135",
+      "descEn": "Gain 385/435/485 Shield for 4 seconds. Then slam the ground, dealing 120/180/300 magic damage to adjacent enemies and Stunning them for 1.5 seconds.",
+      "scales": [
+        "hp+ap",
+        "ap"
+      ],
+      "stats": {
+        "hp": 1100,
+        "armor": 50,
+        "mr": 50,
+        "ad": 55,
+        "as": 0.6,
+        "range": 1
+      },
+      "role": "Tanque de magia"
+    },
+    "DA_Briar19": {
+      "nombre": "Briar",
+      "coste": 3,
+      "rasgos": "Ionic Spark, Verdugo",
+      "unlock": "",
+      "name": "Ataque de aperitivo",
+      "desc": "Se cura 80/120/160 y patea un aperitivo hacia el enemigo más lejano a 3 hexágonos o menos. Se abalanza hacia él e inflige 95/145/230 de daño físico en un área de 1 hexágono.\nDespués se lo come: obtiene un 200% de velocidad de ataque durante los 3 ataques siguientes, que se sustituyen por tajos que infligen 83/125/210 de daño físico.",
+      "roleEn": "Attack Assassin",
+      "nameEn": "Snack Attack",
+      "mana": "0/30",
+      "descEn": "Heal 80/120/160 and kick a snack at the furthest enemy within 3 hexes. Dash toward it, dealing 95/145/230 physical damage in a 1 hex area.\nThen chow down, gaining 200% Attack Speed for the next 3 attacks and replacing them with slashes that deal 83/125/210 physical damage.",
+      "scales": [
+        "ap",
+        "ad",
+        "ad"
+      ],
+      "stats": {
+        "hp": 850,
+        "armor": 45,
+        "mr": 45,
+        "ad": 50,
+        "as": 0.8,
+        "range": 1
+      },
+      "role": "Asesino de ataque"
+    },
+    "DA_Draven19": {
+      "nombre": "Draven",
+      "coste": 3,
+      "rasgos": "Illbeats, Tirodiestro",
+      "unlock": "",
+      "name": "Me haces girar (como un hacha)",
+      "desc": "Lanza un enorme disco giratorio al objetivo que inflige 155/235/370 de daño físico. El disco deja tras de sí un vórtice que dura 3 s e inflige 140/215/335 de daño físico por segundo, repartido entre los enemigos en un radio de 1 hexágono.",
+      "roleEn": "Attack Caster",
+      "nameEn": "You Spin Me Round (Like An Axe)",
+      "mana": "0/60",
+      "descEn": "Throw a massive spinning record at the target, dealing 155/235/370 physical damage. The record leaves behind a vortex that lasts 3 seconds and deals 140/215/335 physical damage per second split amongst enemies within 1 hex.",
+      "scales": [
+        "ad",
+        "ap+ad"
+      ],
+      "stats": {
+        "hp": 650,
+        "armor": 35,
+        "mr": 35,
+        "ad": 45,
+        "as": 0.75,
+        "range": 4
+      },
+      "role": "Lanzador de ataque"
+    },
+    "DA_Ekko19": {
+      "nombre": "Ekko",
+      "coste": 3,
+      "rasgos": "Coloso, Prodigio, True Damage",
+      "unlock": "",
+      "name": "Retroceder en el tiempo",
+      "desc": "Pasiva: Rebobina el 35% del daño recibido a lo largo de 4 s.\nActiva: Se cura al instante todo el daño que se esté rebobinando más 125/150/200 de vida. Después golpea al objetivo actual y le inflige 230/345/675 de daño mágico.",
+      "roleEn": "Magic Tank",
+      "nameEn": "Turn Back Time",
+      "mana": "30/120",
+      "descEn": "Passive: Rewind 35% of damage taken over 4 seconds.\nActive: Instantly heal all damage being rewinded + 125/150/200 Health. Then whack the current target for 230/345/675 magic damage.",
+      "scales": [
+        "ap",
+        "ap"
+      ],
+      "stats": {
+        "hp": 1100,
+        "armor": 50,
+        "mr": 50,
+        "ad": 50,
+        "as": 0.65,
+        "range": 1
+      },
+      "role": "Tanque de magia"
+    },
+    "DA_Evelynn19": {
+      "nombre": "Evelynn",
+      "coste": 3,
+      "rasgos": "K/DA, Renegado",
+      "unlock": "3 campeones distintos de K/DA o Renegado",
+      "name": "Villana",
+      "desc": "Pasiva: Al empezar el combate, se teletransporta detrás del objetivo actual y queda envuelta en sombras durante 15 s. Mientras está envuelta, no puede ser objetivo de ataques y obtiene un 50% de durabilidad si siguen vivos al menos otros 3 aliados.\nActiva: Inflige 230/345/550 de daño mágico al objetivo actual y 90/135/215 de daño mágico a los demás enemigos en un semicírculo. Ignora el 35% de la resistencia mágica enemiga.",
+      "roleEn": "Magic Fighter",
+      "nameEn": "Villainous",
+      "mana": "0/40",
+      "unlockEn": "3 unique K/DA or Renegade champions",
+      "descEn": "Passive: At combat start, teleport behind the current target, then become enshrouded for 15 seconds. While enshrouded, become untargetable to attacks and gain 50% Durability if at least 3 other allies are alive.\nActive: Deal 230/345/550 magic damage to the current target and 90/135/215 magic damage to other enemies in a semicircle. Ignore 35% of enemy Magic Resist.",
+      "scales": [
+        "ap",
+        "ap"
+      ],
+      "stats": {
+        "hp": 850,
+        "armor": 50,
+        "mr": 50,
+        "ad": 30,
+        "as": 0.8,
+        "range": 1
+      },
+      "role": "Luchador de magia"
+    },
+    "DA_Galio19": {
+      "nombre": "Galio",
+      "coste": 3,
+      "rasgos": "Líder, Jazz",
+      "unlock": "",
+      "name": "Desatar una tormenta",
+      "desc": "Obtiene 410/460/660 de escudo durante 4 s. Aturde durante 1 s e inflige 120/180/300 de daño mágico al enemigo que más daño haya infligido en este combate.",
+      "roleEn": "Magic Tank",
+      "nameEn": "Blow Up a Storm",
+      "mana": "50/120",
+      "descEn": "Gain 410/460/660 Shield for 4 seconds. Stun for 1 second and deal 120/180/300 magic damage to the enemy that's dealt the most damage this combat.",
+      "scales": [
+        "hp+ap",
+        "ap"
+      ],
+      "stats": {
+        "hp": 1100,
+        "armor": 50,
+        "mr": 50,
+        "ad": 50,
+        "as": 0.65,
+        "range": 1
+      },
+      "role": "Tanque de magia"
+    },
+    "DA_KSante19": {
+      "nombre": "K'Sante",
+      "coste": 3,
+      "rasgos": "Guardaespaldas, HEARTSTEEL",
+      "unlock": "",
+      "name": "¡En tu casa!",
+      "desc": "Obtiene 600/700/850 de escudo durante 4 s. Carga y empuja al objetivo, aturdiéndolo a él y a los demás enemigos alcanzados durante 1.25 s. Después lo estampa contra el suelo y le inflige 150/225/360 de daño físico. Tras la carga, provoca a los enemigos cercanos.\nMejora de HEARTSTEEL: Obtiene {25} de armadura y resistencia mágica e inflige 50/75/120 de daño físico adicional al atacar.",
+      "roleEn": "Attack Tank",
+      "nameEn": "In Your House!",
+      "mana": "70/140",
+      "descEn": "Gain 600/700/850 Shield for 4 seconds. Charge and push the target, Stunning them and other enemies hit for 1.25 seconds. Then slam them, dealing 150/225/360 physical damage. After charging, Taunt nearby enemies.\nHeartsteel Upgrade: Gain {25} Armor and Magic Resist and deal 50/75/120 bonus physical damage on attack.",
+      "scales": [
+        "ap",
+        "ad",
+        "armor+mr",
+        "armor+mr"
+      ],
+      "stats": {
+        "hp": 1100,
+        "armor": 50,
+        "mr": 50,
+        "ad": 50,
+        "as": 0.65,
+        "range": 1
+      },
+      "role": "Tanque de ataque"
+    },
+    "DA_Kaisa19": {
+      "nombre": "Kai'Sa",
+      "coste": 3,
+      "rasgos": "K/DA, Tirodiestro",
+      "unlock": "",
+      "name": "Que llueva",
+      "desc": "Pasiva: Cada 3 ataques, dispara 3 misiles que infligen 41/62/100 de daño físico.\nActiva: Obtiene un 15% de velocidad de ataque durante el resto del combate.",
+      "roleEn": "Attack Marksman",
+      "nameEn": "Make it Rain",
+      "mana": "0/30",
+      "descEn": "Passive: Every 3 attacks, fire 3 missiles that deal 41/62/100 physical damage.\nActive: Gain 15% Attack Speed for the rest of combat.",
+      "scales": [
+        "ap+ad"
+      ],
+      "stats": {
+        "hp": 650,
+        "armor": 35,
+        "mr": 35,
+        "ad": 30,
+        "as": 0.75,
+        "range": 5
+      },
+      "role": "Tirador de ataque"
+    },
+    "DA_Malzahar19": {
+      "nombre": "Malzahar",
+      "coste": 3,
+      "rasgos": "Compositor, Prodigio",
+      "unlock": "",
+      "name": "Cacofonía prohibida",
+      "desc": "Dispara un rayo al objetivo durante 2 s que inflige 275/415/660 de daño mágico. La energía explota rítmicamente 4 veces, aplica un 30% de Desgarro a los enemigos en un área de 1 hexágono durante 4 s e inflige 36/54/86 de daño mágico cada vez.\nDesgarro: reduce la resistencia mágica.",
+      "roleEn": "Magic Caster",
+      "nameEn": "Forbidden Cacophony",
+      "mana": "0/55",
+      "descEn": "Fire a beam at the target for 2 seconds, dealing 275/415/660 magic damage. The energy rhythmically explodes 4 times, 30% Shredding enemies in a 1 hex area for 4 seconds, and dealing 36/54/86 magic damage each time.\nShred: reduce Magic Resist.",
+      "scales": [
+        "ap",
+        "ap"
+      ],
+      "stats": {
+        "hp": 800,
+        "armor": 35,
+        "mr": 35,
+        "ad": 35,
+        "as": 0.8,
+        "range": 4
+      },
+      "role": "Lanzador de magia"
+    },
+    "DA_Senna19": {
+      "nombre": "Senna",
+      "coste": 3,
+      "rasgos": "Productor de éxitos, True Damage",
+      "unlock": "",
+      "name": "Devastación reverberante",
+      "desc": "Golpea al objetivo con una ráfaga que inflige 200/300/510 de daño físico y lo marca. Si ya estaba marcado, detona la marca e inflige 300/450/765 de daño.\nAl detonar una marca o matar a un enemigo marcado, obtiene un 8% de amplificación de daño hasta el final del combate.",
+      "roleEn": "Attack Caster",
+      "nameEn": "Reverberation Devastation",
+      "mana": "0/20",
+      "descEn": "Blast the target, dealing 200/300/510 physical damage and marking them. If they are marked, detonate it instead, dealing 300/450/765 damage.\nOn detonation or killing a marked enemy, gain 8% Damage Amp until the end of combat.",
+      "scales": [
+        "ap+ad",
+        "ap+ad"
+      ],
+      "stats": {
+        "hp": 650,
+        "armor": 35,
+        "mr": 35,
+        "ad": 55,
+        "as": 0.75,
+        "range": 4
+      },
+      "role": "Lanzador de ataque"
+    },
+    "DA_Swain19": {
+      "nombre": "Swain",
+      "coste": 3,
+      "rasgos": "Arcanólogo, Rock, Líder",
+      "unlock": "",
+      "name": "La cruel tesis del diablo",
+      "desc": "Entra en forma demoníaca: obtiene 220/275/400 de vida máxima e inflige 20/30/48 de daño mágico por segundo a los enemigos adyacentes. Los lanzamientos siguientes le curan 275/350/475 y aumentan el daño en 5/8/12.",
+      "roleEn": "Magic Tank",
+      "nameEn": "A Cruel Devil's Thesis",
+      "mana": "70/120",
+      "descEn": "Enter Demon Form, gaining 220/275/400 max Health and dealing 20/30/48 magic damage to adjacent enemies every second. Subsequent casts heal 275/350/475 and increase damage by 5/8/12.",
+      "scales": [
+        "ap",
+        "ap",
+        "ap",
+        "ap"
+      ],
+      "stats": {
+        "hp": 1100,
+        "armor": 50,
+        "mr": 50,
+        "ad": 40,
+        "as": 0.6,
+        "range": 1
+      },
+      "role": "Tanque de magia"
+    },
+    "DA_Syndra19": {
+      "nombre": "Syndra",
+      "coste": 3,
+      "rasgos": "Coreógrafo, Pop playero",
+      "unlock": "",
+      "name": "¡Saque!",
+      "desc": "Remata un balón de voleibol al objetivo que inflige 350/525/850 de daño mágico. Rebota hacia el enemigo situado detrás con menos objetos y le inflige 110/165/265 de daño mágico.",
+      "roleEn": "Magic Caster",
+      "nameEn": "Serve's Up",
+      "mana": "0/30",
+      "descEn": "Spike a volleyball at target, dealing 350/525/850 magic damage. It bounces to an enemy behind them with the least items, dealing 110/165/265 magic damage.",
+      "scales": [
+        "ap",
+        "ap"
+      ],
+      "stats": {
+        "hp": 650,
+        "armor": 35,
+        "mr": 35,
+        "ad": 30,
+        "as": 0.75,
+        "range": 4
+      },
+      "role": "Lanzador de magia"
+    },
+    "DA_Tibbers19": {
+      "nombre": "Tibbers",
+      "coste": 3,
+      "rasgos": "Guardaespaldas, Ionic Spark",
+      "unlock": "Annie de 2 estrellas con 1 objeto",
+      "name": "El mejor amigo de una chica",
+      "desc": "Pasiva: Al bajar al 30% de vida o cuando muere tu Annie más fuerte, se enfurece: obtiene 300 de vida máxima, un 100% de daño de ataque y un 200% de velocidad de ataque que decae a lo largo de 6 s.\nActiva: Obtiene 550/650/800 de escudo durante 4 s. Si está enfurecido, renueva la velocidad de ataque que decae.",
+      "roleEn": "Attack Tank",
+      "nameEn": "Girl's Best Friend",
+      "mana": "40/100",
+      "unlockEn": "2-star Annie holding 1 item",
+      "descEn": "Passive: At 30% Health or when your strongest Annie dies, become enraged, gaining 300 max Health, 100% Attack Damage, and 200% Attack Speed that decays over 6 seconds.\nActive: Gain 550/650/800 Shield for 4 seconds. If enraged, refresh the decaying Attack Speed.",
+      "scales": [
+        "ap"
+      ],
+      "stats": {
+        "armor": 50,
+        "mr": 50,
+        "ad": 50,
+        "as": 0.65,
+        "range": 1
+      },
+      "role": "Tanque de ataque"
+    },
+    "DA_Viego19": {
+      "nombre": "Viego",
+      "coste": 3,
+      "rasgos": "Coreógrafo, Verdugo, Pentakill",
+      "unlock": "",
+      "name": "Señalado",
+      "desc": "Invoca 10 espadas alrededor del objetivo. Tras un breve retraso, lo empalan e infligen 29/45/70 de daño físico por espada.\nCada 8 eliminaciones, obtiene una espada permanente.",
+      "roleEn": "Attack Fighter",
+      "nameEn": "Singled Out",
+      "mana": "0/40",
+      "descEn": "Summon 10 swords around the target. After a brief delay, impale them, dealing 29/45/70 physical damage per sword.\nEvery 8 takedowns, gain a permanent sword.",
+      "scales": [
+        "ap+ad"
+      ],
+      "stats": {
+        "hp": 850,
+        "armor": 55,
+        "mr": 55,
+        "ad": 55,
+        "as": 0.8,
+        "range": 1
+      },
+      "role": "Luchador de ataque"
+    },
+    "DA_19_Ahri": {
+      "nombre": "Ahri",
+      "coste": 4,
+      "rasgos": "Coreógrafo, K/DA",
+      "unlock": "",
+      "name": "Quémalo todo",
+      "desc": "Pasiva: Empieza el combate con 6 fuegos zorrunos y obtiene 2 más tras cada lanzamiento, hasta 14. Después entra en estado de flujo: se mueve más rápido y potencia los lanzamientos siguientes.\nActiva: Lanza todos los fuegos zorrunos al objetivo; cada uno inflige 27/40/400 de daño mágico. Si está en estado de flujo, lanza en su lugar un corazón al objetivo que inflige 235/350/2000 de daño mágico y reparte los fuegos zorrunos entre todos los enemigos a 2 hexágonos o menos de él.",
+      "roleEn": "Magic Caster",
+      "nameEn": "Burn it Down",
+      "mana": "0/30",
+      "descEn": "Passive: Start combat with 6 fox-fires and gain 2 after casting, up to 14. Then enter a flow state, moving faster and empowering subsequent casts.\nActive: Launch all fox-fires at the target, each dealing 27/40/400 magic damage. If in the flow, instead launch a heart at the target that deals 235/350/2000 magic damage and split the fox-fires among all enemies within 2 hexes of them.",
+      "scales": [
+        "ap",
+        "ap"
+      ],
+      "stats": {
+        "hp": 850,
+        "armor": 40,
+        "mr": 40,
+        "ad": 30,
+        "as": 0.8,
+        "range": 4
+      },
+      "role": "Lanzador de magia"
+    },
+    "DA_Alistar19": {
+      "nombre": "Alistar",
+      "coste": 4,
+      "rasgos": "Country",
+      "unlock": "Nivel 7: un Chaleco de cadenas equipado en un lanzador o tirador",
+      "name": "Vaca azul llorando bajo la lluvia",
+      "desc": "Se cura 285/320/2000, cantidad que aumenta hasta un 100% según la vida que le falte. Después golpea al objetivo, derriba durante 1.5 s a los enemigos a 3 hexágonos o menos de él e inflige 100/150/2500 de daño mágico a todos los enemigos alcanzados.",
+      "roleEn": "Magic Tank",
+      "nameEn": "Blue Cow Crying in the Rain",
+      "mana": "70/155",
+      "unlockEn": "Level 7: A Chain Vest equipped to a Caster or Marksman",
+      "descEn": "Heal 285/320/2000, increased by up to 100% based on missing Health. Then slam the target, knocking up enemies within 3 hexes of them for 1.5 seconds and dealing 100/150/2500 magic damage to all enemies hit.",
+      "scales": [
+        "ap",
+        "ap"
+      ],
+      "stats": {
+        "hp": 1400,
+        "armor": 60,
+        "mr": 60,
+        "ad": 60,
+        "as": 0.65,
+        "range": 1
+      },
+      "role": "Tanque de magia"
+    },
+    "DA_Alune19": {
+      "nombre": "Alune",
+      "coste": 4,
+      "rasgos": "HEARTSTEEL, Representante, Prodigio",
+      "unlock": "Nivel 7: 4 campeones distintos de HEARTSTEEL o Prodigio",
+      "name": "Foco",
+      "desc": "Hace caer un foco sobre el objetivo que inflige 315/475/2250 de daño mágico. Todos los enemigos a 2 hexágonos o menos de él se reparten 340/510/2750 de daño mágico. Si el objetivo muere, el daño sobrante se reparte entre los 2 enemigos más cercanos.\nMejora de HEARTSTEEL: Dispara 5 ráfagas al objetivo que infligen 35/52/72 de daño mágico.",
+      "roleEn": "Magic Caster",
+      "nameEn": "Spotlight",
+      "mana": "20/65",
+      "unlockEn": "Level 7: 4 unique Heartsteel or Prodigy champions",
+      "descEn": "Call down a spotlight on the target, dealing 315/475/2250 magic damage. All enemies within 2 hexes of them split 340/510/2750 magic damage. If the target dies, split excess damage between the 2 nearest enemies.\nHeartsteel Upgrade: Fire 5 blasts at target that deal 35/52/72 magic damage.",
+      "scales": [
+        "ap",
+        "ap",
+        "ap"
+      ],
+      "stats": {
+        "hp": 800,
+        "armor": 40,
+        "mr": 40,
+        "ad": 30,
+        "as": 0.75,
+        "range": 4
+      },
+      "role": "Lanzador de magia"
+    },
+    "DA_Aurora19": {
+      "nombre": "Aurora",
+      "coste": 4,
+      "rasgos": "Ionic Spark, Renegado",
+      "unlock": "",
+      "name": "Entre mundos separados",
+      "desc": "Se teletransporta a un máximo de 4 hexágonos y dispara una ráfaga en la mejor línea. La ráfaga inflige 320/480/2000 de daño mágico a los 2 enemigos con más vida y 95/145/1500 de daño mágico al resto. Después vuelve a teletransportarse.",
+      "roleEn": "Magic Caster",
+      "nameEn": "Between Worlds Apart",
+      "mana": "0/60",
+      "descEn": "Blink up to 4 hexes away and fire a blast through the best line. The blast deals 320/480/2000 magic damage to the 2 highest Health enemies, and 95/145/1500 magic damage to the rest. Then, blink back.",
+      "scales": [
+        "ap",
+        "ap"
+      ],
+      "stats": {
+        "hp": 850,
+        "armor": 40,
+        "mr": 40,
+        "ad": 35,
+        "as": 0.75,
+        "range": 4
+      },
+      "role": "Lanzador de magia"
+    },
+    "DA_Garen19": {
+      "nombre": "Garen",
+      "coste": 4,
+      "rasgos": "Coreógrafo, Synthwave",
+      "unlock": "",
+      "name": "Espada de la verdad",
+      "desc": "Se cura 531/591/1656 y después lanza una onda hacia el objetivo actual que inflige 70/105/1500 de daño físico a los enemigos alcanzados y los debilita un 10% durante 4 s.\nDebilitar: reduce el daño infligido.",
+      "roleEn": "Attack Tank",
+      "nameEn": "Sword of Truth",
+      "mana": "30/100",
+      "descEn": "Heal 531/591/1656, then fire a wave towards the current target, dealing 70/105/1500 physical damage to enemies hit and 10% Weakening them for 4 seconds.\nWeaken: Reduce Damage Dealt.",
+      "scales": [
+        "hp+ap",
+        "ad"
+      ],
+      "stats": {
+        "hp": 1300,
+        "armor": 70,
+        "mr": 70,
+        "ad": 60,
+        "as": 0.65,
+        "range": 1
+      },
+      "role": "Tanque de ataque"
+    },
+    "DA_Graves19": {
+      "nombre": "Graves",
+      "coste": 4,
+      "rasgos": "Pop playero, Renegado",
+      "unlock": "",
+      "name": "Mano izquierda libre",
+      "desc": "Durante los 2 ataques siguientes, obtiene un 125% de velocidad de ataque, se abalanza hacia sus objetivos y sustituye sus ataques por un cono de 5 balas que infligen 47/70/360 de daño físico cada una. Al matar, potencia un ataque adicional.",
+      "roleEn": "Attack Fighter",
+      "nameEn": "Left Hand Free",
+      "mana": "0/30",
+      "descEn": "For the next 2 attacks, gain 125% Attack Speed, dash to targets, and replace attacks with a cone of 5 bullets that deal 47/70/360 physical damage each. On kill, empower an additional attack.",
+      "scales": [
+        "ap+ad"
+      ],
+      "stats": {
+        "hp": 1100,
+        "armor": 60,
+        "mr": 60,
+        "ad": 85,
+        "as": 0.6,
+        "range": 2
+      },
+      "role": "Luchador de ataque"
+    },
+    "DA_Jhin19": {
+      "nombre": "Jhin",
+      "coste": 4,
+      "rasgos": "Bis, Clásica",
+      "unlock": "",
+      "name": "Cuarteto de cuerda",
+      "desc": "Pasiva: Convierte cada 1% de velocidad de ataque adicional en un 0.8% de daño de ataque.\nSus ataques invocan violines que atacan al unísono, infligen 25/38/124 de daño físico y cautivan al objetivo durante 4 s. Cada cuarto ataque se potencia, inflige 94/141/848 de daño físico y reinicia los violines.\nA partir de la cuarta secuencia, todos los violines permanecen fuera, Jhin obtiene alcance infinito y sus ataques atraviesan a los enemigos, con un 60% menos de daño por cada objetivo alcanzado.",
+      "roleEn": "Attack Specialist",
+      "nameEn": "String Quartet",
+      "mana": "4/4",
+      "descEn": "Passive: Convert 1% bonus Attack Speed into 0.8% Attack Damage.\nAttacks summon violins that attack in unison, dealing 25/38/124 physical damage and Captivating the target for 4 seconds. Every 4th attack is empowered, dealing 94/141/848 physical damage and resetting the violins.\nOn the 4th sequence onwards, all violins remain out, Jhin gains infinite range, and attacks pierce, dealing 60% reduced damage for each target hit.",
+      "scales": [
+        "ad",
+        "ap+ad"
+      ],
+      "stats": {
+        "hp": 804,
+        "armor": 44,
+        "mr": 44,
+        "ad": 30,
+        "as": 0.84,
+        "range": 5
+      },
+      "role": "Especialista de ataque"
+    },
+    "DA_Jinx19": {
+      "nombre": "Jinx",
+      "coste": 4,
+      "rasgos": "Productor de éxitos, Ionic Spark",
+      "unlock": "Nivel 7: 3 objetos en un campeón de Ionic Spark o Productor de éxitos",
+      "name": "Bum bum, pum pum",
+      "desc": "Dispara rápidamente {?} misiles a los enemigos cercanos; cada uno inflige 51/77/380 de daño físico.",
+      "roleEn": "Attack Marksman",
+      "nameEn": "Boom Boom POW POW",
+      "mana": "30/90",
+      "unlockEn": "Level 7: 3 items on an Ionic Spark or Hitmaker champion",
+      "descEn": "Rapidly fire {?} missiles at nearby enemies, each dealing 51/77/380 physical damage.",
+      "scales": [
+        "as",
+        "ad+ap"
+      ],
+      "stats": {
+        "hp": 850,
+        "armor": 40,
+        "mr": 40,
+        "ad": 55,
+        "as": 0.8,
+        "range": 4
+      },
+      "role": "Tirador de ataque"
+    },
+    "DA_Kayle19": {
+      "nombre": "Kayle",
+      "coste": 4,
+      "rasgos": "Pentakill, Golpeveloz",
+      "unlock": "Nivel 7: 4 campeones distintos de Pentakill o Golpeveloz",
+      "name": "Escalera al infierno",
+      "desc": "Pasiva: Sus ataques infligen 45/67/500 de daño mágico adicional.\nActiva: Durante 4.5 s, obtiene un 80% de velocidad de ataque y alcance infinito, e invoca una espada con cada ataque. Después hace llover las espadas sobre el objetivo: inflige 180/270/2000 de daño a todos los enemigos a 2 hexágonos o menos, más 45/68/480 de daño mágico al objetivo por cada espada.",
+      "roleEn": "Magic Marksman",
+      "nameEn": "Stairway to Hell",
+      "mana": "0/50",
+      "unlockEn": "Level 7: 4 unique Pentakill or Swiftstriker champions",
+      "descEn": "Passive: Attacks deal 45/67/500 bonus magic damage.\nActive: For 4.5 seconds, gain 80% Attack Speed, infinite range, and summon a sword with each attack. Afterwards, rain swords on the target, dealing 180/270/2000 to all enemies within 2 hexes, plus 45/68/480 magic damage to the target for each sword.",
+      "scales": [
+        "ap",
+        "ap",
+        "ap"
+      ],
+      "stats": {
+        "hp": 850,
+        "armor": 40,
+        "mr": 40,
+        "ad": 10,
+        "as": 0.8,
+        "range": 4
+      },
+      "role": "Tirador de magia"
+    },
+    "DA_Leona19": {
+      "nombre": "Leona",
+      "coste": 4,
+      "rasgos": "Guardaespaldas, K/DA, Representante",
+      "unlock": "",
+      "name": "Espectáculo de luces coordinado",
+      "desc": "Obtiene 625/775/1500 de escudo durante 4 s. Hace caer 7 rayos de luz sobre los enemigos cercanos; cada uno inflige 50/75/1500 de daño mágico y reduce en 4 la resistencia mágica del objetivo.",
+      "roleEn": "Magic Tank",
+      "nameEn": "Coordinated Light Show",
+      "mana": "60/115",
+      "descEn": "Gain 625/775/1500 Shield for 4 seconds. Call down 7 beams of light on nearby enemies, each dealing 50/75/1500 magic damage and reducing their target's Magic Resist by 4.",
+      "scales": [
+        "ap",
+        "ap"
+      ],
+      "stats": {
+        "hp": 1300,
+        "armor": 60,
+        "mr": 60,
+        "ad": 60,
+        "as": 0.65,
+        "range": 1
+      },
+      "role": "Tanque de magia"
+    },
+    "DA_Locke19": {
+      "nombre": "Locke",
+      "coste": 4,
+      "rasgos": "Rock, Golpeveloz",
+      "unlock": "",
+      "name": "Perseguir el pecado (La canción del clavo de almas)",
+      "desc": "Pasiva: Sus ataques infligen 50/75/500 de daño mágico adicional. Todo el daño que Locke inflige a los enemigos aumenta un 15% por cada marca que les haya aplicado.\nActiva: Lanza 3 clavos de almas al enemigo más lejano a 4 hexágonos o menos; cada uno inflige 15/22/400 de daño mágico y marca a todos los enemigos alcanzados. Después se teletransporta junto al enemigo y le inflige 125/185/2500 de daño mágico.",
+      "roleEn": "Magic Assassin",
+      "nameEn": "Pursue Sin (The Soul Nail Song)",
+      "mana": "0/25",
+      "descEn": "Passive: Attacks deal 50/75/500 bonus magic damage. All damage Locke deals to enemies is increased by 15% for each mark he has applied to them.\nActive: Hurl 3 Soul Nails at the furthest enemy within 4 hexes, each dealing 15/22/400 magic damage and marking all enemies hit. Then, teleport to the enemy and deal 125/185/2500 magic damage.",
+      "scales": [
+        "ap",
+        "ap",
+        "ap"
+      ],
+      "stats": {
+        "armor": 65,
+        "mr": 65,
+        "ad": 10,
+        "as": 0.85,
+        "range": 1
+      },
+      "role": "Asesino de magia"
+    },
+    "DA_Mel19": {
+      "nombre": "Mel",
+      "coste": 4,
+      "rasgos": "Arcanólogo, R&B",
+      "unlock": "",
+      "name": "Cadena de blues",
+      "desc": "Dispara 30 misiles repartidos entre los 3 enemigos más cercanos; cada uno inflige 19/29/200 de daño mágico y aplica una acumulación de Blues. Por cada 3 acumulaciones de Blues, los enemigos reciben un 5% más de daño de esta habilidad.",
+      "roleEn": "Magic Caster",
+      "nameEn": "Chain of Blues",
+      "mana": "0/40",
+      "descEn": "Fire 30 missiles split between the 3 closest enemies that each deal 19/29/200 magic damage and apply a stack of Blues. For every 3 stacks of Blues, enemies take 5% more damage from this Ability.",
+      "scales": [
+        "ap"
+      ],
+      "stats": {
+        "hp": 850,
+        "armor": 40,
+        "mr": 40,
+        "ad": 30,
+        "as": 0.8,
+        "range": 4
+      },
+      "role": "Lanzador de magia"
+    },
+    "DA_Shyvana19": {
+      "nombre": "Shyvana",
+      "coste": 4,
+      "rasgos": "Líder, Ionic Spark",
+      "unlock": "",
+      "name": "Fuerza del dragón",
+      "desc": "Pasiva: Al 70% de vida, se transforma en dragón. Mientras está transformada, obtiene 250 de vida máxima y un 150% de velocidad de ataque, y cada tercer ataque inflige 100/150/3000 de daño mágico adicional en un área de 1 hexágono.\nActiva: Obtiene 360/410/1010 de escudo durante 4 s.",
+      "roleEn": "Magic Tank",
+      "nameEn": "Dragon Force",
+      "mana": "40/100",
+      "descEn": "Passive: At 70% Health, transform into Dragon Form. While transformed, gain 250 max Health, 150% Attack Speed, and every 3rd attacks deals 100/150/3000 bonus magic damage in a 1 hex area.\nActive: Gain 360/410/1010 Shield for 4 seconds.",
+      "scales": [
+        "ap",
+        "hp+ap"
+      ],
+      "stats": {
+        "armor": 60,
+        "mr": 60,
+        "ad": 55,
+        "as": 0.65,
+        "range": 1
+      },
+      "role": "Tanque de magia"
+    },
+    "DA_Thresh19": {
+      "nombre": "Thresh",
+      "coste": 4,
+      "rasgos": "Líder, Clásica",
+      "unlock": "Los enemigos pasan 275 s cautivados por campeones de Clásica",
+      "name": "Pasaje oscuro (reprise)",
+      "desc": "Pasiva: Cada 6 s, cautiva durante 12 s al enemigo más lejano que no esté ya cautivado.\nActiva: Se cura 340/475/1500. Después drena 50/75/1000 de vida máxima a un máximo de 3 enemigos cercanos a lo largo de 3 s. Mientras drena, obtiene un 15% de durabilidad.\nLos enemigos cautivados otorgan bonificaciones a los campeones de Clásica.",
+      "roleEn": "Magic Tank",
+      "nameEn": "Dark Passage (Reprise)",
+      "mana": "40/100",
+      "unlockEn": "Enemies spend 275 seconds Captivated by Classical",
+      "descEn": "Passive: Every 6 seconds, Captivate the farthest enemy who is not already Captivated for 12 seconds.\nActive: Heal 340/475/1500. Then drain 50/75/1000 max Health from up to 3 nearby enemies over 3 seconds. While draining, gain 15% Durability.\nCaptivated enemies grant bonuses to Classical champions.",
+      "scales": [
+        "ap",
+        "ap"
+      ],
+      "stats": {
+        "hp": 1200,
+        "armor": 60,
+        "mr": 60,
+        "ad": 50,
+        "as": 0.6,
+        "range": 1
+      },
+      "role": "Tanque de magia"
+    },
+    "DA_Vayne19": {
+      "nombre": "Vayne",
+      "coste": 4,
+      "rasgos": "Rock, Tirodiestro",
+      "unlock": "Nivel 7: 5 niveles de estrella distintos de Rock o Tirodiestro",
+      "name": "La hora más oscura",
+      "desc": "Pasiva: Al lanzar su habilidad o al recibir un golpe, da una voltereta y obtiene un {40%} de durabilidad durante 2 s (4 s de enfriamiento).\nActiva: Obtiene poder demoníaco que potencia sus 3 ataques siguientes: infligen 175/265/2400 de daño físico más un 1.5% de la vida máxima del objetivo como daño verdadero.",
+      "roleEn": "Attack Marksman",
+      "nameEn": "Darkest Hour",
+      "mana": "0/50",
+      "unlockEn": "Level 7: 5 unique star levels of Rock or Trickshot",
+      "descEn": "Passive: On cast or when hit, tumble and gain {40%} Durability for 2 seconds (4 second cooldown).\nActive: Gain demonic power, enhancing the next 3 attacks to deal 175/265/2400 physical damage + 1.5% of the target's max Health as true damage.",
+      "scales": [
+        "ap",
+        "ad"
+      ],
+      "stats": {
+        "hp": 850,
+        "armor": 40,
+        "mr": 40,
+        "ad": 62,
+        "as": 0.8,
+        "range": 5
+      },
+      "role": "Tirador de ataque"
+    },
+    "DA_Wukong19": {
+      "nombre": "Wukong",
+      "coste": 4,
+      "rasgos": "Gu Feng",
+      "unlock": "Tus aliados infligen 25000 de daño mientras Xayah está en el tablero",
+      "name": "Los trucos de los muchos embaucadores míticos",
+      "desc": "Se cura 508/608/2108 y envía 6 clones en un círculo de 2 hexágonos que vuelven rápidamente. Los clones roban 5 de armadura y resistencia mágica a los enemigos que atraviesan y les infligen 30/45/2500 de daño físico. Cuando vuelven, Wukong obtiene las defensas robadas.",
+      "roleEn": "Attack Tank",
+      "nameEn": "The Tricks of the Many Mythical Tricksters",
+      "mana": "40/100",
+      "unlockEn": "Allies deal 25000 damage while fielding Xayah",
+      "descEn": "Heal 508/608/2108 and send out 6 clones in a 2 Hex circle that quickly return. Clones steal 5 Armor and Magic Resist from enemies they pass through and deal 30/45/2500 physical damage. When they return, Wukong gains the stolen defenses.",
+      "scales": [
+        "hp+ap",
+        "ad"
+      ],
+      "stats": {
+        "hp": 1350,
+        "armor": 65,
+        "mr": 65,
+        "ad": 60,
+        "as": 0.65,
+        "range": 1
+      },
+      "role": "Tanque de ataque"
+    },
+    "DA_Xayah19": {
+      "nombre": "Xayah",
+      "coste": 4,
+      "rasgos": "Gu Feng, Productor de éxitos",
+      "unlock": "",
+      "name": "Plumas que vuelan como hojas al viento",
+      "desc": "Invoca 30 plumas que golpean al objetivo; cada una inflige 26/40/166 de daño físico y reduce su armadura en 1.",
+      "roleEn": "Attack Caster",
+      "nameEn": "Feathers Flying Like Leaves on the Wind",
+      "mana": "0/60",
+      "descEn": "Summon 30 feathers that strike the target, each dealing 26/40/166 physical damage and reducing Armor by 1.",
+      "scales": [
+        "ad+ap"
+      ],
+      "stats": {
+        "hp": 850,
+        "armor": 40,
+        "mr": 40,
+        "ad": 55,
+        "as": 0.8,
+        "range": 4
+      },
+      "role": "Lanzador de ataque"
+    },
+    "DA_Yasuo19": {
+      "nombre": "Yasuo",
+      "coste": 4,
+      "rasgos": "Verdugo, True Damage",
+      "unlock": "Nivel 7: 6 niveles de estrella distintos de True Damage o Verdugo",
+      "name": "Último aliento",
+      "desc": "Se abalanza y embiste hacia delante, infligiendo 180/270/1400 de daño físico a los enemigos en línea.\nCada tercer lanzamiento, derriba al objetivo y le inflige 400/600/2500 de daño físico. Después lo estampa contra el suelo e inflige 210/315/2200 de daño físico a los enemigos a 1 hexágono o menos.",
+      "roleEn": "Attack Fighter",
+      "nameEn": "Last Breath",
+      "mana": "0/30",
+      "unlockEn": "Level 7: 6 unique star levels of True Damage or Slayer champions",
+      "descEn": "Dash and thrust forward, dealing 180/270/1400 physical damage to enemies in a line.\nEvery 3rd cast, knock up the target and deal 400/600/2500 physical damage. Then slam them down, dealing 210/315/2200 physical damage to enemies within 1 Hex.",
+      "scales": [
+        "ad",
+        "ad+ap",
+        "ad"
+      ],
+      "stats": {
+        "hp": 1100,
+        "armor": 65,
+        "mr": 65,
+        "ad": 60,
+        "as": 0.85,
+        "range": 1
+      },
+      "role": "Luchador de ataque"
+    },
+    "DA_Yone19": {
+      "nombre": "Yone",
+      "coste": 4,
+      "rasgos": "HEARTSTEEL, Verdugo",
+      "unlock": "",
+      "name": "Dos caras",
+      "desc": "Pasiva: Esta habilidad escala con el daño de ataque o el poder de habilidad, el que sea mayor. Sus ataques infligen 58/87/130.5 de daño físico.\nActiva: Golpea rápidamente 10 veces al objetivo y a un máximo de 2 enemigos cercanos; cada golpe inflige 42/63/350 de daño físico. Tras el asalto, desata un tajo enorme que inflige 235/350/1500 de daño físico al objetivo.\nMejora de HEARTSTEEL: Sus lanzamientos golpean 2 veces más e ignoran el 30% de la armadura.",
+      "roleEn": "Attack Fighter",
+      "nameEn": "Two Sides",
+      "mana": "0/50",
+      "descEn": "Passive: This ability scales Attack Damage or Ability Power, whichever is higher. Attacks deal 58/87/130.5 physical damage.\nActive: Rapidly strike the target and up to 2 nearby enemies 10 times, each dealing 42/63/350 physical damage. After the assault, unleash a massive slash that deals 235/350/1500 physical damage to target.\nHeartsteel Upgrade: Casts strike 2 more times and ignore 30% of Armor.",
+      "scales": [
+        "ad",
+        "ad",
+        "ad"
+      ],
+      "stats": {
+        "hp": 1150,
+        "armor": 70,
+        "mr": 70,
+        "ad": 58,
+        "as": 0.85,
+        "range": 1
+      },
+      "role": "Luchador de ataque"
+    },
+    "DA_Yorick19": {
+      "nombre": "Yorick",
+      "coste": 4,
+      "rasgos": "Coloso, Pentakill",
+      "unlock": "",
+      "name": "Danza macabra",
+      "desc": "Toca un solo épico: recupera 579/669/1604 de vida y crea una zona de 2 hexágonos que inflige 25/40/1250 de daño mágico por segundo a los enemigos. La nota final inflige 100/150/2400 de daño a los enemigos dentro de la zona y los ralentiza un 20% durante 4 s.\nRalentizar: reduce la velocidad de ataque.",
+      "roleEn": "Magic Tank",
+      "nameEn": "Danse Macabre",
+      "mana": "50/100",
+      "descEn": "Play an epic solo, restoring 579/669/1604 Health and creating a 2 Hex zone that deals 25/40/1250 magic damage each second to enemies. The final note deals 100/150/2400 damage to enemies within and 20% Slows them for 4 seconds.\nSlow: Reduce Attack Speed.",
+      "scales": [
+        "hp+ap",
+        "ap",
+        "ap"
+      ],
+      "stats": {
+        "hp": 1300,
+        "armor": 60,
+        "mr": 60,
+        "ad": 65,
+        "as": 0.6,
+        "range": 1
+      },
+      "role": "Tanque de magia"
+    },
+    "DA_Yuumi19": {
+      "nombre": "Yuumi",
+      "coste": 4,
+      "rasgos": "Bis, Illbeats",
+      "unlock": "",
+      "name": "Chica, ponte los discos (en la cabeza)",
+      "desc": "Lanza un disco giratorio que inflige 200/300/1500 de daño mágico y se apila sobre la cabeza del objetivo, reduciendo su resistencia mágica en 1 cada segundo.\nCuando tiene 5 discos, la pila se derrumba: inflige al objetivo el 45% del daño total de los discos apilados y reparte otro 45% entre 4 enemigos cercanos.\nSi un enemigo muere con un disco, este pasa a otro enemigo.",
+      "roleEn": "Magic Caster",
+      "nameEn": "Girl, Put Your Records On (Your Head)",
+      "mana": "0/20",
+      "descEn": "Throw a spinning disc that deals 200/300/1500 magic damage and stacks on the target's head, reducing their Magic Resist by 1 every second.\nWhen they have 5 discs, the stack topples over, dealing 45% of the stacked discs' total damage to the target and another 45% split among 4 nearby enemies.\nIf an enemy dies with a disc, it passes to another enemy.",
+      "scales": [
+        "ap"
+      ],
+      "stats": {
+        "hp": 850,
+        "armor": 40,
+        "mr": 40,
+        "ad": 30,
+        "as": 0.8,
+        "range": 4
+      },
+      "role": "Lanzador de magia"
+    },
+    "DA_Zac19": {
+      "nombre": "Zac",
+      "coste": 4,
+      "rasgos": "Coloso, Pop playero",
+      "unlock": "Nivel 7: 5 campeones distintos de Pop playero o Coloso",
+      "name": "¡Bomba!",
+      "desc": "Se carga durante 2 s: obtiene un 15% de durabilidad y se cura 631/681/1656. Después salta y cae sobre el objetivo, inflige 250/375/3500 de daño mágico a los enemigos adyacentes y los derriba brevemente.",
+      "roleEn": "Magic Tank",
+      "nameEn": "Cannonball!",
+      "mana": "60/110",
+      "unlockEn": "Level 7: 5 unique Beach Pop or Juggernaut champions",
+      "descEn": "Charge up for 2 seconds, gaining 15% Durability and healing for 631/681/1656. Then leap and crash on the target, dealing 250/375/3500 magic damage to adjacent enemies and briefly knocking them up.",
+      "scales": [
+        "hp+ap",
+        "ap"
+      ],
+      "stats": {
+        "hp": 1300,
+        "armor": 60,
+        "mr": 60,
+        "ad": 65,
+        "as": 0.6,
+        "range": 1
+      },
+      "role": "Tanque de magia"
+    },
+    "DA_Akali_TrueDamage19": {
+      "nombre": "Akali",
+      "coste": 5,
+      "rasgos": "Estilo libre, True Damage",
+      "unlock": "Consigue 320 de Bling de True Damage sin tener desbloqueada a Akali de K/DA",
+      "name": "Matando como Domino",
+      "desc": "Pasiva de cara B: Cada 4 eliminaciones, obtiene 1 de vida de jugador.\nActiva: Atraviesa rápidamente al objetivo actual con tajos que infligen 550/835/9999 de daño mágico, un 50% más contra tanques. Mientras lanza la habilidad, obtiene un 30% de durabilidad y no puede ser objetivo de ataques.\nDespués se teletransporta sobre el objetivo y lanza una bomba que reparte 560/875/9999 de daño mágico entre todos los enemigos a 2 hexágonos o menos.",
+      "roleEn": "Magic Fighter",
+      "nameEn": "Killin' Like Domino",
+      "mana": "0/50",
+      "unlockEn": "Earn 320 True Damage Bling without K/DA Akali unlocked",
+      "descEn": "B-Side Passive: After every 4 takedowns, gain 1 Player Health.\nActive: Rapidly slash through the current target, dealing 550/835/9999 magic damage, increased by 50% against Tanks. While casting, gain 30% Durability and become untargetable by attacks.\nAfterwards, blink over the target and throw a bomb that deals 560/875/9999 magic damage split amongst all enemies within 2 hexes.",
+      "scales": [
+        "ap",
+        "ap"
+      ],
+      "stats": {
+        "hp": 1200,
+        "armor": 65,
+        "mr": 65,
+        "ad": 50,
+        "as": 0.9,
+        "range": 1
+      },
+      "role": "Luchador de magia"
+    },
+    "DA_AkaliKDA19": {
+      "nombre": "Akali",
+      "coste": 5,
+      "rasgos": "K/DA",
+      "unlock": "12 niveles de estrella distintos de K/DA sin tener desbloqueada a Akali de True Damage",
+      "name": "Sk8er Gurl",
+      "desc": "Patina a través de la línea más larga de enemigos sin pintar, infligiendo 80/120/5999 de daño físico a los enemigos alcanzados y pintándolos con espray a ellos y a los hexágonos del camino. Los enemigos pintados o que estén en hexágonos pintados son un 8% vulnerables.\nCada tercer lanzamiento, prende la pintura e inflige 260/390/19496.75 de daño físico a todos los enemigos pintados o que estén en un hexágono pintado.\nVulnerable: aumenta el daño recibido.",
+      "roleEn": "Attack Assassin",
+      "nameEn": "Sk8er Gurl",
+      "mana": "0/45",
+      "unlockEn": "12 unique star levels of K/DA without True Damage Akali unlocked",
+      "descEn": "Skateboard through the longest line of unpainted enemies, dealing 80/120/5999 physical damage to enemies hit and spray-painting them and any hexes along the path. Enemies covered in paint or standing in painted hexes are 8% Vulnerable.\nAfter every 3rd cast, ignite the paint, dealing 260/390/19496.75 physical damage to all enemies who are painted or are standing in a painted hex.\nVulnerable: Increase Damage Taken.",
+      "scales": [
+        "ad+ap",
+        "ad+ap"
+      ],
+      "stats": {
+        "hp": 1200,
+        "armor": 60,
+        "mr": 60,
+        "ad": 60,
+        "as": 0.85,
+        "range": 1
+      },
+      "role": "Asesino de ataque"
+    },
+    "DA_Aphelios19": {
+      "nombre": "Aphelios",
+      "coste": 5,
+      "rasgos": "HEARTSTEEL",
+      "unlock": "Alune o Yone de 2 estrellas",
+      "name": "BANG BANG BANGERS",
+      "desc": "Pasiva: Obtiene un chakram cada 4 ataques, hasta 15. Sus ataques infligen 9/14/200 de daño físico adicional por cada chakram equipado. Al reunir 15, obtiene un 30% de daño de ataque y alcance infinito.\nActiva: Dispara proyectiles a los 3 enemigos más cercanos que infligen 375/565/8300 de daño físico y se dividen en 16 proyectiles que infligen 56.25/84.75/3300 de daño físico a los enemigos que atraviesan. Obtiene un 75% de velocidad de ataque durante 4 s.\nMejora de HEARTSTEEL: Empieza el combate con 5 chakrams equipados.",
+      "roleEn": "Attack Marksman",
+      "nameEn": "BANG BANG BANGERS",
+      "mana": "50/180",
+      "unlockEn": "2-star Alune or Yone",
+      "descEn": "Passive: Gain a Chakram every 4 attacks, up to 15. Attacks deal 9/14/200 bonus physical damage for every Chakram equipped. After collecting 15, gain 30% Attack Damage and infinite range.\nActive: Fire bolts at the 3 nearest enemies that deal 375/565/8300 physical damage, then split into 16 bolts that deal 56.25/84.75/3300 physical damage to enemies they pass through. Gain 75% Attack Speed for 4 seconds.\nHeartsteel Upgrade: Start combat with 5 Chakrams equipped.",
+      "scales": [
+        "ad",
+        "ad+ap",
+        "ad+ap"
+      ],
+      "stats": {
+        "hp": 900,
+        "armor": 45,
+        "mr": 45,
+        "ad": 65,
+        "as": 0.8,
+        "range": 5
+      },
+      "role": "Tirador de ataque"
+    },
+    "DA_DrMundo19": {
+      "nombre": "Dr. Mundo",
+      "coste": 5,
+      "rasgos": "Magnate discográfico, Representante",
+      "unlock": "",
+      "name": "Un gran negocio",
+      "desc": "Pasiva: Mientras Dr. Mundo tenga 3000 de vida máxima o más, se pone cachas: obtiene un 25% de vida máxima y sus ataques infligen 89/114/2300 de daño mágico adicional.\nActiva: Recupera 606/706/4300 de vida a lo largo de 5 s e inflige 25/29/102 de daño mágico por segundo a todos los enemigos a 2 hexágonos o menos.",
+      "roleEn": "Magic Tank",
+      "nameEn": "Big Business",
+      "mana": "20/80",
+      "descEn": "Passive: While Dr. Mundo has 3000 max Health or more, he becomes Pumped Up, gaining 25% max Health and causing attacks to deal an additional 89/114/2300 magic damage.\nActive: Restore 606/706/4300 Health over 5 seconds and deal 25/29/102 magic damage each second to all enemies within 2 hexes.",
+      "scales": [
+        "hp",
+        "hp",
+        "hp+ap"
+      ],
+      "stats": {
+        "hp": 1300,
+        "armor": 65,
+        "mr": 65,
+        "ad": 80,
+        "as": 0.6,
+        "range": 1
+      },
+      "role": "Tanque de magia"
+    },
+    "DA_Gwen19": {
+      "nombre": "Gwen",
+      "coste": 5,
+      "rasgos": "Corazón melódico, Ionic Spark",
+      "unlock": "Los fans de Ionic Spark animan 250 veces",
+      "name": "Destello en la noche",
+      "desc": "Pasiva: Sus ataques infligen 60/90/1000 de daño mágico adicional al objetivo y 22/35/500 a los demás enemigos en un cono. Se abalanza hacia nuevos objetivos.\nActiva: Invoca un par de tijeras enormes sobre el campo de batalla. Tras un breve retraso, corta una línea horizontal sobre el objetivo e inflige 90/135/4000 de daño mágico a todos los enemigos alcanzados, más 870/1375/8000 repartidos entre ellos. Si alcanza a 1 enemigo o menos, recupera 50 de maná.",
+      "roleEn": "Magic Fighter",
+      "nameEn": "Glimmer in the Night",
+      "mana": "0/100",
+      "unlockEn": "Ionic Spark fans cheer 250 times",
+      "descEn": "Passive: Attacks deal 60/90/1000 bonus magic damage to the target and 22/35/500 to other enemies in a cone. Dash to new targets.\nActive: Summon a massive pair of scissors over the battlefield. After a short delay, snip a horizontal line on the target, dealing 90/135/4000 magic damage to all enemies hit + 870/1375/8000 split between them. If 1 or fewer enemies are hit, refund 50 Mana.",
+      "scales": [
+        "ap",
+        "ap",
+        "ap",
+        "ap"
+      ],
+      "stats": {
+        "hp": 1200,
+        "armor": 60,
+        "mr": 60,
+        "ad": 10,
+        "as": 0.8,
+        "range": 2
+      },
+      "role": "Luchador de magia"
+    },
+    "DA_Janna19": {
+      "nombre": "Janna",
+      "coste": 5,
+      "rasgos": "Gu Feng, Bendición del viento, Prodigio",
+      "unlock": "Gana 25 de interés mientras Xayah está en el tablero",
+      "name": "Himno del vendaval celestial",
+      "desc": "Dispara dragones celestiales a un máximo de 3 enemigos cercanos; cada uno inflige 155/250/9999 de daño mágico.\nTras 4 lanzamientos, el vendaval celestial envuelve la arena e inflige 1950/3000/9000 de daño mágico a todos los enemigos a lo largo de 45 s.",
+      "roleEn": "Magic Caster",
+      "nameEn": "Hymn of the Heaven's Gale",
+      "mana": "0/45",
+      "unlockEn": "Earn 25 interest while fielding Xayah",
+      "descEn": "Fire celestial dragons at up to 3 nearby enemies, each dealing 155/250/9999 magic damage.\nAfter 4 casts, the arena is enveloped by the Heaven's Gale, dealing 1950/3000/9000 magic damage to every enemy over 45 seconds.",
+      "scales": [
+        "ap",
+        "ap"
+      ],
+      "stats": {
+        "hp": 900,
+        "armor": 45,
+        "mr": 45,
+        "ad": 35,
+        "as": 0.85,
+        "range": 4
+      },
+      "role": "Lanzador de magia"
+    },
+    "DA_LeeSin19": {
+      "nombre": "Lee Sin",
+      "coste": 5,
+      "rasgos": "Gu Feng",
+      "unlock": "Inflige 40 de daño a jugadores mientras Xayah está en el tablero",
+      "name": "Combo celestial para impresionar a los cielos",
+      "desc": "Desata un combo devastador de 2/2/99 partes que empieza con Golpe del dragón y encadena los movimientos en orden. Los lanzamientos siguientes alargan el combo.\nGolpe del dragón: Inflige 215/340/10560 de daño físico al objetivo. Los demás enemigos a 2 hexágonos o menos reciben el 40% del daño.\nGiro tempestad: Inflige 290.25/459/14256 de daño físico al objetivo y lo derriba durante 1 s. Los demás enemigos a 1 hexágono o menos reciben el 50% del daño.\nPuñetazo celestial: Inflige 483.75/765/23760 de daño físico al objetivo y lo marca. Si ya estaba marcado, el puñetazo le golpea el núcleo e inflige un 400% de daño verdadero adicional.",
+      "roleEn": "Attack Fighter",
+      "nameEn": "Celestial Combo To Impress The Heavens",
+      "mana": "0/50",
+      "unlockEn": "Deal 40 player damage while fielding Xayah",
+      "descEn": "Unleash a devastating 2/2/99-part combo attack, starting from Dragon Slam and performing moves in sequence. Subsequent casts increase the length of the combo.\nDragon Slam: Deal 215/340/10560 physical damage to the target. Other enemies within 2 hexes take 40% of the damage.\nTempest Spin: Deal 290.25/459/14256 physical damage to the target, knocking them up for 1 second. Other enemies within 1 hex take 50% of the damage.\nCelestial Punch: Deal 483.75/765/23760 physical damage to the target and mark them. If they are already marked, the punch strikes their core, dealing 400% bonus true damage.",
+      "scales": [
+        "",
+        "ad+ap",
+        "ad+ap",
+        "ad+ap"
+      ],
+      "stats": {
+        "hp": 1300,
+        "armor": 70,
+        "mr": 70,
+        "ad": 60,
+        "as": 0.85,
+        "range": 1
+      },
+      "role": "Luchador de ataque"
+    },
+    "DA_MissFortune19": {
+      "nombre": "Miss Fortune",
+      "coste": 5,
+      "rasgos": "Productor de éxitos, 8 bits",
+      "unlock": "",
+      "name": "Mago del pinball",
+      "desc": "Dispara una bola de pinball hacia el objetivo que inflige 165/250/2245 de daño físico. Tras golpear a un enemigo, sigue rebotando hasta dañar a enemigos 12 veces, con un 30% menos de daño en cada golpe (daño mínimo: 20%).",
+      "roleEn": "Attack Caster",
+      "nameEn": "Pinball Wizard",
+      "mana": "0/50",
+      "descEn": "Fire a pinball towards the target, dealing 165/250/2245 physical damage. After hitting an enemy, it continues bouncing until damaging enemies 12 times, reducing its damage by 30% each hit (minimum damage: 20%).",
+      "scales": [
+        "ap+ad"
+      ],
+      "stats": {
+        "hp": 900,
+        "armor": 45,
+        "mr": 45,
+        "ad": 85,
+        "as": 0.85,
+        "range": 4
+      },
+      "role": "Lanzador de ataque"
+    },
+    "DA_Mordekaiser19": {
+      "nombre": "Mordekaiser",
+      "coste": 5,
+      "rasgos": "Pentakill",
+      "unlock": "9 niveles de estrella distintos de Pentakill",
+      "name": "Mano de la perdición",
+      "desc": "Obtiene brevemente un 40% de durabilidad. Invoca una garra que inflige 100/150/800 de daño mágico en una línea enorme. Los 4 enemigos más cercanos reciben un 25% más de daño y son atraídos hacia Mordekaiser.\nDurante el resto del combate, obtiene un 20% de omnisucción y +1 de alcance de ataque, y sus ataques se sustituyen por un golpe que inflige 315/500/3000 de daño mágico al objetivo y 70/105/1500 de daño a los demás enemigos a 2 hexágonos o menos.",
+      "roleEn": "Magic Fighter",
+      "nameEn": "Hand of Doom",
+      "mana": "0/60",
+      "unlockEn": "9 unique star levels of Pentakill",
+      "descEn": "Briefly gain 40% Durability. Summon a claw that deals 100/150/800 magic damage in a massive line. The 4 closest enemies take 25% more damage and are pulled towards Mordekaiser.\nFor the rest of combat, gain 20% Omnivamp, +1 Attack Range, and replace attacks with a slam that deals 315/500/3000 magic damage to the target and 70/105/1500 damage to other enemies within 2 hexes.",
+      "scales": [
+        "ap",
+        "ap",
+        "ap"
+      ],
+      "stats": {
+        "hp": 1250,
+        "armor": 65,
+        "mr": 65,
+        "ad": 75,
+        "as": 0.5,
+        "range": 1
+      },
+      "role": "Luchador de magia"
+    },
+    "DA_Nidalee19": {
+      "nombre": "Nidalee",
+      "coste": 5,
+      "rasgos": "Coreógrafo, Mariachi",
+      "unlock": "",
+      "name": "Fiesta de saltos / Danza de la vida",
+      "desc": "Fiesta de saltos: Salta 4 veces sobre los enemigos e inflige 150/225/4000 de daño mágico, un 40% más con cada salto.\nDanza de la vida: Se cura 350/525/2000. Lanza una jabalina al objetivo que inflige 360/540/8000 de daño mágico y esparce 3 flores a su alrededor. Tras un breve retraso, las flores infligen 80/120/500 de daño mágico a los enemigos en un radio de 1 hexágono.\nLanza Fiesta de saltos en forma de puma y Danza de la vida en forma humana.",
+      "roleEn": "Magic Fighter",
+      "nameEn": "Pounce Party / Dance of Life",
+      "mana": "20/45",
+      "descEn": "Pounce Party: Pounce 4 times on enemies, dealing 150/225/4000 magic damage, increased by 40% each pounce.\nDance of Life: Heal 350/525/2000. Hurl a javelin at the target, dealing 360/540/8000 magic damage and scattering 3 flowers around them. Flowers deal 80/120/500 magic damage to enemies in a 1 Hex radius after a brief delay.\nCasts Pounce Party in Cougar Form and Dance of Life in Human form.",
+      "scales": [
+        "ap",
+        "ap",
+        "ap",
+        "ap"
+      ],
+      "stats": {
+        "hp": 1200,
+        "armor": 65,
+        "mr": 65,
+        "ad": 50,
+        "as": 0.8,
+        "range": 6
+      },
+      "role": "Luchador de magia"
+    },
+    "DA_Nunu19": {
+      "nombre": "Nunu y Willump",
+      "coste": 5,
+      "rasgos": "Líder, Disco",
+      "unlock": "",
+      "name": "¡Es hora de la disco!",
+      "desc": "Pasiva: Obtiene 10 de regeneración de maná. Hace rodar lentamente una bola de discoteca que inflige 156/234/4500 de daño mágico a todos los enemigos que atraviesa.\nActiva: Durante el resto del combate, se mueve más rápido y aumenta el tamaño y el daño de la bola de discoteca un 30%.",
+      "roleEn": "Magic Specialist",
+      "nameEn": "It's the Time to Disco!",
+      "mana": "20/75",
+      "descEn": "Passive: Gain 10 Mana Regen. Slowly roll around a disco ball, dealing 156/234/4500 magic damage to all enemies it passes through.\nActive: For the rest of combat, move faster and increase the size and damage of the disco ball by 30%.",
+      "scales": [
+        "ap"
+      ],
+      "stats": {
+        "hp": 1200,
+        "armor": 60,
+        "mr": 60,
+        "ad": 15,
+        "as": 0.5,
+        "range": 1
+      },
+      "role": "Especialista de magia"
+    },
+    "DA_Pyke19": {
+      "nombre": "Pyke",
+      "coste": 5,
+      "rasgos": "Rock, Renegado",
+      "unlock": "Nivel 7: termina un combate con 85 de oro o más",
+      "name": "La ejecución te lo dará",
+      "desc": "Pasiva: Cuando un enemigo baja del 10%/10%/93% de su vida máxima, lanza su habilidad sobre él al instante y después vuelve a abalanzarse hacia el objetivo actual.\nActiva: Inflige 300/470/8000 de daño físico al objetivo y 90/135/1000 a todos los demás enemigos en forma de X. Ejecuta a los enemigos por debajo del 10%/10%/93% de vida.",
+      "roleEn": "Attack Fighter",
+      "nameEn": "Execute Gon' Give it to Ya",
+      "mana": "0/30",
+      "unlockEn": "Level 7: Have 85 or more gold at the end of combat",
+      "descEn": "Passive: Whenever an enemy drops below 10%/10%/93% max Health, instantly cast on them, then dash back to the current target.\nActive: Deal 300/470/8000 physical damage to the target and 90/135/1000 to all other enemies in an X shape. Execute any enemies below 10%/10%/93% Health.",
+      "scales": [
+        "ap",
+        "ad",
+        "ad",
+        "ap"
+      ],
+      "stats": {
+        "hp": 1200,
+        "armor": 65,
+        "mr": 65,
+        "ad": 70,
+        "as": 0.85,
+        "range": 1
+      },
+      "role": "Luchador de ataque"
+    },
+    "DA_Rell19": {
+      "nombre": "Rell",
+      "coste": 5,
+      "rasgos": "Dominio de los ritmos, R&B",
+      "unlock": "",
+      "name": "Bláster rítmico / Club del poni metálico",
+      "desc": "Bláster rítmico: Durante 4 s, obtiene 650/800/2000 de escudo e invoca 3 altavoces. Cada segundo lanzan una onda de sonido que inflige 104/156/1950 de daño mágico a los enemigos alcanzados.\nClub del poni metálico: Se lanza contra un grupo de enemigos e inflige 124.8/187.2/39000 de daño mágico al enemigo del centro y reparte 187.2/280.8/39000 de daño entre los enemigos a 2 hexágonos o menos.\nLanza Bláster rítmico cuando va a pie y Club del poni metálico cuando va montada.",
+      "roleEn": "Magic Tank",
+      "nameEn": "Rhythm Blaster / Metal Pony Club",
+      "mana": "40/100",
+      "descEn": "Rhythm Blaster: For 4 seconds, gain 650/800/2000 Shield and summon 3 speakers. Each second, they blast a wave of sound, dealing 104/156/1950 magic damage to enemies hit.\nMetal Pony Club: Slam into a crowd of enemies, dealing 124.8/187.2/39000 magic damage to the center enemy and 187.2/280.8/39000 damage split among enemies within 2 hexes.\nCasts Rhythm Blaster while unmounted and Metal Pony Club while mounted.",
+      "scales": [
+        "ap",
+        "armor+mr",
+        "armor+mr",
+        "armor+mr"
+      ],
+      "stats": {
+        "hp": 1400,
+        "armor": 65,
+        "mr": 65,
+        "ad": 50,
+        "as": 0.7,
+        "range": 1
+      },
+      "role": "Tanque de magia"
+    },
+    "DA_Taliyah19": {
+      "nombre": "Taliyah",
+      "coste": 5,
+      "rasgos": "Bis, Pop playero",
+      "unlock": "Un campeón de cada coste empieza en un hexágono de Pop playero",
+      "name": "Surf entre el público",
+      "desc": "Lanza 3 rocas al objetivo; cada una inflige 200/300/2000 de daño mágico.\nCada tercer lanzamiento, se recoloca rápidamente y surfea en línea. Los enemigos alcanzados reciben 160/240/2000 más un 3%/4%/50% de su vida máxima como daño mágico y quedan derribados brevemente.",
+      "roleEn": "Magic Caster",
+      "nameEn": "Crowd Surfing",
+      "mana": "0/40",
+      "unlockEn": "A champion of each cost starts in a Beach Pop hex",
+      "descEn": "Throw 3 rocks at the target, each dealing 200/300/2000 magic damage.\nEvery 3rd cast, quickly reposition and surf in a line instead. Enemies hit take 160/240/2000 + 3%/4%/50% max Health magic damage and are briefly knocked up.",
+      "scales": [
+        "ap",
+        "ap",
+        "ap"
+      ],
+      "stats": {
+        "hp": 950,
+        "armor": 50,
+        "mr": 50,
+        "ad": 30,
+        "as": 0.8,
+        "range": 4
+      },
+      "role": "Lanzador de magia"
+    },
+    "DA_Teemo19": {
+      "nombre": "Teemo",
+      "coste": 5,
+      "rasgos": "Hyperpop, Rey de la expectación",
+      "unlock": "Consigue 900 de Hype de Hyperpop",
+      "name": "Volverse viral",
+      "desc": "Pasiva: Sus ataques aplican Viral, que inflige 85/130/1337 de daño mágico a lo largo de 15 s. Los enemigos infectados se convierten en zombis al morir: buscan enemigos no afectados y explotan, infligiendo 70/105/800 de daño a los enemigos adyacentes y aplicándoles Viral.\nActiva: Lanza una seta que aplica Viral a los enemigos en un radio de 3 hexágonos e inflige 460/725/13337 de daño mágico, un 20% menos por cada hexágono de distancia al centro.",
+      "roleEn": "Magic Caster",
+      "nameEn": "Going Viral",
+      "mana": "0/100",
+      "unlockEn": "Collect 900 Hyperpop Hype",
+      "descEn": "Passive: Attacks apply Viral, dealing 85/130/1337 magic damage over 15 seconds. Infected enemies become zombies on death, seeking out unaffected enemies and exploding, dealing 70/105/800 damage to adjacent enemies and applying Viral.\nActive: Launch a mushroom that applies Viral to enemies in a 3 hex radius and deals 460/725/13337 magic damage, reduced by 20% per hex away from the center.",
+      "scales": [
+        "ap",
+        "ap",
+        "ap"
+      ],
+      "stats": {
+        "hp": 900,
+        "armor": 45,
+        "mr": 45,
+        "ad": 55,
+        "as": 0.8,
+        "range": 4
+      },
+      "role": "Lanzador de magia"
+    },
+    "DA_TwistedFate19": {
+      "nombre": "Twisted Fate",
+      "coste": 5,
+      "rasgos": "Tirodiestro, Tango",
+      "unlock": "",
+      "name": "Cortado comodín",
+      "desc": "Pasiva: Al empezar el combate, roba una carta por cada campeón de la tienda. Si has actualizado la tienda en esta ronda, obtienes botín según las cartas robadas:\n1 o 2 iguales: 1 de oro\n3 iguales: un campeón aleatorio\n4 iguales: una caja misteriosa\n5 iguales: ¡una caja misteriosa real!\nActiva: Sus 5 ataques siguientes obtienen un 100% de velocidad de ataque y se sustituyen por cartas que infligen 125/190/2000 de daño mágico al objetivo y 30/45/1000 de daño mágico a 2 enemigos cercanos.",
+      "roleEn": "Magic Marksman",
+      "nameEn": "Wildcard Cortado",
+      "mana": "0/50",
+      "descEn": "Passive: At Combat Start, draw a card for each champion in the shop. If your shop has refreshed this round, gain loot based on the cards drawn!\n1 or 2 of a Kind: 1 Gold\n3 of a Kind: Random champion\n4 of a Kind: Mystery Box\n5 of a Kind: Royale Mystery Box!\nActive: The next 5 attacks gain 100% Attack Speed and are replaced with cards that deal 125/190/2000 magic damage to the target and 30/45/1000 magic damage to 2 nearby enemies.",
+      "scales": [
+        "ap",
+        "ap"
+      ],
+      "stats": {
+        "hp": 900,
+        "armor": 45,
+        "mr": 45,
+        "ad": 30,
+        "as": 0.8,
+        "range": 4
+      },
+      "role": "Tirador de magia"
+    },
+    "DA_Vi19": {
+      "nombre": "Vi",
+      "coste": 5,
+      "rasgos": "EDM, Coloso",
+      "unlock": "",
+      "name": "Suelta el ritmo",
+      "desc": "Invoca 2 puños holográficos gigantes. Obtiene 300/400/2500 de escudo durante 2 s y otorga 125/165/215 de escudo a 2 aliados cercanos. Golpea al objetivo 5 veces; cada golpe le inflige 130/200/8000 de daño físico y 35/55/500 de daño a todos los demás enemigos a 2 hexágonos o menos.\nMejora de EDM: Golpea una vez más y se cura un 15% del daño infligido por esta habilidad.",
+      "roleEn": "Attack Fighter",
+      "nameEn": "Drop the Beatdown",
+      "mana": "0/50",
+      "descEn": "Summon 2 giant hologram fists. Gain 300/400/2500 Shield for 2 seconds and grant 125/165/215 Shield to 2 nearby allies. Slam the target 5 times, each dealing 130/200/8000 physical damage to them and 35/55/500 damage to all other enemies within 2 hexes.\nEDM Upgrade: Slam one more time and heal 15% of damage dealt by this ability.",
+      "scales": [
+        "ap",
+        "ap",
+        "ad",
+        "ad"
+      ],
+      "stats": {
+        "hp": 1200,
+        "armor": 65,
+        "mr": 65,
+        "ad": 80,
+        "as": 0.9,
+        "range": 1
+      },
+      "role": "Luchador de ataque"
+    },
+    "DA_Vladimir19": {
+      "nombre": "Vladimir",
+      "coste": 5,
+      "rasgos": "Arcanólogo, Clásica",
+      "unlock": "Nivel 8: solo 1 campeón en las 2 filas delanteras del tablero",
+      "name": "El fantasma de la ópera",
+      "desc": "Pasiva: Obtiene un 30% de omnisucción. Los enemigos con efectos negativos quedan cautivados.\nActiva: Inflige 110/165/1500 de daño mágico a los 3 enemigos más cercanos y los cautiva durante 3 s.\nCada quinto lanzamiento, deja caer una lámpara de araña sobre el tablero que inflige 400/640/9999 de daño mágico a todos los enemigos, un 10% menos por cada hexágono de distancia al epicentro.\nEfectos negativos: Quemadura, Herida, Desgarro, Hendidura, Robo de maná, Debilitar, Ralentizar, Vulnerable.",
+      "roleEn": "Magic Fighter",
+      "nameEn": "The Opera Phantom",
+      "mana": "0/40",
+      "unlockEn": "Level 8: Only 1 champion in the 2 front rows of the battlefield",
+      "descEn": "Passive: Gain 30% Omnivamp. Debuffed enemies are Captivated.\nActive: Deal 110/165/1500 magic damage to the 3 nearest enemies and Captivate them for 3 seconds.\nEvery 5th cast, drop a chandelier on the board. It deals 400/640/9999 magic damage to all enemies, reduced by 10% per hex they are away from the epicenter.\nDebuffs: Burn, Wound, Shred, Sunder, Mana Reave, Weaken, Slow, Vulnerable.",
+      "scales": [
+        "ap",
+        "ap"
+      ],
+      "stats": {
+        "hp": 1150,
+        "armor": 60,
+        "mr": 60,
+        "ad": 40,
+        "as": 0.75,
+        "range": 2
+      },
+      "role": "Luchador de magia"
+    },
+    "DA_Zeri19": {
+      "nombre": "Zeri",
+      "coste": 5,
+      "rasgos": "Golpeveloz, Gótica",
+      "unlock": "",
+      "name": "Láseres después de medianoche",
+      "desc": "Se desplaza rápidamente por la arena y apunta 6 láseres al objetivo actual. Los láseres se disparan en rápida sucesión; cada uno inflige 155/235/1500 de daño físico a los enemigos alcanzados e ignora el 35% de su armadura.",
+      "roleEn": "Attack Caster",
+      "nameEn": "Lasers After Midnight",
+      "mana": "0/150",
+      "descEn": "Quickly dash around the arena, aiming 6 lasers at the current target. Lasers fire in rapid succession, each dealing 155/235/1500 physical damage to enemies hit and ignoring 35% of their Armor.",
+      "scales": [
+        "ad+ap"
+      ],
+      "stats": {
+        "hp": 900,
+        "armor": 45,
+        "mr": 45,
+        "ad": 60,
+        "as": 0.8,
+        "range": 4
+      },
+      "role": "Lanzador de ataque"
+    },
+    "DA_BaronNashor19": {
+      "nombre": "Barón Nashor",
+      "coste": 7,
+      "rasgos": "Monstruo orquesta",
+      "unlock": "Reúne a los 5 miembros de la orquesta de Barón e inflige 60000 de daño con tu Malzahar más fuerte",
+      "name": "Reúne a la orquesta",
+      "desc": "Invoca una orquesta de 8 miembros y un Heraldo del Riff, que derriban a todos los enemigos durante 1 s. Reparte 550/825/2475 de daño físico y 650/1000/3000 de daño mágico entre todos los enemigos.\nCada súbdito ataca 4 veces; cada ataque inflige 35/55/250 de daño físico.",
+      "roleEn": "Attack Fighter",
+      "nameEn": "Assemble the Ensemble",
+      "mana": "80/120",
+      "unlockEn": "Collect all 5 members of Baron's ensemble. Deal 60000 damage with your strongest Malzahar",
+      "descEn": "Summon an 8-man orchestra and a Riff Herald, knocking up all enemies for 1 second. Deal 550/825/2475 physical damage and 650/1000/3000 magic damage split among all enemies.\nEach minion attacks 4 times, with each attack dealing 35/55/250 physical damage.",
+      "scales": [
+        "ad",
+        "ap",
+        "ad"
+      ],
+      "stats": {
+        "hp": 2500,
+        "armor": 80,
+        "mr": 80,
+        "ad": 140,
+        "as": 0.55,
+        "range": 2
+      },
+      "role": "Luchador de ataque"
+    },
+    "DA_Rakan19": {
+      "nombre": "Rakan",
+      "coste": 7,
+      "rasgos": "Coreógrafo, Boy band",
+      "unlock": "Gana 4 combates seguidos a nivel 8 o más, o pierde 3 combates seguidos a nivel 8 o más",
+      "name": "Vuela como un pavo real",
+      "desc": "Se abalanza hacia un grupo cercano de enemigos y lanza 8 plumas repartidas entre los enemigos a 1 hexágono o menos; cada una inflige 125/210/2400 de daño mágico.\nEl Rakan principal alcanza a los enemigos a 2 hexágonos o menos y los derriba brevemente.",
+      "roleEn": "Magic Assassin",
+      "nameEn": "Fly like a Peacock",
+      "mana": "0/55",
+      "unlockEn": "Win 4 combats in a row at Level 8+, or lose 3 combats in a row at Level 8+",
+      "descEn": "Dash to a nearby group of enemies, then fling 8 feathers split amongst enemies within 1 hex, each dealing 125/210/2400 magic damage.\nThe main Rakan hits enemies within 2 hexes and briefly knocks them up.",
+      "scales": [
+        "ap"
+      ],
+      "stats": {
+        "hp": 1450,
+        "armor": 80,
+        "mr": 80,
+        "ad": 65,
+        "as": 0.9,
+        "range": 2
+      },
+      "role": "Asesino de magia"
+    },
+    "DA_Smeech19": {
+      "nombre": "Smeech",
+      "coste": 7,
+      "rasgos": "Jazz, Verdugo",
+      "unlock": "Nivel 9: activa 9 rasgos no únicos o más",
+      "name": "Subidón",
+      "desc": "Pasiva: Obtiene entre 1 y 4 pulsos por ataque. Lanza su habilidad cada 4 s.\nActiva: Obtiene 250/325/40000 de escudo durante 3 s e inflige 225/350/6600 de daño físico a todos los enemigos a 2 hexágonos o menos. Después golpea 4 veces al objetivo actual; cada golpe inflige 215/330/2600 de daño físico más 10/15/350 por pulso.\nTras desatar 15 pulsos, obtiene un emblema de un rasgo que no tengas activo y aumenta el número de pulsos necesarios.",
+      "roleEn": "Attack Specialist",
+      "nameEn": "Upswing",
+      "mana": "0/4",
+      "unlockEn": "Level 9: Activate 9 or more non-unique traits",
+      "descEn": "Passive: Gain between 1 and 4 Beats per attack. Every 4 seconds, cast.\nActive: Gain 250/325/40000 Shield for 3 seconds and deal 225/350/6600 physical damage to all enemies within 2 hexes. Then strike the current target 4 times, each dealing 215/330/2600 physical damage + 10/15/350 per Beat.\nAfter unleashing 15 Beats, gain an emblem of a trait you don't have active and increase the number of Beats required.",
+      "scales": [
+        "ap",
+        "ad",
+        "ad",
+        "ad"
+      ],
+      "stats": {
+        "hp": 1300,
+        "armor": 65,
+        "mr": 65,
+        "ad": 70,
+        "as": 0.9,
+        "range": 1
+      },
+      "role": "Especialista de ataque"
+    },
+    "DA_Sona19": {
+      "nombre": "Sona",
+      "coste": 7,
+      "rasgos": "Colaboración, Productora",
+      "unlock": "Nivel 10: los campeones de colaboración se inspiran 20 veces durante combates contra jugadores",
+      "name": "feat. Sona",
+      "desc": "Pasiva: No puede atacar. En su lugar, cada 3 s obtiene 31/31/101 de maná, inflige 120/180/1000 de daño mágico a los 3 enemigos más cercanos y 2 aliados obtienen 40/65/9999 de escudo durante 3 s. Sona es imparable.\nActiva: Desata una onda sónica por todo el campo de batalla que reparte 1750/2750/9999999 de daño mágico entre todos los enemigos y los aturde durante 2 s. Los aliados se reparten 300/650/99999 de escudo durante 5 s.",
+      "roleEn": "Magic Specialist",
+      "nameEn": "feat. Sona",
+      "mana": "0/240",
+      "unlockEn": "Level 10: Collab champions are inspired 20 times during player combat",
+      "descEn": "Passive: Cannot attack, instead every 3 seconds, gain 31/31/101 Mana, deal 120/180/1000 magic damage to the 3 nearest enemies, and 2 allies gain 40/65/9999 Shield for 3 seconds. Sona is Unstoppable.\nActive: Unleash a sonic wave across the battlefield, dealing 1750/2750/9999999 magic damage split between all enemies and Stunning them for 2 seconds. Allies gain 300/650/99999 Shield split amongst allies for 5 seconds.",
+      "scales": [
+        "ap",
+        "ap",
+        "ap",
+        "ap",
+        "ap"
+      ],
+      "stats": {
+        "armor": 50,
+        "mr": 50,
+        "as": 0.8,
+        "range": 10
+      },
+      "role": "Especialista de magia"
+    }
+  }
+}

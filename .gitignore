@@ -1,0 +1,10 @@
+node_modules/
+.env
+data/*.db
+data/*.db-*
+web/public/assets/
+web/public/icons/abilities/
+web/public/data/
+web/dist/
+data/update.log
+data/update.lock

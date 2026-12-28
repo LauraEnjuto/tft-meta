@@ -1,0 +1,100 @@
+/**
+ * Trait cards: big icon on top, text, one row per level, champions and emblem
+ */
+.trait-card
+{
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    gap: 0.9rem;
+    margin-bottom: 0;
+    padding: 1.4rem 1.3rem;
+    overflow: hidden;
+}
+
+/* The trait icon, big and faded, behind the top of the card */
+.trait-card::before
+{
+    content: '';
+    position: absolute;
+    top: -30px;
+    left: 50%;
+    width: 260px;
+    height: 260px;
+    transform: translateX(-50%);
+    background: var(--trait-icon) center / contain no-repeat;
+    opacity: 0.045;
+    pointer-events: none;
+}
+
+.trait-card > * { position: relative; }
+
+.trait-card-header { display: flex; flex-direction: column; align-items: center; gap: 0.6rem; }
+.trait-card-header h3 { margin: 0; font-size: 1.35rem; text-align: center; }
+
+/* Dark hexagon with a white rim and the white icon inside */
+.trait-big-hex
+{
+    position: relative;
+    display: grid;
+    place-items: center;
+    width: 56px;
+    height: 62px;
+    clip-path: polygon(50% 0, 100% 25%, 100% 75%, 50% 100%, 0 75%, 0 25%);
+    background: #e9ecf1;
+}
+
+.trait-big-hex::before
+{
+    content: '';
+    position: absolute;
+    inset: 3px;
+    clip-path: polygon(50% 0, 100% 25%, 100% 75%, 50% 100%, 0 75%, 0 25%);
+    background: #15181f;
+}
+
+.trait-big-hex img { position: relative; width: 32px; height: 32px; }
+
+.trait-desc p { margin: 0 0 0.3rem; line-height: 1.45; font-weight: 600; }
+.trait-desc p.muted { font-weight: 400; font-size: 0.85rem; }
+
+.trait-levels
+{
+    display: flex;
+    flex-direction: column;
+    gap: 0.55rem;
+    margin: 0;
+    padding: 0.9rem 0;
+    border-block: 1px solid var(--border);
+    list-style: none;
+}
+
+.trait-levels li { display: flex; align-items: flex-start; gap: 0.7rem; }
+.trait-levels li > div { display: flex; flex-direction: column; gap: 0.1rem; }
+.trait-row-text { font-weight: 700; }
+.trait-levels .sample { font-size: 0.8rem; }
+
+.trait-pill
+{
+    flex: none;
+    min-width: 30px;
+    padding: 0.1rem 0.4rem;
+    border-radius: 6px;
+    background: var(--border);
+    color: #111;
+    font-weight: 800;
+    text-align: center;
+}
+
+.trait-pill-1 { background: #a0603c; color: #f6e3d6; }
+.trait-pill-2 { background: #a7b6c2; }
+.trait-pill-3 { background: #e9c25a; }
+.trait-pill-4, .trait-pill-5, .trait-pill-6
+{
+    /* Prismatic: pearly white with soft pink, cyan and gold */
+    background: linear-gradient(120deg, #fde3f2 0%, #e4f6ff 35%, #fff7dc 65%, #f2e4ff 100%);
+    box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.6);
+}
+
+.trait-champions { display: flex; flex-wrap: wrap; gap: 0.4rem; }
+.trait-champions .champion-frame { width: 42px; height: 42px; }
